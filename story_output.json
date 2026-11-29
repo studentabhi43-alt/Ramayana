@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महाभारत के अनुषासन परव में माया का पहला स्पष्ट उल्लेख मिलता है।",
-        "image_prompt": "पुरातन पांडुलिपि का क्लोज़‑अप, जिसमें महाभारत के अनुषासन परव के पन्ने दिखाई दें।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पन्ने पर ज़ूम करता है, पृष्ठभूमि में हल्की धुंधली ध्वनि।",
+        "dialogue": "क्या आप जानते हैं कि रामायण में सीता का जन्म किस प्रकार वर्णित है?",
+        "image_prompt": "Ancient Sanskrit manuscript of Valmiki Ramayana with a close-up of a page depicting Sita's birth.",
+        "video_motion_prompt": "Slow zoom in on the manuscript page.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "माया को 'भ्रम' के रूप में परिभाषित किया गया है, जो वास्तविकता को ढकता है।",
-        "image_prompt": "माया की अवधारणा को दर्शाती एक कलात्मक चित्रण, जिसमें प्रकाश और छाया का खेल दिखाया गया हो।",
-        "video_motion_prompt": "कैमरा हल्का पैन करता है, प्रकाश की किरणें धीरे-धीरे छाया में बदलती हैं।",
+        "dialogue": "वाल्मीकि रामायण में सीता को आयोध्या की राजकुमारी बताया गया है।",
+        "image_prompt": "Illustration of Sita as a princess of Ayodhya, wearing royal attire, standing in front of a palace.",
+        "video_motion_prompt": "Pan from left to right across the illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अनुषासन परव के अध्याय 8 में यह स्पष्ट रूप से लिखा है, 'माया है भ्रम का स्रोत्र।'",
-        "image_prompt": "अनुषासन परव के पृष्ठ का डिजिटल स्कैन, जिसमें प्रमुख वाक्यांश हाइलाइट किया गया हो।",
-        "video_motion_prompt": "स्कैन पर ज़ूम इन, हाइलाइटेड टेक्स्ट पर फोकस।",
+        "dialogue": "इसके विपरीत, तुलसीदास के रामचरितमानस में सीता को पृथ्वी की पुत्री कहा गया है।",
+        "image_prompt": "Illustration of Sita emerging from the earth, with earth imagery, as described in Ramcharitmanas.",
+        "video_motion_prompt": "Zoom out to reveal the earth rising.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैदिक साहित्य में माया का उल्लेख है, परंतु यह परिभाषा नहीं मिलती।",
-        "image_prompt": "वेदों के प्राचीन पांडुलिपि के पन्ने, जिसमें माया शब्द के संदर्भ दिखें।",
-        "video_motion_prompt": "कैमरा पन्ने पर धीरे-धीरे पैन करता है, पृष्ठभूमि में शास्त्रीय संगीत।",
+        "dialogue": "दोनों ग्रंथों में यह भिन्नता दर्शाती है कि कथानक कैसे परिवर्तित हुआ।",
+        "image_prompt": "Side-by-side comparison of Valmiki Ramayana and Ramcharitmanas manuscripts.",
+        "video_motion_prompt": "Split-screen fade transition.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस परिभाषा से दर्शन में नया आयाम जुड़ता है, जो बाद के उपनिषदों में भी मिलता है।",
-        "image_prompt": "उपनिषदों के पृष्ठों का कलात्मक चित्रण, जिसमें माया का उल्लेख दिखाया गया हो।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठों के बीच पैन करता है, पृष्ठभूमि में शास्त्रीय धुन।",
+        "dialogue": "वाल्मीकि में सीता का जन्म राजा जनक के पुत्र के रूप में होता है।",
+        "image_prompt": "Illustration of King Janaka's palace, with Sita's birth scene.",
+        "video_motion_prompt": "Camera pans across the palace interior.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महाभारत की यह परिभाषा हमें माया के वास्तविक अर्थ को समझने में मदद करती है।",
-        "image_prompt": "ध्यानस्थ मनुष्य की छवि, जिसके चारों ओर माया के प्रतीकात्मक प्रकाश की रेखाएँ हों।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे व्यक्ति के चारों ओर घूमता है, प्रकाश की रेखाएँ फैलती हैं।",
+        "dialogue": "रामचरितमानस में, सीता को पृथ्वी के भीतर से उभरते हुए वर्णित किया गया है।",
+        "image_prompt": "Illustration of earth with a glowing Sita emerging.",
+        "video_motion_prompt": "Earth image slowly expands to reveal Sita.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, महाभारत माया की परिभाषा के साथ दर्शन को समृद्ध करता है।",
-        "image_prompt": "सूर्यास्त के समय एक प्राचीन मंदिर का दृश्य, जिसमें शास्त्रीय संगीत बज रहा हो।",
-        "video_motion_prompt": "कैमरा मंदिर के ऊपर से नीचे तक पैन करता है, पृष्ठभूमि में हल्की ध्वनि।",
+        "dialogue": "इससे हमें मिलता है कि भारतीय साहित्य में कथाएँ कैसे विविधतापूर्ण हैं।",
+        "image_prompt": "Montage of various Indian scriptural manuscripts, showing diversity.",
+        "video_motion_prompt": "Fade to black with text overlay.",
         "claim_refs": [
             "C1"
         ]

@@ -4,9 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Mahabharata (Kisari Mohan Ganguli translation)",
-            "source_url": "https://www.gutenberg.org/ebooks/1631",
-            "source_type": "primary text / translation"
+            "source_name": "Valmiki Ramayana (Sanskrit) – Sacred Texts",
+            "source_url": "https://www.sacred-texts.com/hin/ram/index.htm",
+            "source_type": "primary text"
+        },
+        {
+            "source_name": "Ramcharitmanas – Sacred Texts",
+            "source_url": "https://www.sacred-texts.com/hin/ramcharitmanas/index.htm",
+            "source_type": "primary text"
         }
     ]
 }
