@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 26.136,
+    "actual_total_audio_seconds": 28.416,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 2.928,
-            "difference_seconds": -4.072,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि रामायण में सीता का जन्म किस प्रकार वर्णित है?"
+            "dialogue": "क्या आपने कभी सुना है कि शुर्पणखा को दो अलग-अलग तरीकों से लिखा गया है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.744,
-            "difference_seconds": -3.256,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में सीता को आयोध्या की राजकुमारी बताया गया है।"
+            "dialogue": "वाल्मीकि रामायण में शुर्पणखा एक दानव है, जो इच्छा से प्रेरित है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 3.984,
+            "difference_seconds": -3.016,
             "within_target": true,
-            "dialogue": "इसके विपरीत, तुलसीदास के रामचरितमानस में सीता को पृथ्वी की पुत्री कहा गया है।"
+            "dialogue": "तुलसीदास के रामचरितमानस में वह अपनी बहन के लिए न्याय चाहती है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.648,
-            "difference_seconds": -3.352,
+            "actual_duration_seconds": 3.816,
+            "difference_seconds": -3.184,
             "within_target": true,
-            "dialogue": "दोनों ग्रंथों में यह भिन्नता दर्शाती है कि कथानक कैसे परिवर्तित हुआ।"
+            "dialogue": "दोनों कथाओं में शुर्पणखा की भूमिका में यह अंतर दर्शाता है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 2.928,
-            "difference_seconds": -4.072,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "वाल्मीकि में सीता का जन्म राजा जनक के पुत्र के रूप में होता है।"
+            "dialogue": "यह हमें बताता है कि साहित्य में पात्रों की व्याख्या समय के साथ बदलती है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "रामचरितमानस में, सीता को पृथ्वी के भीतर से उभरते हुए वर्णित किया गया है।"
+            "dialogue": "इस प्रकार, शुर्पणखा की कहानी हमें विविध दृष्टिकोणों की सुंदरता दिखाती है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.816,
-            "difference_seconds": -3.184,
+            "actual_duration_seconds": 3.408,
+            "difference_seconds": -3.592,
             "within_target": true,
-            "dialogue": "इससे हमें मिलता है कि भारतीय साहित्य में कथाएँ कैसे विविधतापूर्ण हैं।"
+            "dialogue": "तो अगली बार जब आप रामायण पढ़ें, तो दोनों संस्करणों पर नजर डालें।"
         }
     ]
 }
