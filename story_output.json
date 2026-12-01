@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आपने कभी सुना है कि शुर्पणखा को दो अलग-अलग तरीकों से लिखा गया है?",
-        "image_prompt": "Ancient parchment with Sanskrit script, a quill, and a candle, evoking the mystery of epic tales.",
-        "video_motion_prompt": "Slow zoom into the parchment, soft lighting.",
+        "dialogue": "क्या आप जानते हैं कि राम के जन्म की कहानी दोनों ग्रंथों में अलग है?",
+        "image_prompt": "सूर्योदय के समय एक प्राचीन भारतीय मंदिर का बाहरी दृश्य, पृष्ठभूमि में धुंधली पगडंडी।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे मंदिर के द्वार से अंदर की ओर पैन करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में शुर्पणखा एक दानव है, जो इच्छा से प्रेरित है।",
-        "image_prompt": "Illustration of Shurpanaka as a rakshasi with serpent hair, holding a bow, in a forest setting.",
-        "video_motion_prompt": "Pan across the illustration, focusing on Shurpanaka's face.",
+        "dialogue": "वैल्मिकी रामायण में सीता एक कमल से जन्मी, जबकि रामचरितमानस में वह मिट्टी के कुएँ से मिली।",
+        "image_prompt": "वैल्मिकी रामायण के पन्ने खुलते हुए, कमल के फूल का चित्रण।",
+        "video_motion_prompt": "कैमरा पन्ने पर ज़ूम करता है, कमल के चित्र पर फोकस।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तुलसीदास के रामचरितमानस में वह अपनी बहन के लिए न्याय चाहती है।",
-        "image_prompt": "Illustration of Shurpanaka as a woman with a sorrowful expression, holding a small child, in a rustic setting.",
-        "video_motion_prompt": "Tilt down to reveal Shurpanaka's hands holding the child.",
+        "dialogue": "दोनों कथाओं का मूल स्रोत अलग है, पर दोनों ही सीता के दिव्य गुणों पर बल देते हैं।",
+        "image_prompt": "रामचरितमानस के पन्ने खुलते हुए, मिट्टी के कुएँ का चित्रण।",
+        "video_motion_prompt": "कैमरा पन्ने पर ज़ूम करता है, कुएँ के चित्र पर फोकस।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों कथाओं में शुर्पणखा की भूमिका में यह अंतर दर्शाता है।",
-        "image_prompt": "Split-screen comparison of the two illustrations side by side.",
-        "video_motion_prompt": "Cross-dissolve between the two illustrations, highlighting differences.",
+        "dialogue": "वैल्मिकी में कमल का प्रतीक शुद्धता और आध्यात्मिक उन्नति को दर्शाता है।",
+        "image_prompt": "कमल का क्लोज़-अप, पंखुड़ियों पर प्रकाश।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पंखुड़ियों के बीच पैन करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह हमें बताता है कि साहित्य में पात्रों की व्याख्या समय के साथ बदलती है।",
-        "image_prompt": "A montage of scholars studying manuscripts, with notes and diagrams.",
-        "video_motion_prompt": "Camera pans over scholars' desks, zooming into notes.",
+        "dialogue": "रामचरितमानस में मिट्टी के कुएँ से मिलने से सीता का साधारण परंतु गहरा संबंध दिखता है।",
+        "image_prompt": "मिट्टी के कुएँ का क्लोज़-अप, पानी की सतह पर प्रतिबिंब।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पानी की सतह पर पैन करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, शुर्पणखा की कहानी हमें विविध दृष्टिकोणों की सुंदरता दिखाती है।",
-        "image_prompt": "A collage of different artistic depictions of Shurpanaka across time.",
-        "video_motion_prompt": "Slow rotation of the collage, showing various styles.",
+        "dialogue": "इन दोनों दृष्टिकोणों से हमें यह समझ आता है कि कथा में प्रतीकवाद का महत्व कितना है।",
+        "image_prompt": "दोनों पन्नों के बीच तुलना, वैल्मिकी और रामचरितमानस के पन्ने साथ-साथ।",
+        "video_motion_prompt": "कैमरा दोनों पन्नों के बीच बाएँ से दाएँ पैन करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो अगली बार जब आप रामायण पढ़ें, तो दोनों संस्करणों पर नजर डालें।",
-        "image_prompt": "A modern reader holding both Ramayana and Ramcharitmanas, with a thoughtful expression.",
-        "video_motion_prompt": "Fade in to the reader, then fade out.",
+        "dialogue": "तो अगली बार जब आप राम कथा सुनें, तो दोनों संस्करणों की रोचक भिन्नता को याद रखें।",
+        "image_prompt": "सूर्यास्त के समय एक शांत नदी के किनारे, पृष्ठभूमि में मंदिर।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे नदी के किनारे से ऊपर की ओर पैन करता है।",
         "claim_refs": [
             "C1"
         ]

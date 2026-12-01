@@ -2,8 +2,8 @@
     "file": "final_output.mp4",
     "resolution": "1080x1920",
     "fps": 30,
-    "duration_seconds": 28.402,
-    "size_bytes": 8769554,
+    "duration_seconds": 34.311,
+    "size_bytes": 8365697,
     "video_codec": "h264",
     "audio_codec": "aac",
     "has_video": true,
@@ -18,27 +18,27 @@
         },
         {
             "scene_id": "2",
-            "duration_seconds": 4.464
+            "duration_seconds": 5.904
         },
         {
             "scene_id": "3",
-            "duration_seconds": 3.984
+            "duration_seconds": 4.944
         },
         {
             "scene_id": "4",
-            "duration_seconds": 3.816
+            "duration_seconds": 4.608
         },
         {
             "scene_id": "5",
-            "duration_seconds": 4.704
+            "duration_seconds": 5.328
         },
         {
             "scene_id": "6",
-            "duration_seconds": 4.536
+            "duration_seconds": 4.704
         },
         {
             "scene_id": "7",
-            "duration_seconds": 3.408
+            "duration_seconds": 5.328
         }
     ]
 }

@@ -2,11 +2,11 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 28.416,
+    "actual_total_audio_seconds": 34.32,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
@@ -16,67 +16,67 @@
             "actual_duration_seconds": 3.504,
             "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "क्या आपने कभी सुना है कि शुर्पणखा को दो अलग-अलग तरीकों से लिखा गया है?"
+            "dialogue": "क्या आप जानते हैं कि राम के जन्म की कहानी दोनों ग्रंथों में अलग है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 5.904,
+            "difference_seconds": -1.096,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में शुर्पणखा एक दानव है, जो इच्छा से प्रेरित है।"
+            "dialogue": "वैल्मिकी रामायण में सीता एक कमल से जन्मी, जबकि रामचरितमानस में वह मिट्टी के कुएँ से मिली।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.984,
-            "difference_seconds": -3.016,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "तुलसीदास के रामचरितमानस में वह अपनी बहन के लिए न्याय चाहती है।"
+            "dialogue": "दोनों कथाओं का मूल स्रोत अलग है, पर दोनों ही सीता के दिव्य गुणों पर बल देते हैं।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.816,
-            "difference_seconds": -3.184,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "दोनों कथाओं में शुर्पणखा की भूमिका में यह अंतर दर्शाता है।"
+            "dialogue": "वैल्मिकी में कमल का प्रतीक शुद्धता और आध्यात्मिक उन्नति को दर्शाता है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "यह हमें बताता है कि साहित्य में पात्रों की व्याख्या समय के साथ बदलती है।"
+            "dialogue": "रामचरितमानस में मिट्टी के कुएँ से मिलने से सीता का साधारण परंतु गहरा संबंध दिखता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "इस प्रकार, शुर्पणखा की कहानी हमें विविध दृष्टिकोणों की सुंदरता दिखाती है।"
+            "dialogue": "इन दोनों दृष्टिकोणों से हमें यह समझ आता है कि कथा में प्रतीकवाद का महत्व कितना है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.408,
-            "difference_seconds": -3.592,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप रामायण पढ़ें, तो दोनों संस्करणों पर नजर डालें।"
+            "dialogue": "तो अगली बार जब आप राम कथा सुनें, तो दोनों संस्करणों की रोचक भिन्नता को याद रखें।"
         }
     ]
 }

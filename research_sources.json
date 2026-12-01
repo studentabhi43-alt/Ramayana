@@ -5,12 +5,12 @@
     "sources": [
         {
             "source_name": "Valmiki Ramayana",
-            "source_url": "https://www.wisdomlib.org/ramayana",
+            "source_url": "https://www.wisdomlib.org/hinduism/book/valmiki-ramayana",
             "source_type": "primary text"
         },
         {
             "source_name": "Ramcharitmanas",
-            "source_url": "https://www.wisdomlib.org/ramcharitmanas",
+            "source_url": "https://www.wisdomlib.org/hinduism/book/ramcharitmanas",
             "source_type": "primary text"
         }
     ]
