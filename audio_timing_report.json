@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 34.32,
+    "actual_total_audio_seconds": 26.88,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 3.816,
+            "difference_seconds": -3.184,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि राम के जन्म की कहानी दोनों ग्रंथों में अलग है?"
+            "dialogue": "क्या आप जानते हैं कि शिव शब्द का मूल अर्थ क्या था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.904,
-            "difference_seconds": -1.096,
+            "actual_duration_seconds": 3.096,
+            "difference_seconds": -3.904,
             "within_target": true,
-            "dialogue": "वैल्मिकी रामायण में सीता एक कमल से जन्मी, जबकि रामचरितमानस में वह मिट्टी के कुएँ से मिली।"
+            "dialogue": "पुराने ऋग्वेद में शिव को एक गुण के रूप में प्रयोग किया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "दोनों कथाओं का मूल स्रोत अलग है, पर दोनों ही सीता के दिव्य गुणों पर बल देते हैं।"
+            "dialogue": "यह शब्द 'शुभ' या 'सुखद' के समानार्थी है, न कि किसी देवता का नाम।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 3.744,
+            "difference_seconds": -3.256,
             "within_target": true,
-            "dialogue": "वैल्मिकी में कमल का प्रतीक शुद्धता और आध्यात्मिक उन्नति को दर्शाता है।"
+            "dialogue": "समय के साथ, यह शब्द देवता शिव के रूप में विकसित हुआ।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 3.168,
+            "difference_seconds": -3.832,
             "within_target": true,
-            "dialogue": "रामचरितमानस में मिट्टी के कुएँ से मिलने से सीता का साधारण परंतु गहरा संबंध दिखता है।"
+            "dialogue": "पौराणिक कथाओं में शिव को त्रिमूर्ति का हिस्सा माना जाता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 4.776,
+            "difference_seconds": -2.224,
             "within_target": true,
-            "dialogue": "इन दोनों दृष्टिकोणों से हमें यह समझ आता है कि कथा में प्रतीकवाद का महत्व कितना है।"
+            "dialogue": "लेकिन मूल रूप से यह शब्द केवल एक गुण था और किसी देवता से संबंधित नहीं था।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 3.744,
+            "difference_seconds": -3.256,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप राम कथा सुनें, तो दोनों संस्करणों की रोचक भिन्नता को याद रखें।"
+            "dialogue": "इस परिवर्तन को समझना हमें प्राचीन ग्रंथों के गहरे अर्थ से जोड़ता है।"
         }
     ]
 }

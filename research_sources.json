@@ -4,14 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Valmiki Ramayana",
-            "source_url": "https://www.wisdomlib.org/hinduism/book/valmiki-ramayana",
+            "source_name": "Rigveda 1.89.1",
+            "source_url": "https://www.wisdomlib.org/veda/rigveda/verse-1.89.1",
             "source_type": "primary text"
         },
         {
-            "source_name": "Ramcharitmanas",
-            "source_url": "https://www.wisdomlib.org/hinduism/book/ramcharitmanas",
-            "source_type": "primary text"
+            "source_name": "Mahabharata (English translation)",
+            "source_url": "https://www.sacred-texts.com/hin/maha/index.htm",
+            "source_type": "translation"
         }
     ]
 }

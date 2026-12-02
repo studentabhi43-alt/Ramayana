@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि राम के जन्म की कहानी दोनों ग्रंथों में अलग है?",
-        "image_prompt": "सूर्योदय के समय एक प्राचीन भारतीय मंदिर का बाहरी दृश्य, पृष्ठभूमि में धुंधली पगडंडी।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे मंदिर के द्वार से अंदर की ओर पैन करता है।",
+        "dialogue": "क्या आप जानते हैं कि शिव शब्द का मूल अर्थ क्या था?",
+        "image_prompt": "Ancient Vedic scroll with Sanskrit text, illuminated manuscript style, subtle golden background.",
+        "video_motion_prompt": "Slow pan from title to scroll.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैल्मिकी रामायण में सीता एक कमल से जन्मी, जबकि रामचरितमानस में वह मिट्टी के कुएँ से मिली।",
-        "image_prompt": "वैल्मिकी रामायण के पन्ने खुलते हुए, कमल के फूल का चित्रण।",
-        "video_motion_prompt": "कैमरा पन्ने पर ज़ूम करता है, कमल के चित्र पर फोकस।",
+        "dialogue": "पुराने ऋग्वेद में शिव को एक गुण के रूप में प्रयोग किया गया है।",
+        "image_prompt": "Close-up of Rigveda manuscript page, hand writing, 'Shiva' highlighted.",
+        "video_motion_prompt": "Zoom into text.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों कथाओं का मूल स्रोत अलग है, पर दोनों ही सीता के दिव्य गुणों पर बल देते हैं।",
-        "image_prompt": "रामचरितमानस के पन्ने खुलते हुए, मिट्टी के कुएँ का चित्रण।",
-        "video_motion_prompt": "कैमरा पन्ने पर ज़ूम करता है, कुएँ के चित्र पर फोकस।",
+        "dialogue": "यह शब्द 'शुभ' या 'सुखद' के समानार्थी है, न कि किसी देवता का नाम।",
+        "image_prompt": "Illustration of Sanskrit word 'Shiva' with translation 'auspicious' in calligraphy.",
+        "video_motion_prompt": "Rotate text to show translation.",
         "claim_refs": [
             "C1"
         ]
@@ -48,11 +48,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैल्मिकी में कमल का प्रतीक शुद्धता और आध्यात्मिक उन्नति को दर्शाता है।",
-        "image_prompt": "कमल का क्लोज़-अप, पंखुड़ियों पर प्रकाश।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पंखुड़ियों के बीच पैन करता है।",
+        "dialogue": "समय के साथ, यह शब्द देवता शिव के रूप में विकसित हुआ।",
+        "image_prompt": "Artistic depiction of ancient temple with Shiva iconography emerging.",
+        "video_motion_prompt": "Fade into temple scene.",
         "claim_refs": [
-            "C1"
+            "C2"
         ]
     },
     {
@@ -62,11 +62,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस में मिट्टी के कुएँ से मिलने से सीता का साधारण परंतु गहरा संबंध दिखता है।",
-        "image_prompt": "मिट्टी के कुएँ का क्लोज़-अप, पानी की सतह पर प्रतिबिंब।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पानी की सतह पर पैन करता है।",
+        "dialogue": "पौराणिक कथाओं में शिव को त्रिमूर्ति का हिस्सा माना जाता है।",
+        "image_prompt": "Panoramic view of a Hindu temple with Shiva statue among Trimurti.",
+        "video_motion_prompt": "Pan across temple.",
         "claim_refs": [
-            "C1"
+            "C2"
         ]
     },
     {
@@ -76,11 +76,12 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इन दोनों दृष्टिकोणों से हमें यह समझ आता है कि कथा में प्रतीकवाद का महत्व कितना है।",
-        "image_prompt": "दोनों पन्नों के बीच तुलना, वैल्मिकी और रामचरितमानस के पन्ने साथ-साथ।",
-        "video_motion_prompt": "कैमरा दोनों पन्नों के बीच बाएँ से दाएँ पैन करता है।",
+        "dialogue": "लेकिन मूल रूप से यह शब्द केवल एक गुण था और किसी देवता से संबंधित नहीं था।",
+        "image_prompt": "Contrast image: ancient Vedic text vs modern Shiva statue.",
+        "video_motion_prompt": "Split-screen transition.",
         "claim_refs": [
-            "C1"
+            "C1",
+            "C2"
         ]
     },
     {
@@ -90,11 +91,12 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो अगली बार जब आप राम कथा सुनें, तो दोनों संस्करणों की रोचक भिन्नता को याद रखें।",
-        "image_prompt": "सूर्यास्त के समय एक शांत नदी के किनारे, पृष्ठभूमि में मंदिर।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे नदी के किनारे से ऊपर की ओर पैन करता है।",
+        "dialogue": "इस परिवर्तन को समझना हमें प्राचीन ग्रंथों के गहरे अर्थ से जोड़ता है।",
+        "image_prompt": "A scholar studying Vedic manuscripts with a modern backdrop.",
+        "video_motion_prompt": "Fade out to scholar.",
         "claim_refs": [
-            "C1"
+            "C1",
+            "C2"
         ]
     }
 ]
