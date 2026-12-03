@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 26.88,
+    "actual_total_audio_seconds": 33.912,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.816,
-            "difference_seconds": -3.184,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि शिव शब्द का मूल अर्थ क्या था?"
+            "dialogue": "क्या आप जानते हैं कि पातालिपुत्रा महाभारत में युद्ध का प्रमुख केंद्र था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.096,
-            "difference_seconds": -3.904,
+            "actual_duration_seconds": 3.648,
+            "difference_seconds": -3.352,
             "within_target": true,
-            "dialogue": "पुराने ऋग्वेद में शिव को एक गुण के रूप में प्रयोग किया गया है।"
+            "dialogue": "भिश्म परवा में पातालिपुत्रा को एक रणनीतिक आधार के रूप में वर्णित किया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "यह शब्द 'शुभ' या 'सुखद' के समानार्थी है, न कि किसी देवता का नाम।"
+            "dialogue": "यह शहर युद्ध के दौरान सेनाओं के लिए एक महत्वपूर्ण लॉजिस्टिक केंद्र था।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.744,
-            "difference_seconds": -3.256,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "समय के साथ, यह शब्द देवता शिव के रूप में विकसित हुआ।"
+            "dialogue": "भिश्म परवा के अध्याय 77 में इस विवरण का उल्लेख मिलता है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.168,
-            "difference_seconds": -3.832,
+            "actual_duration_seconds": 5.424,
+            "difference_seconds": -1.576,
             "within_target": true,
-            "dialogue": "पौराणिक कथाओं में शिव को त्रिमूर्ति का हिस्सा माना जाता है।"
+            "dialogue": "स्रोत के अनुसार, पातालिपुत्रा की रणनीति ने युद्ध के परिणाम पर असर डाला।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.776,
-            "difference_seconds": -2.224,
+            "actual_duration_seconds": 5.736,
+            "difference_seconds": -1.264,
             "within_target": true,
-            "dialogue": "लेकिन मूल रूप से यह शब्द केवल एक गुण था और किसी देवता से संबंधित नहीं था।"
+            "dialogue": "लेकिन यह विवरण पातालिपुत्रा के सांस्कृतिक पहलुओं को नहीं बताता और इसके इतिहास को भी छूता नहीं।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.744,
-            "difference_seconds": -3.256,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "इस परिवर्तन को समझना हमें प्राचीन ग्रंथों के गहरे अर्थ से जोड़ता है।"
+            "dialogue": "इसलिए, पातालिपुत्रा के सैन्य महत्व पर और शोध आवश्यक है और यह विषय रोचक है।"
         }
     ]
 }
