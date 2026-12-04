@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "पातालिपुत्रा का महाभारत में रणनीतिक महत्व",
-    "title": "क्या पातालिपुत्रा था युद्ध का केंद्र? – कम ज्ञात तथ्य",
+    "topic": "बाली कांड: एक अनोखा अध्याय रामचरितमानस में",
+    "title": "रमचरितमानस का अनोखा अध्याय: बाली कांड",
     "total_scenes": 7,
-    "total_dialogue_words": 98,
+    "total_dialogue_words": 120,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"

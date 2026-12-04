@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि पातालिपुत्रा महाभारत में युद्ध का प्रमुख केंद्र था?",
-        "image_prompt": "Ancient map of India highlighting Pataliputra, with a dramatic overlay of a battlefield.",
-        "video_motion_prompt": "Slow zoom into the map, subtle panning across the region.",
+        "dialogue": "रामचरितमानस में बाली कांड नामक एक अनोखा अध्याय है, जिसे वाल्मीकि रामायण में नहीं पाया जाता।",
+        "image_prompt": "Ancient manuscript of Ramcharitmanas with Tulsidas writing, inked pages, a quill, and a candle.",
+        "video_motion_prompt": "Slow pan from left to right across the manuscript, revealing the title 'Ramcharitmanas' in Devanagari.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "भिश्म परवा में पातालिपुत्रा को एक रणनीतिक आधार के रूप में वर्णित किया गया है।",
-        "image_prompt": "Illustration of Bhishma Parva text pages with highlighted passage about Pataliputra.",
-        "video_motion_prompt": "Camera pans across the page, focusing on the highlighted text.",
+        "dialogue": "इस अध्याय में, राम बाली नामक दानव से मिलते हैं और उसके साथ संवाद करते हैं।",
+        "image_prompt": "Illustration of Rama in traditional attire meeting the demon Bali in a forest setting, with a serene background.",
+        "video_motion_prompt": "Camera zooms in on Rama and Bali, capturing their dialogue, with subtle forest ambience.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह शहर युद्ध के दौरान सेनाओं के लिए एक महत्वपूर्ण लॉजिस्टिक केंद्र था।",
-        "image_prompt": "Reconstruction of Pataliputra as a bustling military camp with soldiers and supply wagons.",
-        "video_motion_prompt": "Dynamic movement showing soldiers marching, wagons moving, slight tilt to create depth.",
+        "dialogue": "वाल्मीकि रामायण में बाली कांड का कोई उल्लेख नहीं है, जिससे दोनों ग्रंथों में अंतर स्पष्ट होता है।",
+        "image_prompt": "Close-up of a pristine Valmiki Ramayana manuscript page, with Sanskrit script, no mention of Bali.",
+        "video_motion_prompt": "Pan across the page, highlighting the absence of Bali Kanda, with a gentle focus shift.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "भिश्म परवा के अध्याय 77 में इस विवरण का उल्लेख मिलता है।",
-        "image_prompt": "Close-up of a parchment showing Chapter 77 of Bhishma Parva.",
-        "video_motion_prompt": "Zoom in on the parchment, slight rotation to reveal the text.",
+        "dialogue": "यह अंतर हमें यह सिखाता है कि धार्मिक कथाएँ समय के साथ विकसित होती हैं और नई कथाएँ जुड़ती हैं।",
+        "image_prompt": "Side-by-side comparison of Ramcharitmanas and Valmiki Ramayana manuscripts, showing differences.",
+        "video_motion_prompt": "Split-screen effect, with a subtle zoom on each manuscript, illustrating textual variations.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "स्रोत के अनुसार, पातालिपुत्रा की रणनीति ने युद्ध के परिणाम पर असर डाला।",
-        "image_prompt": "Strategic map overlay showing troop movements around Pataliputra.",
-        "video_motion_prompt": "Animated arrows moving across the map, highlighting strategic routes.",
+        "dialogue": "तुलसीदास ने बाली कांड को जोड़कर नैतिक शिक्षा और भक्ति भाव को और गहरा किया।",
+        "image_prompt": "Tulsidas seated in a monastery, pen in hand, surrounded by ancient scrolls and candles.",
+        "video_motion_prompt": "Camera pans across Tulsidas's face, then moves to the scrolls, emphasizing his contemplative expression.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "लेकिन यह विवरण पातालिपुत्रा के सांस्कृतिक पहलुओं को नहीं बताता और इसके इतिहास को भी छूता नहीं।",
-        "image_prompt": "Contrast image of Pataliputra's cultural sites vs military encampments.",
-        "video_motion_prompt": "Split-screen transition from military to cultural scenes.",
+        "dialogue": "आधुनिक विद्वान इस अंतर को सांस्कृतिक विकास और धार्मिक परंपराओं के रूप में देखते हैं।",
+        "image_prompt": "Group of modern scholars in a library, discussing manuscripts, with a digital screen showing comparative charts.",
+        "video_motion_prompt": "Camera moves among scholars, capturing animated discussions, with a focus on the digital screen.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इसलिए, पातालिपुत्रा के सैन्य महत्व पर और शोध आवश्यक है और यह विषय रोचक है।",
-        "image_prompt": "Researcher studying ancient manuscripts with a modern laptop.",
-        "video_motion_prompt": "Camera pans across the desk, focusing on the researcher and the screen.",
+        "dialogue": "इस प्रकार, बाली कांड हमें दिखाता है कि कथाएँ समय के साथ बदलती हैं, परंतु मूल संदेश स्थिर रहता है।",
+        "image_prompt": "Artistic depiction of Rama and Bali in a symbolic setting, with light and shadow, representing moral lessons.",
+        "video_motion_prompt": "Fade to black, with a soft glow on Rama and Bali, concluding the episode.",
         "claim_refs": [
             "C1"
         ]
