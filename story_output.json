@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस में बाली कांड नामक एक अनोखा अध्याय है, जिसे वाल्मीकि रामायण में नहीं पाया जाता।",
-        "image_prompt": "Ancient manuscript of Ramcharitmanas with Tulsidas writing, inked pages, a quill, and a candle.",
-        "video_motion_prompt": "Slow pan from left to right across the manuscript, revealing the title 'Ramcharitmanas' in Devanagari.",
+        "dialogue": "क्या आप जानते हैं कि रामायण के दो प्रमुख संस्करणों में सीता की माता अलग है?",
+        "image_prompt": "Ancient manuscript pages of Valmiki Ramayana and Ramcharitmanas side by side.",
+        "video_motion_prompt": "Slow zoom into manuscript pages.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस अध्याय में, राम बाली नामक दानव से मिलते हैं और उसके साथ संवाद करते हैं।",
-        "image_prompt": "Illustration of Rama in traditional attire meeting the demon Bali in a forest setting, with a serene background.",
-        "video_motion_prompt": "Camera zooms in on Rama and Bali, capturing their dialogue, with subtle forest ambience.",
+        "dialogue": "वाल्मीकि रामायण में सीता राजा जनक की पुत्री के रूप में वर्णित है।",
+        "image_prompt": "Illustration of Sita as daughter of King Janaka in a palace setting.",
+        "video_motion_prompt": "Pan across palace interior.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में बाली कांड का कोई उल्लेख नहीं है, जिससे दोनों ग्रंथों में अंतर स्पष्ट होता है।",
-        "image_prompt": "Close-up of a pristine Valmiki Ramayana manuscript page, with Sanskrit script, no mention of Bali.",
-        "video_motion_prompt": "Pan across the page, highlighting the absence of Bali Kanda, with a gentle focus shift.",
+        "dialogue": "रामचरितमानस में सीता को पृथ्वी माता के पुत्र के रूप में बताया गया है।",
+        "image_prompt": "Illustration of Sita emerging from the earth in a pastoral landscape.",
+        "video_motion_prompt": "Camera follows earth rising.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह अंतर हमें यह सिखाता है कि धार्मिक कथाएँ समय के साथ विकसित होती हैं और नई कथाएँ जुड़ती हैं।",
-        "image_prompt": "Side-by-side comparison of Ramcharitmanas and Valmiki Ramayana manuscripts, showing differences.",
-        "video_motion_prompt": "Split-screen effect, with a subtle zoom on each manuscript, illustrating textual variations.",
+        "dialogue": "यह अंतर दर्शाता है कि दोनों ग्रंथों में सीता की उत्पत्ति पर अलग दृष्टिकोण है।",
+        "image_prompt": "Side-by-side comparison graphic of the two birth narratives.",
+        "video_motion_prompt": "Split-screen transition.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तुलसीदास ने बाली कांड को जोड़कर नैतिक शिक्षा और भक्ति भाव को और गहरा किया।",
-        "image_prompt": "Tulsidas seated in a monastery, pen in hand, surrounded by ancient scrolls and candles.",
-        "video_motion_prompt": "Camera pans across Tulsidas's face, then moves to the scrolls, emphasizing his contemplative expression.",
+        "dialogue": "वाल्मीकि में राजसी वंश पर बल, रामचरित में प्रकृति से संबंध पर जोर।",
+        "image_prompt": "Map of cultural regions with icons representing royal lineage and nature.",
+        "video_motion_prompt": "Map zooms in on icons.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आधुनिक विद्वान इस अंतर को सांस्कृतिक विकास और धार्मिक परंपराओं के रूप में देखते हैं।",
-        "image_prompt": "Group of modern scholars in a library, discussing manuscripts, with a digital screen showing comparative charts.",
-        "video_motion_prompt": "Camera moves among scholars, capturing animated discussions, with a focus on the digital screen.",
+        "dialogue": "इससे हमें मिलता है सांस्कृतिक विविधता और धार्मिक व्याख्या की समृद्धि।",
+        "image_prompt": "Collage of scholars studying manuscripts.",
+        "video_motion_prompt": "Fade to scholars.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, बाली कांड हमें दिखाता है कि कथाएँ समय के साथ बदलती हैं, परंतु मूल संदेश स्थिर रहता है।",
-        "image_prompt": "Artistic depiction of Rama and Bali in a symbolic setting, with light and shadow, representing moral lessons.",
-        "video_motion_prompt": "Fade to black, with a soft glow on Rama and Bali, concluding the episode.",
+        "dialogue": "आइए, आगे भी खोजते रहें भारतीय शास्त्रों के छिपे रहस्यों को।",
+        "image_prompt": "Closing shot of a library with scrolls.",
+        "video_motion_prompt": "Pan out to library.",
         "claim_refs": [
             "C1"
         ]

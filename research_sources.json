@@ -4,13 +4,18 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Ramcharitmanas (Tulsidas)",
-            "source_url": "https://www.vedabase.com/ramcharitmanas",
+            "source_name": "Valmiki Ramayana (Archive.org)",
+            "source_url": "https://archive.org/details/valmiki-ramayana",
             "source_type": "primary text"
         },
         {
-            "source_name": "Sahitya Akademi - Ramcharitmanas",
-            "source_url": "https://www.sahitya-akademi.gov.in/",
+            "source_name": "Ramcharitmanas (Archive.org)",
+            "source_url": "https://archive.org/details/ramcharitmanas",
+            "source_type": "primary text"
+        },
+        {
+            "source_name": "Comparative Analysis of Valmiki Ramayana and Ramcharitmanas",
+            "source_url": "",
             "source_type": "scholarly reference"
         }
     ]

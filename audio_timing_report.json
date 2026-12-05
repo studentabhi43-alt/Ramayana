@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 38.472,
+    "actual_total_audio_seconds": 28.92,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.184,
-            "difference_seconds": -1.816,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "रामचरितमानस में बाली कांड नामक एक अनोखा अध्याय है, जिसे वाल्मीकि रामायण में नहीं पाया जाता।"
+            "dialogue": "क्या आप जानते हैं कि रामायण के दो प्रमुख संस्करणों में सीता की माता अलग है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "इस अध्याय में, राम बाली नामक दानव से मिलते हैं और उसके साथ संवाद करते हैं।"
+            "dialogue": "वाल्मीकि रामायण में सीता राजा जनक की पुत्री के रूप में वर्णित है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.736,
-            "difference_seconds": -1.264,
+            "actual_duration_seconds": 3.744,
+            "difference_seconds": -3.256,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में बाली कांड का कोई उल्लेख नहीं है, जिससे दोनों ग्रंथों में अंतर स्पष्ट होता है।"
+            "dialogue": "रामचरितमानस में सीता को पृथ्वी माता के पुत्र के रूप में बताया गया है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.216,
-            "difference_seconds": -0.784,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "यह अंतर हमें यह सिखाता है कि धार्मिक कथाएँ समय के साथ विकसित होती हैं और नई कथाएँ जुड़ती हैं।"
+            "dialogue": "यह अंतर दर्शाता है कि दोनों ग्रंथों में सीता की उत्पत्ति पर अलग दृष्टिकोण है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.016,
-            "difference_seconds": -1.984,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "तुलसीदास ने बाली कांड को जोड़कर नैतिक शिक्षा और भक्ति भाव को और गहरा किया।"
+            "dialogue": "वाल्मीकि में राजसी वंश पर बल, रामचरित में प्रकृति से संबंध पर जोर।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.568,
-            "difference_seconds": -1.432,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "आधुनिक विद्वान इस अंतर को सांस्कृतिक विकास और धार्मिक परंपराओं के रूप में देखते हैं।"
+            "dialogue": "इससे हमें मिलता है सांस्कृतिक विविधता और धार्मिक व्याख्या की समृद्धि।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.216,
-            "difference_seconds": -0.784,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "इस प्रकार, बाली कांड हमें दिखाता है कि कथाएँ समय के साथ बदलती हैं, परंतु मूल संदेश स्थिर रहता है।"
+            "dialogue": "आइए, आगे भी खोजते रहें भारतीय शास्त्रों के छिपे रहस्यों को।"
         }
     ]
 }
