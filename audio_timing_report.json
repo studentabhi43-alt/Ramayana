@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 28.92,
+    "actual_total_audio_seconds": 34.296,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 3.888,
+            "difference_seconds": -3.112,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि रामायण के दो प्रमुख संस्करणों में सीता की माता अलग है?"
+            "dialogue": "क्या आप जानते हैं कि सीता की जन्म कहानी दो अलग-अलग राम कथाओं में अलग है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में सीता राजा जनक की पुत्री के रूप में वर्णित है।"
+            "dialogue": "वाल्मीकि रामायण में, सीता को राजा जनक ने खेत में खोदकर पाया।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.744,
-            "difference_seconds": -3.256,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "रामचरितमानस में सीता को पृथ्वी माता के पुत्र के रूप में बताया गया है।"
+            "dialogue": "वहीं रामचरितमानस में, सीता को एक कमल से जन्म लेने की बात कही गई है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 4.776,
+            "difference_seconds": -2.224,
             "within_target": true,
-            "dialogue": "यह अंतर दर्शाता है कि दोनों ग्रंथों में सीता की उत्पत्ति पर अलग दृष्टिकोण है।"
+            "dialogue": "दोनों कथाएँ अलग समय और परंपरा की हैं, पर दोनों ही सीता को दिव्य बनाती हैं।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 5.496,
+            "difference_seconds": -1.504,
             "within_target": true,
-            "dialogue": "वाल्मीकि में राजसी वंश पर बल, रामचरित में प्रकृति से संबंध पर जोर।"
+            "dialogue": "वाल्मीकि की कथा में सीता को मिट्टी से उगते हुए दिखाया गया है, जो जनक के खेत से जुड़ी है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 6.216,
+            "difference_seconds": -0.784,
             "within_target": true,
-            "dialogue": "इससे हमें मिलता है सांस्कृतिक विविधता और धार्मिक व्याख्या की समृद्धि।"
+            "dialogue": "रामचरितमानस में कमल का प्रतीक पवित्रता और दिव्यता का है, जो सीता की शुद्धता को दर्शाता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "आइए, आगे भी खोजते रहें भारतीय शास्त्रों के छिपे रहस्यों को।"
+            "dialogue": "इसलिए, दोनों कथाएँ हमें सिखाती हैं कि सीता का जन्म भी एक गहरी आध्यात्मिक संदेश है।"
         }
     ]
 }

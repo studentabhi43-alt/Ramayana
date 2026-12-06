@@ -4,19 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Valmiki Ramayana (Archive.org)",
-            "source_url": "https://archive.org/details/valmiki-ramayana",
+            "source_name": "Valmiki Ramayana (Bala Kanda)",
+            "source_url": "https://www.sacred-texts.com/hin/ram/ram.htm",
             "source_type": "primary text"
         },
         {
-            "source_name": "Ramcharitmanas (Archive.org)",
-            "source_url": "https://archive.org/details/ramcharitmanas",
+            "source_name": "Ramcharitmanas",
+            "source_url": "https://www.sacred-texts.com/hin/rcm/rcm.htm",
             "source_type": "primary text"
-        },
-        {
-            "source_name": "Comparative Analysis of Valmiki Ramayana and Ramcharitmanas",
-            "source_url": "",
-            "source_type": "scholarly reference"
         }
     ]
 }

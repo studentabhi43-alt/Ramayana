@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि रामायण के दो प्रमुख संस्करणों में सीता की माता अलग है?",
-        "image_prompt": "Ancient manuscript pages of Valmiki Ramayana and Ramcharitmanas side by side.",
-        "video_motion_prompt": "Slow zoom into manuscript pages.",
+        "dialogue": "क्या आप जानते हैं कि सीता की जन्म कहानी दो अलग-अलग राम कथाओं में अलग है?",
+        "image_prompt": "Ancient parchment with stylized illustration of a field and a baby girl emerging.",
+        "video_motion_prompt": "Slow zoom in on the parchment, gentle pan across the illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में सीता राजा जनक की पुत्री के रूप में वर्णित है।",
-        "image_prompt": "Illustration of Sita as daughter of King Janaka in a palace setting.",
-        "video_motion_prompt": "Pan across palace interior.",
+        "dialogue": "वाल्मीकि रामायण में, सीता को राजा जनक ने खेत में खोदकर पाया।",
+        "image_prompt": "Illustration of King Janaka holding a basket, looking at a baby girl in a furrow.",
+        "video_motion_prompt": "Camera pans from the basket to the baby, slight tilt upward.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस में सीता को पृथ्वी माता के पुत्र के रूप में बताया गया है।",
-        "image_prompt": "Illustration of Sita emerging from the earth in a pastoral landscape.",
-        "video_motion_prompt": "Camera follows earth rising.",
+        "dialogue": "वहीं रामचरितमानस में, सीता को एक कमल से जन्म लेने की बात कही गई है।",
+        "image_prompt": "Vibrant depiction of a lotus flower floating on a river, with a baby girl emerging.",
+        "video_motion_prompt": "Camera slowly circles the lotus, gentle upward tilt.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह अंतर दर्शाता है कि दोनों ग्रंथों में सीता की उत्पत्ति पर अलग दृष्टिकोण है।",
-        "image_prompt": "Side-by-side comparison graphic of the two birth narratives.",
-        "video_motion_prompt": "Split-screen transition.",
+        "dialogue": "दोनों कथाएँ अलग समय और परंपरा की हैं, पर दोनों ही सीता को दिव्य बनाती हैं।",
+        "image_prompt": "Side-by-side comparison of two ancient manuscripts: Valmiki Ramayana and Ramcharitmanas.",
+        "video_motion_prompt": "Camera pans from left to right, highlighting the manuscripts.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि में राजसी वंश पर बल, रामचरित में प्रकृति से संबंध पर जोर।",
-        "image_prompt": "Map of cultural regions with icons representing royal lineage and nature.",
-        "video_motion_prompt": "Map zooms in on icons.",
+        "dialogue": "वाल्मीकि की कथा में सीता को मिट्टी से उगते हुए दिखाया गया है, जो जनक के खेत से जुड़ी है।",
+        "image_prompt": "Close-up of a furrow in a field with a baby girl emerging, surrounded by crops.",
+        "video_motion_prompt": "Camera slowly zooms in on the baby, slight side tilt.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इससे हमें मिलता है सांस्कृतिक विविधता और धार्मिक व्याख्या की समृद्धि।",
-        "image_prompt": "Collage of scholars studying manuscripts.",
-        "video_motion_prompt": "Fade to scholars.",
+        "dialogue": "रामचरितमानस में कमल का प्रतीक पवित्रता और दिव्यता का है, जो सीता की शुद्धता को दर्शाता है।",
+        "image_prompt": "Lotus flower with a baby girl inside, surrounded by golden light.",
+        "video_motion_prompt": "Camera circles the lotus, gentle zoom in.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आइए, आगे भी खोजते रहें भारतीय शास्त्रों के छिपे रहस्यों को।",
-        "image_prompt": "Closing shot of a library with scrolls.",
-        "video_motion_prompt": "Pan out to library.",
+        "dialogue": "इसलिए, दोनों कथाएँ हमें सिखाती हैं कि सीता का जन्म भी एक गहरी आध्यात्मिक संदेश है।",
+        "image_prompt": "Symbolic representation of a lotus and a field merging into one image, with a radiant aura.",
+        "video_motion_prompt": "Camera pans from lotus to field, then zooms out to reveal both.",
         "claim_refs": [
             "C1"
         ]
