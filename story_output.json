@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि सीता की जन्म कहानी दो अलग-अलग राम कथाओं में अलग है?",
-        "image_prompt": "Ancient parchment with stylized illustration of a field and a baby girl emerging.",
-        "video_motion_prompt": "Slow zoom in on the parchment, gentle pan across the illustration.",
+        "dialogue": "क्या आप जानते हैं कि वैदिक ग्रंथों में भी विष्णु का उल्लेख मिलता है?",
+        "image_prompt": "Ancient Vedic manuscript with Sanskrit text, a stylized illustration of a deity.",
+        "video_motion_prompt": "Slow pan across manuscript, subtle zoom on verse 10.85.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में, सीता को राजा जनक ने खेत में खोदकर पाया।",
-        "image_prompt": "Illustration of King Janaka holding a basket, looking at a baby girl in a furrow.",
-        "video_motion_prompt": "Camera pans from the basket to the baby, slight tilt upward.",
+        "dialogue": "Rigveda के 10वें अध्याय में एक पंक्ति है, जिसमें विष्णु को 'संसार का रक्षक' कहा गया है।",
+        "image_prompt": "Illustration of a Vedic sage reciting verses, with a stylized depiction of Vishnu.",
+        "video_motion_prompt": "Camera follows the sage's hand as he points to the text.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वहीं रामचरितमानस में, सीता को एक कमल से जन्म लेने की बात कही गई है।",
-        "image_prompt": "Vibrant depiction of a lotus flower floating on a river, with a baby girl emerging.",
-        "video_motion_prompt": "Camera slowly circles the lotus, gentle upward tilt.",
+        "dialogue": "लेकिन बाद के पुराणों में विष्णु को त्रिमूर्ति के रूप में वर्णित किया गया है।",
+        "image_prompt": "Illustration of Vishnu in three forms: Brahma, Vishnu, Shiva.",
+        "video_motion_prompt": "Camera rotates to show the three forms.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों कथाएँ अलग समय और परंपरा की हैं, पर दोनों ही सीता को दिव्य बनाती हैं।",
-        "image_prompt": "Side-by-side comparison of two ancient manuscripts: Valmiki Ramayana and Ramcharitmanas.",
-        "video_motion_prompt": "Camera pans from left to right, highlighting the manuscripts.",
+        "dialogue": "Rigveda की यह पंक्ति हमें बताती है कि विष्णु का अस्तित्व वैदिक काल से ही था।",
+        "image_prompt": "Timeline illustration from Rigveda era to Puranic era.",
+        "video_motion_prompt": "Timeline scrolls from left to right.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि की कथा में सीता को मिट्टी से उगते हुए दिखाया गया है, जो जनक के खेत से जुड़ी है।",
-        "image_prompt": "Close-up of a furrow in a field with a baby girl emerging, surrounded by crops.",
-        "video_motion_prompt": "Camera slowly zooms in on the baby, slight side tilt.",
+        "dialogue": "परंतु यह उल्लेख संक्षिप्त है और बाद के ग्रंथों की तरह विस्तृत नहीं है।",
+        "image_prompt": "Close-up of a Vedic tablet with minimal text.",
+        "video_motion_prompt": "Zoom in on the text.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस में कमल का प्रतीक पवित्रता और दिव्यता का है, जो सीता की शुद्धता को दर्शाता है।",
-        "image_prompt": "Lotus flower with a baby girl inside, surrounded by golden light.",
-        "video_motion_prompt": "Camera circles the lotus, gentle zoom in.",
+        "dialogue": "इससे स्पष्ट होता है कि विष्णु की पूजा वैदिक काल से शुरू हुई, पर उसकी भूमिका बाद में विकसित हुई।",
+        "image_prompt": "Illustration of a Vedic altar with a small deity icon.",
+        "video_motion_prompt": "Camera pans across altar.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इसलिए, दोनों कथाएँ हमें सिखाती हैं कि सीता का जन्म भी एक गहरी आध्यात्मिक संदेश है।",
-        "image_prompt": "Symbolic representation of a lotus and a field merging into one image, with a radiant aura.",
-        "video_motion_prompt": "Camera pans from lotus to field, then zooms out to reveal both.",
+        "dialogue": "तो अगली बार जब आप विष्णु की कहानी सुनें, याद रखें कि वह वैदिक ग्रंथों में भी मौजूद हैं।",
+        "image_prompt": "Modern viewer watching a Vedic scroll on a screen.",
+        "video_motion_prompt": "Camera zooms out to show viewer.",
         "claim_refs": [
             "C1"
         ]
