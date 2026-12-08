@@ -4,8 +4,13 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Rigveda (Sanskrit)",
-            "source_url": "https://www.sacred-texts.com/hin/rig/rig.htm",
+            "source_name": "Valmiki Ramayana",
+            "source_url": "https://www.sacred-texts.com/hin/rama/index.htm",
+            "source_type": "primary text"
+        },
+        {
+            "source_name": "Ramcharitmanas",
+            "source_url": "https://www.sacred-texts.com/hin/ramcharitmanas/index.htm",
             "source_type": "primary text"
         }
     ]

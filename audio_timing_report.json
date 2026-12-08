@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 31.896,
+    "actual_total_audio_seconds": 30.96,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -16,67 +16,67 @@
             "actual_duration_seconds": 3.336,
             "difference_seconds": -3.664,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि वैदिक ग्रंथों में भी विष्णु का उल्लेख मिलता है?"
+            "dialogue": "क्या रावण को एक तानाशाह या एक संत के रूप में जाना जाता है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 3.984,
+            "difference_seconds": -3.016,
             "within_target": true,
-            "dialogue": "Rigveda के 10वें अध्याय में एक पंक्ति है, जिसमें विष्णु को 'संसार का रक्षक' कहा गया है।"
+            "dialogue": "वैल्मिकी रामायण में रावण को एक दुष्ट राजा के रूप में दिखाया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "लेकिन बाद के पुराणों में विष्णु को त्रिमूर्ति के रूप में वर्णित किया गया है।"
+            "dialogue": "रमचरितमानस में रावण को एक विद्वान और शिवभक्त के रूप में वर्णित किया गया है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 4.776,
+            "difference_seconds": -2.224,
             "within_target": true,
-            "dialogue": "Rigveda की यह पंक्ति हमें बताती है कि विष्णु का अस्तित्व वैदिक काल से ही था।"
+            "dialogue": "दोनों ग्रंथों में रावण का वर्णन अलग-अलग सांस्कृतिक संदर्भों को दर्शाता है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.296,
-            "difference_seconds": -2.704,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "परंतु यह उल्लेख संक्षिप्त है और बाद के ग्रंथों की तरह विस्तृत नहीं है।"
+            "dialogue": "वैल्मिकी का वर्णन तानाशाही पर बल देता है, जबकि रमचरितमानस ज्ञान पर जोर देता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.568,
-            "difference_seconds": -1.432,
+            "actual_duration_seconds": 3.264,
+            "difference_seconds": -3.736,
             "within_target": true,
-            "dialogue": "इससे स्पष्ट होता है कि विष्णु की पूजा वैदिक काल से शुरू हुई, पर उसकी भूमिका बाद में विकसित हुई।"
+            "dialogue": "यह भिन्नता हमें रावण के चरित्र की गहरी समझ देती है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.016,
-            "difference_seconds": -1.984,
+            "actual_duration_seconds": 5.664,
+            "difference_seconds": -1.336,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप विष्णु की कहानी सुनें, याद रखें कि वह वैदिक ग्रंथों में भी मौजूद हैं।"
+            "dialogue": "दोनों ग्रंथ हमें यह सिखाते हैं कि इतिहास और धर्म में एक ही व्यक्ति के अलग पहलू हो सकते हैं।"
         }
     ]
 }
