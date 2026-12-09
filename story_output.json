@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या रावण को एक तानाशाह या एक संत के रूप में जाना जाता है?",
-        "image_prompt": "Ancient manuscript pages of Valmiki Ramayana and Ramcharitmanas side by side, inked script.",
-        "video_motion_prompt": "Slow pan across the manuscripts, subtle zoom on the title pages.",
+        "dialogue": "क्या आप जानते हैं कि महाभारत में कर्म पर एक अनोखी चर्चा है?",
+        "image_prompt": "Ancient Sanskrit manuscript of Mahabharata with a close-up of the Anushasana Parva title page, parchment texture, faint ink.",
+        "video_motion_prompt": "Slow zoom in on manuscript title, gentle panning across the parchment.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैल्मिकी रामायण में रावण को एक दुष्ट राजा के रूप में दिखाया गया है।",
-        "image_prompt": "Illustration of Ravana with a crown and a fierce expression, from a Valmiki illustration.",
-        "video_motion_prompt": "Camera pans over the illustration, highlighting the fierce features.",
+        "dialogue": "यह चर्चा अनुषासन परवा के प्रथम अध्याय में युधिष्ठिर द्वारा कही गई है।",
+        "image_prompt": "Illustration of Yudhishthira seated on a throne, holding a scroll, surrounded by sages in a forest setting.",
+        "video_motion_prompt": "Pan from left to right across Yudhishthira's throne, slight tilt to capture the scroll.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रमचरितमानस में रावण को एक विद्वान और शिवभक्त के रूप में वर्णित किया गया है।",
-        "image_prompt": "Illustration of Ravana with a scroll, chanting, and a serene expression, from a Ramcharitmanas illustration.",
-        "video_motion_prompt": "Camera slowly zooms into the scroll, showing the script.",
+        "dialogue": "वह कर्म के सिद्धांत को गहराई से समझाते हैं, जो गीता में नहीं मिलता।",
+        "image_prompt": "Depiction of Yudhishthira explaining karma to a group of listeners, with symbolic representations of action and consequence.",
+        "video_motion_prompt": "Zoom in on Yudhishthira's face, then pan to listeners, with subtle dolly.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों ग्रंथों में रावण का वर्णन अलग-अलग सांस्कृतिक संदर्भों को दर्शाता है।",
-        "image_prompt": "Side-by-side depiction of ancient India: a battlefield and a temple.",
-        "video_motion_prompt": "Camera moves from battlefield to temple, showing contrast.",
+        "dialogue": "गीता में कर्म के बारे में बात है, पर यह दृष्टिकोण अलग है।",
+        "image_prompt": "Side-by-side comparison of Bhagavad Gita and Mahabharata pages, highlighting differences in karma discussion.",
+        "video_motion_prompt": "Split-screen with Gita on left, Mahabharata on right, slight zoom to highlight text differences.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैल्मिकी का वर्णन तानाशाही पर बल देता है, जबकि रमचरितमानस ज्ञान पर जोर देता है।",
-        "image_prompt": "Split-screen: one side shows a battlefield, the other a scholar's study.",
-        "video_motion_prompt": "Camera splits and then merges, illustrating contrast.",
+        "dialogue": "अनुषासन परवा में युधिष्ठिर कहते हैं कि कर्म का फल समय पर मिलता है।",
+        "image_prompt": "Graphic representation of a tree with roots labeled 'Karma', branches labeled 'Result', showing time progression.",
+        "video_motion_prompt": "Rotate 360° around the tree, focusing on root labels, then zoom out.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह भिन्नता हमें रावण के चरित्र की गहरी समझ देती है।",
-        "image_prompt": "A scholar reading ancient texts, with a light illuminating the pages.",
-        "video_motion_prompt": "Camera slowly zooms in on the scholar's face, showing contemplation.",
+        "dialogue": "यह संदेश हमें याद दिलाता है कि कर्म के परिणामों को धैर्य से स्वीकारना चाहिए।",
+        "image_prompt": "Calm forest scene with a path, symbolizing patience, with a subtle overlay of Sanskrit verses.",
+        "video_motion_prompt": "Slow dolly forward along the forest path, with a soft focus on the path.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों ग्रंथ हमें यह सिखाते हैं कि इतिहास और धर्म में एक ही व्यक्ति के अलग पहलू हो सकते हैं।",
-        "image_prompt": "A montage of ancient manuscripts and modern scholars, symbolizing continuity of knowledge.",
-        "video_motion_prompt": "Camera pans across the montage, ending on a glowing manuscript.",
+        "dialogue": "तो चलिए, महाभारत के इस अनोखे कर्म दृष्टिकोण को गहराई से समझते हैं।",
+        "image_prompt": "A scholar in a study, reading Mahabharata, with a glowing lamp, reflecting deep contemplation.",
+        "video_motion_prompt": "Tilt down from scholar's head to the open manuscript, then fade to black.",
         "claim_refs": [
             "C1"
         ]

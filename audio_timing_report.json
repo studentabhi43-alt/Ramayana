@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 30.96,
+    "actual_total_audio_seconds": 29.016,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.336,
-            "difference_seconds": -3.664,
+            "actual_duration_seconds": 3.888,
+            "difference_seconds": -3.112,
             "within_target": true,
-            "dialogue": "क्या रावण को एक तानाशाह या एक संत के रूप में जाना जाता है?"
+            "dialogue": "क्या आप जानते हैं कि महाभारत में कर्म पर एक अनोखी चर्चा है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.984,
-            "difference_seconds": -3.016,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "वैल्मिकी रामायण में रावण को एक दुष्ट राजा के रूप में दिखाया गया है।"
+            "dialogue": "यह चर्चा अनुषासन परवा के प्रथम अध्याय में युधिष्ठिर द्वारा कही गई है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.368,
+            "difference_seconds": -2.632,
             "within_target": true,
-            "dialogue": "रमचरितमानस में रावण को एक विद्वान और शिवभक्त के रूप में वर्णित किया गया है।"
+            "dialogue": "वह कर्म के सिद्धांत को गहराई से समझाते हैं, जो गीता में नहीं मिलता।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.776,
-            "difference_seconds": -2.224,
+            "actual_duration_seconds": 3.024,
+            "difference_seconds": -3.976,
             "within_target": true,
-            "dialogue": "दोनों ग्रंथों में रावण का वर्णन अलग-अलग सांस्कृतिक संदर्भों को दर्शाता है।"
+            "dialogue": "गीता में कर्म के बारे में बात है, पर यह दृष्टिकोण अलग है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "वैल्मिकी का वर्णन तानाशाही पर बल देता है, जबकि रमचरितमानस ज्ञान पर जोर देता है।"
+            "dialogue": "अनुषासन परवा में युधिष्ठिर कहते हैं कि कर्म का फल समय पर मिलता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.264,
-            "difference_seconds": -3.736,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "यह भिन्नता हमें रावण के चरित्र की गहरी समझ देती है।"
+            "dialogue": "यह संदेश हमें याद दिलाता है कि कर्म के परिणामों को धैर्य से स्वीकारना चाहिए।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.664,
-            "difference_seconds": -1.336,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "दोनों ग्रंथ हमें यह सिखाते हैं कि इतिहास और धर्म में एक ही व्यक्ति के अलग पहलू हो सकते हैं।"
+            "dialogue": "तो चलिए, महाभारत के इस अनोखे कर्म दृष्टिकोण को गहराई से समझते हैं।"
         }
     ]
 }

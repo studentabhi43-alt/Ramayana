@@ -4,14 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Valmiki Ramayana",
-            "source_url": "https://www.sacred-texts.com/hin/rama/index.htm",
-            "source_type": "primary text"
+            "source_name": "Mahabharata (VedaPress translation)",
+            "source_url": "https://www.sacred-texts.com/hin/mg/index.htm",
+            "source_type": "translation"
         },
         {
-            "source_name": "Ramcharitmanas",
-            "source_url": "https://www.sacred-texts.com/hin/ramcharitmanas/index.htm",
-            "source_type": "primary text"
+            "source_name": "Bhagavad Gita (Swami Sivananda translation)",
+            "source_url": "https://www.sacred-texts.com/hin/gita/index.htm",
+            "source_type": "translation"
         }
     ]
 }
