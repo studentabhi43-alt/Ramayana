@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि महाभारत में कर्म पर एक अनोखी चर्चा है?",
-        "image_prompt": "Ancient Sanskrit manuscript of Mahabharata with a close-up of the Anushasana Parva title page, parchment texture, faint ink.",
-        "video_motion_prompt": "Slow zoom in on manuscript title, gentle panning across the parchment.",
+        "dialogue": "क्या आप जानते हैं कि काली देवी का व्रत प्राचीन वेदों में भी मिलता है?",
+        "image_prompt": "Ancient Vedic manuscript page with Sanskrit text, illuminated with gold leaf, close-up.",
+        "video_motion_prompt": "Slow pan across the manuscript, subtle zoom to highlight the title.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह चर्चा अनुषासन परवा के प्रथम अध्याय में युधिष्ठिर द्वारा कही गई है।",
-        "image_prompt": "Illustration of Yudhishthira seated on a throne, holding a scroll, surrounded by sages in a forest setting.",
-        "video_motion_prompt": "Pan from left to right across Yudhishthira's throne, slight tilt to capture the scroll.",
+        "dialogue": "अथर्ववेद में 10.1.1 श्लोक काली को समर्पित है, जो रात की रानी है।",
+        "image_prompt": "Illustration of a Vedic sage chanting, with a stylized depiction of Kali as a night goddess.",
+        "video_motion_prompt": "Camera follows the sage's hand as he lifts a Vedic bowl, gentle tilt upward.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वह कर्म के सिद्धांत को गहराई से समझाते हैं, जो गीता में नहीं मिलता।",
-        "image_prompt": "Depiction of Yudhishthira explaining karma to a group of listeners, with symbolic representations of action and consequence.",
-        "video_motion_prompt": "Zoom in on Yudhishthira's face, then pan to listeners, with subtle dolly.",
+        "dialogue": "यह श्लोक दर्शाता है कि काली का पूजन प्राचीन काल से होता आ रहा है।",
+        "image_prompt": "A stylized ancient Vedic altar with offerings, surrounded by dark clouds symbolizing night.",
+        "video_motion_prompt": "Slow rotation around the altar, light flickering to mimic candle flames.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "गीता में कर्म के बारे में बात है, पर यह दृष्टिकोण अलग है।",
-        "image_prompt": "Side-by-side comparison of Bhagavad Gita and Mahabharata pages, highlighting differences in karma discussion.",
-        "video_motion_prompt": "Split-screen with Gita on left, Mahabharata on right, slight zoom to highlight text differences.",
+        "dialogue": "परंतु यह काली रात की देवी है, न कि बाद में पौराणिक काली।",
+        "image_prompt": "Contrast illustration: ancient Kali as a night goddess vs later mythological Kali with trident.",
+        "video_motion_prompt": "Split-screen effect, left side ancient, right side modern, subtle transition.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अनुषासन परवा में युधिष्ठिर कहते हैं कि कर्म का फल समय पर मिलता है।",
-        "image_prompt": "Graphic representation of a tree with roots labeled 'Karma', branches labeled 'Result', showing time progression.",
-        "video_motion_prompt": "Rotate 360° around the tree, focusing on root labels, then zoom out.",
+        "dialogue": "आज भी कई वेदियों पर काली का मन्त्र जप किया जाता है।",
+        "image_prompt": "Modern Hindu household altar with Kali idol, incense smoke rising.",
+        "video_motion_prompt": "Camera pans from the idol to the incense, gentle upward motion.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह संदेश हमें याद दिलाता है कि कर्म के परिणामों को धैर्य से स्वीकारना चाहिए।",
-        "image_prompt": "Calm forest scene with a path, symbolizing patience, with a subtle overlay of Sanskrit verses.",
-        "video_motion_prompt": "Slow dolly forward along the forest path, with a soft focus on the path.",
+        "dialogue": "इस प्रकार, काली की पूजा वेदों से शुरू हुई और बाद में विकसित हुई।",
+        "image_prompt": "Timeline graphic showing evolution from Vedic Kali to Puranic Kali.",
+        "video_motion_prompt": "Animated arrows moving along timeline, highlighting key dates.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो चलिए, महाभारत के इस अनोखे कर्म दृष्टिकोण को गहराई से समझते हैं।",
-        "image_prompt": "A scholar in a study, reading Mahabharata, with a glowing lamp, reflecting deep contemplation.",
-        "video_motion_prompt": "Tilt down from scholar's head to the open manuscript, then fade to black.",
+        "dialogue": "अधिक रोचक वेद ज्ञान के लिए हमारे चैनल को सब्सक्राइब करें!",
+        "image_prompt": "YouTube channel logo with subscribe button, surrounded by Vedic symbols.",
+        "video_motion_prompt": "Zoom in on subscribe button, light pulse effect.",
         "claim_refs": [
             "C1"
         ]

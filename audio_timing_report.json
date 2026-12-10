@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 29.016,
+    "actual_total_audio_seconds": 27.768,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.888,
-            "difference_seconds": -3.112,
+            "actual_duration_seconds": 3.336,
+            "difference_seconds": -3.664,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि महाभारत में कर्म पर एक अनोखी चर्चा है?"
+            "dialogue": "क्या आप जानते हैं कि काली देवी का व्रत प्राचीन वेदों में भी मिलता है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 5.904,
+            "difference_seconds": -1.096,
             "within_target": true,
-            "dialogue": "यह चर्चा अनुषासन परवा के प्रथम अध्याय में युधिष्ठिर द्वारा कही गई है।"
+            "dialogue": "अथर्ववेद में 10.1.1 श्लोक काली को समर्पित है, जो रात की रानी है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.368,
-            "difference_seconds": -2.632,
+            "actual_duration_seconds": 3.984,
+            "difference_seconds": -3.016,
             "within_target": true,
-            "dialogue": "वह कर्म के सिद्धांत को गहराई से समझाते हैं, जो गीता में नहीं मिलता।"
+            "dialogue": "यह श्लोक दर्शाता है कि काली का पूजन प्राचीन काल से होता आ रहा है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.024,
-            "difference_seconds": -3.976,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "गीता में कर्म के बारे में बात है, पर यह दृष्टिकोण अलग है।"
+            "dialogue": "परंतु यह काली रात की देवी है, न कि बाद में पौराणिक काली।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "अनुषासन परवा में युधिष्ठिर कहते हैं कि कर्म का फल समय पर मिलता है।"
+            "dialogue": "आज भी कई वेदियों पर काली का मन्त्र जप किया जाता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "यह संदेश हमें याद दिलाता है कि कर्म के परिणामों को धैर्य से स्वीकारना चाहिए।"
+            "dialogue": "इस प्रकार, काली की पूजा वेदों से शुरू हुई और बाद में विकसित हुई।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 3.408,
+            "difference_seconds": -3.592,
             "within_target": true,
-            "dialogue": "तो चलिए, महाभारत के इस अनोखे कर्म दृष्टिकोण को गहराई से समझते हैं।"
+            "dialogue": "अधिक रोचक वेद ज्ञान के लिए हमारे चैनल को सब्सक्राइब करें!"
         }
     ]
 }
