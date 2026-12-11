@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 27.768,
+    "actual_total_audio_seconds": 29.112,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.336,
-            "difference_seconds": -3.664,
+            "actual_duration_seconds": 3.408,
+            "difference_seconds": -3.592,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि काली देवी का व्रत प्राचीन वेदों में भी मिलता है?"
+            "dialogue": "क्या आपने सुना है कि महाभारत में युधिष्ठिर का एक अनकहा पुत्र था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.904,
-            "difference_seconds": -1.096,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "अथर्ववेद में 10.1.1 श्लोक काली को समर्पित है, जो रात की रानी है।"
+            "dialogue": "उसका नाम सत्याजीत था, जिसे संगह परवा में उल्लेख किया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.984,
-            "difference_seconds": -3.016,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "यह श्लोक दर्शाता है कि काली का पूजन प्राचीन काल से होता आ रहा है।"
+            "dialogue": "संगह परवा के पहले अध्याय में यह नाम स्पष्ट रूप से मिलता है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "परंतु यह काली रात की देवी है, न कि बाद में पौराणिक काली।"
+            "dialogue": "युधिष्ठिर के इस पुत्र का उल्लेख अन्य पौराणिक कथाओं में नहीं मिलता।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 5.808,
+            "difference_seconds": -1.192,
             "within_target": true,
-            "dialogue": "आज भी कई वेदियों पर काली का मन्त्र जप किया जाता है।"
+            "dialogue": "इसलिए सत्याजीत की कहानी अक्सर अनदेखी रह जाती है, और इतिहास में कम चर्चा होती है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "इस प्रकार, काली की पूजा वेदों से शुरू हुई और बाद में विकसित हुई।"
+            "dialogue": "महाभारत के इस उल्लेख से हमें प्राचीन कथाओं की गहराई का पता चलता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.408,
-            "difference_seconds": -3.592,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "अधिक रोचक वेद ज्ञान के लिए हमारे चैनल को सब्सक्राइब करें!"
+            "dialogue": "सत्याजीत की कहानी को फिर से खोजें, और महाभारत की नई परतें खोलें।"
         }
     ]
 }

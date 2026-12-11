@@ -4,9 +4,9 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Atharva Veda Samhita (Sanskrit)",
-            "source_url": "https://www.sacred-texts.com/hin/av/",
-            "source_type": "primary text"
+            "source_name": "Mahabharata (English translation by Kisari Mohan Ganguli, 1883-1889)",
+            "source_url": "https://www.sacred-texts.com/hin/mab/index.htm",
+            "source_type": "primary text / translation"
         }
     ]
 }

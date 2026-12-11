@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि काली देवी का व्रत प्राचीन वेदों में भी मिलता है?",
-        "image_prompt": "Ancient Vedic manuscript page with Sanskrit text, illuminated with gold leaf, close-up.",
-        "video_motion_prompt": "Slow pan across the manuscript, subtle zoom to highlight the title.",
+        "dialogue": "क्या आपने सुना है कि महाभारत में युधिष्ठिर का एक अनकहा पुत्र था?",
+        "image_prompt": "Ancient Sanskrit manuscript of Mahabharata with a close-up of the Sangha Parva opening page.",
+        "video_motion_prompt": "Slow zoom into the manuscript page.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अथर्ववेद में 10.1.1 श्लोक काली को समर्पित है, जो रात की रानी है।",
-        "image_prompt": "Illustration of a Vedic sage chanting, with a stylized depiction of Kali as a night goddess.",
-        "video_motion_prompt": "Camera follows the sage's hand as he lifts a Vedic bowl, gentle tilt upward.",
+        "dialogue": "उसका नाम सत्याजीत था, जिसे संगह परवा में उल्लेख किया गया है।",
+        "image_prompt": "Illustration of Yudhishthira seated in a royal court, with a young prince beside him.",
+        "video_motion_prompt": "Pan across the illustration, focusing on Yudhishthira and the prince.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह श्लोक दर्शाता है कि काली का पूजन प्राचीन काल से होता आ रहा है।",
-        "image_prompt": "A stylized ancient Vedic altar with offerings, surrounded by dark clouds symbolizing night.",
-        "video_motion_prompt": "Slow rotation around the altar, light flickering to mimic candle flames.",
+        "dialogue": "संगह परवा के पहले अध्याय में यह नाम स्पष्ट रूप से मिलता है।",
+        "image_prompt": "Handwritten Sanskrit verse from Sangha Parva, showing the name 'सत्याजीत' highlighted.",
+        "video_motion_prompt": "Close-up of the highlighted Sanskrit text, with a subtle pan left to right.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "परंतु यह काली रात की देवी है, न कि बाद में पौराणिक काली।",
-        "image_prompt": "Contrast illustration: ancient Kali as a night goddess vs later mythological Kali with trident.",
-        "video_motion_prompt": "Split-screen effect, left side ancient, right side modern, subtle transition.",
+        "dialogue": "युधिष्ठिर के इस पुत्र का उल्लेख अन्य पौराणिक कथाओं में नहीं मिलता।",
+        "image_prompt": "Comparison chart of characters mentioned in Mahabharata vs Puranas, highlighting Satyajit absence.",
+        "video_motion_prompt": "Static image with a slight zoom in on the chart.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आज भी कई वेदियों पर काली का मन्त्र जप किया जाता है।",
-        "image_prompt": "Modern Hindu household altar with Kali idol, incense smoke rising.",
-        "video_motion_prompt": "Camera pans from the idol to the incense, gentle upward motion.",
+        "dialogue": "इसलिए सत्याजीत की कहानी अक्सर अनदेखी रह जाती है, और इतिहास में कम चर्चा होती है।",
+        "image_prompt": "A scholar in a library, flipping through a Mahabharata volume, looking puzzled.",
+        "video_motion_prompt": "Camera slowly pans up from the scholar's face to the open book.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, काली की पूजा वेदों से शुरू हुई और बाद में विकसित हुई।",
-        "image_prompt": "Timeline graphic showing evolution from Vedic Kali to Puranic Kali.",
-        "video_motion_prompt": "Animated arrows moving along timeline, highlighting key dates.",
+        "dialogue": "महाभारत के इस उल्लेख से हमें प्राचीन कथाओं की गहराई का पता चलता है।",
+        "image_prompt": "A panoramic view of ancient Indian scrolls stacked in a temple archive.",
+        "video_motion_prompt": "Wide shot with a gentle dolly in toward the scrolls.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अधिक रोचक वेद ज्ञान के लिए हमारे चैनल को सब्सक्राइब करें!",
-        "image_prompt": "YouTube channel logo with subscribe button, surrounded by Vedic symbols.",
-        "video_motion_prompt": "Zoom in on subscribe button, light pulse effect.",
+        "dialogue": "सत्याजीत की कहानी को फिर से खोजें, और महाभारत की नई परतें खोलें।",
+        "image_prompt": "A modern researcher writing notes on a tablet, with Mahabharata text in background.",
+        "video_motion_prompt": "Camera follows the researcher as they write, then pulls back to reveal the Mahabharata.",
         "claim_refs": [
             "C1"
         ]
