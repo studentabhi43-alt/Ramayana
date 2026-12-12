@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 29.112,
+    "actual_total_audio_seconds": 33.072,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.408,
-            "difference_seconds": -3.592,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "क्या आपने सुना है कि महाभारत में युधिष्ठिर का एक अनकहा पुत्र था?"
+            "dialogue": "क्या आप जानते हैं कि सीता की उत्पत्ति के बारे में एक रहस्यमय कहानी है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 3.408,
+            "difference_seconds": -3.592,
             "within_target": true,
-            "dialogue": "उसका नाम सत्याजीत था, जिसे संगह परवा में उल्लेख किया गया है।"
+            "dialogue": "वैल्मीकी रामायण में सीता को धरती से जन्म लेने वाली बताई गई है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 4.848,
+            "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "संगह परवा के पहले अध्याय में यह नाम स्पष्ट रूप से मिलता है।"
+            "dialogue": "पर तुर्सिदास के रामचरितमानस में, सीता को गंगा के कमल से जन्म लेने का वर्णन है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "युधिष्ठिर के इस पुत्र का उल्लेख अन्य पौराणिक कथाओं में नहीं मिलता।"
+            "dialogue": "यह भिन्न कथा दर्शाती है कि कैसे क्षेत्रीय परंपराएँ पात्रों को नया रूप देती हैं।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.808,
-            "difference_seconds": -1.192,
+            "actual_duration_seconds": 4.848,
+            "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "इसलिए सत्याजीत की कहानी अक्सर अनदेखी रह जाती है, और इतिहास में कम चर्चा होती है।"
+            "dialogue": "रामचरितमानस की यह कहानी हमें बताती है कि साहित्य में समय के साथ बदलाव संभव है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "महाभारत के इस उल्लेख से हमें प्राचीन कथाओं की गहराई का पता चलता है।"
+            "dialogue": "लेकिन यह तथ्य सभी संस्करणों में समान नहीं है, इसलिए हमें सावधानी से अध्ययन करना चाहिए।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 5.184,
+            "difference_seconds": -1.816,
             "within_target": true,
-            "dialogue": "सत्याजीत की कहानी को फिर से खोजें, और महाभारत की नई परतें खोलें।"
+            "dialogue": "इस रोचक अंतर को जानकर हम भारतीय पौराणिक कथाओं की समृद्ध विविधता को समझ सकते हैं।"
         }
     ]
 }

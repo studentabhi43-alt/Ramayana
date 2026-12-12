@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आपने सुना है कि महाभारत में युधिष्ठिर का एक अनकहा पुत्र था?",
-        "image_prompt": "Ancient Sanskrit manuscript of Mahabharata with a close-up of the Sangha Parva opening page.",
-        "video_motion_prompt": "Slow zoom into the manuscript page.",
+        "dialogue": "क्या आप जानते हैं कि सीता की उत्पत्ति के बारे में एक रहस्यमय कहानी है?",
+        "image_prompt": "A close-up of an ancient manuscript page from Valmiki Ramayana, with faded Sanskrit script and a faint illustration of a woman emerging from the earth.",
+        "video_motion_prompt": "Slow zoom in on the manuscript page, gentle pan to the illustration, soft ambient lighting.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "उसका नाम सत्याजीत था, जिसे संगह परवा में उल्लेख किया गया है।",
-        "image_prompt": "Illustration of Yudhishthira seated in a royal court, with a young prince beside him.",
-        "video_motion_prompt": "Pan across the illustration, focusing on Yudhishthira and the prince.",
+        "dialogue": "वैल्मीकी रामायण में सीता को धरती से जन्म लेने वाली बताई गई है।",
+        "image_prompt": "Illustration of Sita emerging from the earth, surrounded by lush trees and a radiant sun, depicted in traditional Indian miniature style.",
+        "video_motion_prompt": "Pan across the illustration, slight tilt to emphasize the earth motif, warm color grading.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "संगह परवा के पहले अध्याय में यह नाम स्पष्ट रूप से मिलता है।",
-        "image_prompt": "Handwritten Sanskrit verse from Sangha Parva, showing the name 'सत्याजीत' highlighted.",
-        "video_motion_prompt": "Close-up of the highlighted Sanskrit text, with a subtle pan left to right.",
+        "dialogue": "पर तुर्सिदास के रामचरितमानस में, सीता को गंगा के कमल से जन्म लेने का वर्णन है।",
+        "image_prompt": "Illustration of Sita emerging from a lotus flower floating on the Ganges, with rippling water and a serene background.",
+        "video_motion_prompt": "Slow dolly in towards the lotus, subtle ripple effect on the water, cool blue tones.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "युधिष्ठिर के इस पुत्र का उल्लेख अन्य पौराणिक कथाओं में नहीं मिलता।",
-        "image_prompt": "Comparison chart of characters mentioned in Mahabharata vs Puranas, highlighting Satyajit absence.",
-        "video_motion_prompt": "Static image with a slight zoom in on the chart.",
+        "dialogue": "यह भिन्न कथा दर्शाती है कि कैसे क्षेत्रीय परंपराएँ पात्रों को नया रूप देती हैं।",
+        "image_prompt": "Split-screen comparison of the two illustrations: one of Sita from earth, one from lotus, with a subtle overlay of regional motifs.",
+        "video_motion_prompt": "Crossfade between the two images, slight zoom on each side, balanced composition.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इसलिए सत्याजीत की कहानी अक्सर अनदेखी रह जाती है, और इतिहास में कम चर्चा होती है।",
-        "image_prompt": "A scholar in a library, flipping through a Mahabharata volume, looking puzzled.",
-        "video_motion_prompt": "Camera slowly pans up from the scholar's face to the open book.",
+        "dialogue": "रामचरितमानस की यह कहानी हमें बताती है कि साहित्य में समय के साथ बदलाव संभव है।",
+        "image_prompt": "A montage of old manuscripts, a quill, and a modern digital tablet displaying the same text, symbolizing continuity and change.",
+        "video_motion_prompt": "Fade from manuscript to tablet, gentle pan across the screen, warm to cool color transition.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महाभारत के इस उल्लेख से हमें प्राचीन कथाओं की गहराई का पता चलता है।",
-        "image_prompt": "A panoramic view of ancient Indian scrolls stacked in a temple archive.",
-        "video_motion_prompt": "Wide shot with a gentle dolly in toward the scrolls.",
+        "dialogue": "लेकिन यह तथ्य सभी संस्करणों में समान नहीं है, इसलिए हमें सावधानी से अध्ययन करना चाहिए।",
+        "image_prompt": "A scholar in a library, surrounded by stacks of books, holding a magnifying glass over a manuscript page.",
+        "video_motion_prompt": "Slow dolly in on the scholar, focus shift to the magnifying glass, soft focus effect.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "सत्याजीत की कहानी को फिर से खोजें, और महाभारत की नई परतें खोलें।",
-        "image_prompt": "A modern researcher writing notes on a tablet, with Mahabharata text in background.",
-        "video_motion_prompt": "Camera follows the researcher as they write, then pulls back to reveal the Mahabharata.",
+        "dialogue": "इस रोचक अंतर को जानकर हम भारतीय पौराणिक कथाओं की समृद्ध विविधता को समझ सकते हैं।",
+        "image_prompt": "A panoramic view of a temple with carvings of Sita, surrounded by diverse cultural symbols and people from different regions.",
+        "video_motion_prompt": "Wide panoramic sweep, gentle upward tilt, vibrant color palette to showcase diversity.",
         "claim_refs": [
             "C1"
         ]
