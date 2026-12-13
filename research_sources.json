@@ -4,13 +4,13 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Ramcharitmanas (Sacred Texts)",
-            "source_url": "https://www.sacred-texts.com/hin/rcm/index.htm",
+            "source_name": "Ramcharitmanas",
+            "source_url": "https://www.sacred-texts.com/hin/rcm/rcm.htm",
             "source_type": "primary text"
         },
         {
-            "source_name": "Valmiki Ramayana (Sacred Texts)",
-            "source_url": "https://www.sacred-texts.com/hin/ram/index.htm",
+            "source_name": "Valmiki Ramayana",
+            "source_url": "https://www.sacred-texts.com/hin/ram/ram.htm",
             "source_type": "primary text"
         }
     ]

@@ -2,31 +2,31 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 33.072,
+    "actual_total_audio_seconds": 28.872,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 2.784,
+            "difference_seconds": -4.216,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि सीता की उत्पत्ति के बारे में एक रहस्यमय कहानी है?"
+            "dialogue": "क्या आपने सुना है कि सिता का जन्म एक कमल से हुआ था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.408,
-            "difference_seconds": -3.592,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "वैल्मीकी रामायण में सीता को धरती से जन्म लेने वाली बताई गई है।"
+            "dialogue": "रामचरितमानस में यह कहानी स्पष्ट रूप से बताई गई है सभी पाठकों के लिए."
         },
         {
             "scene_id": "3",
@@ -36,47 +36,47 @@
             "actual_duration_seconds": 4.848,
             "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "पर तुर्सिदास के रामचरितमानस में, सीता को गंगा के कमल से जन्म लेने का वर्णन है।"
+            "dialogue": "इसके विपरीत, वाल्मीकि रामायण में सिता को एक खलिहान में पाया गया."
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 3.984,
+            "difference_seconds": -3.016,
             "within_target": true,
-            "dialogue": "यह भिन्न कथा दर्शाती है कि कैसे क्षेत्रीय परंपराएँ पात्रों को नया रूप देती हैं।"
+            "dialogue": "दोनों ग्रंथों के यह भिन्न विवरण हमें परंपरा की समृद्धि दिखाते हैं."
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 3.816,
+            "difference_seconds": -3.184,
             "within_target": true,
-            "dialogue": "रामचरितमानस की यह कहानी हमें बताती है कि साहित्य में समय के साथ बदलाव संभव है।"
+            "dialogue": "रामचरितमानस के अनुसार, कमल से जन्म सिता को दिव्य गुण देता है."
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 5.256,
+            "difference_seconds": -1.744,
             "within_target": true,
-            "dialogue": "लेकिन यह तथ्य सभी संस्करणों में समान नहीं है, इसलिए हमें सावधानी से अध्ययन करना चाहिए।"
+            "dialogue": "वाल्मीकि में सिता को मिट्टी से उगते हुए दिखाया गया है, जो साधारणता को दर्शाता है."
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.184,
-            "difference_seconds": -1.816,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "इस रोचक अंतर को जानकर हम भारतीय पौराणिक कथाओं की समृद्ध विविधता को समझ सकते हैं।"
+            "dialogue": "इन दोनों कथाओं से हमें मिलता है भारतीय साहित्य की विविधता का साक्ष्य."
         }
     ]
 }

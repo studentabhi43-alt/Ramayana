@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि सीता की उत्पत्ति के बारे में एक रहस्यमय कहानी है?",
-        "image_prompt": "A close-up of an ancient manuscript page from Valmiki Ramayana, with faded Sanskrit script and a faint illustration of a woman emerging from the earth.",
-        "video_motion_prompt": "Slow zoom in on the manuscript page, gentle pan to the illustration, soft ambient lighting.",
+        "dialogue": "क्या आपने सुना है कि सिता का जन्म एक कमल से हुआ था?",
+        "image_prompt": "एक प्राचीन भारतीय पांडुलिपि पर खुलते हुए कमल के फूल का क्लोज़-अप, पृष्ठभूमि में हल्की धुंध।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठ पर पैन करता है, कमल के फूल पर ज़ूम इन।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वैल्मीकी रामायण में सीता को धरती से जन्म लेने वाली बताई गई है।",
-        "image_prompt": "Illustration of Sita emerging from the earth, surrounded by lush trees and a radiant sun, depicted in traditional Indian miniature style.",
-        "video_motion_prompt": "Pan across the illustration, slight tilt to emphasize the earth motif, warm color grading.",
+        "dialogue": "रामचरितमानस में यह कहानी स्पष्ट रूप से बताई गई है सभी पाठकों के लिए.",
+        "image_prompt": "रामचरितमानस की पांडुलिपि के पृष्ठ पर कमल के फूल से सिता के जन्म का दृश्य.",
+        "video_motion_prompt": "कैमरा पृष्ठ के बीच से बाएँ से दाएँ पैन करता है, पांडुलिपि के अक्षरों को दिखाता है।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "पर तुर्सिदास के रामचरितमानस में, सीता को गंगा के कमल से जन्म लेने का वर्णन है।",
-        "image_prompt": "Illustration of Sita emerging from a lotus flower floating on the Ganges, with rippling water and a serene background.",
-        "video_motion_prompt": "Slow dolly in towards the lotus, subtle ripple effect on the water, cool blue tones.",
+        "dialogue": "इसके विपरीत, वाल्मीकि रामायण में सिता को एक खलिहान में पाया गया.",
+        "image_prompt": "वाल्मीकि रामायण के पृष्ठ पर सिता को खलिहान में खोजते हुए दृश्य.",
+        "video_motion_prompt": "कैमरा पृष्ठ के ऊपर से नीचे पैन करता है, खलिहान के चित्र को दिखाता है।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह भिन्न कथा दर्शाती है कि कैसे क्षेत्रीय परंपराएँ पात्रों को नया रूप देती हैं।",
-        "image_prompt": "Split-screen comparison of the two illustrations: one of Sita from earth, one from lotus, with a subtle overlay of regional motifs.",
-        "video_motion_prompt": "Crossfade between the two images, slight zoom on each side, balanced composition.",
+        "dialogue": "दोनों ग्रंथों के यह भिन्न विवरण हमें परंपरा की समृद्धि दिखाते हैं.",
+        "image_prompt": "दोनों पांडुलिपियों के पृष्ठों को एक साथ दिखाते हुए, एक तरफ रामचरितमानस, दूसरी तरफ वाल्मीकि.",
+        "video_motion_prompt": "कैमरा दोनों पृष्ठों के बीच से ज़ूम आउट करता है, दोनों को समान रूप से दिखाता है।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस की यह कहानी हमें बताती है कि साहित्य में समय के साथ बदलाव संभव है।",
-        "image_prompt": "A montage of old manuscripts, a quill, and a modern digital tablet displaying the same text, symbolizing continuity and change.",
-        "video_motion_prompt": "Fade from manuscript to tablet, gentle pan across the screen, warm to cool color transition.",
+        "dialogue": "रामचरितमानस के अनुसार, कमल से जन्म सिता को दिव्य गुण देता है.",
+        "image_prompt": "कमल के फूल से उभरती सिता की चित्रकला, पृष्ठभूमि में दिव्य प्रकाश.",
+        "video_motion_prompt": "कैमरा धीरे-धीरे कमल के फूल से सिता की आकृति पर ज़ूम करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "लेकिन यह तथ्य सभी संस्करणों में समान नहीं है, इसलिए हमें सावधानी से अध्ययन करना चाहिए।",
-        "image_prompt": "A scholar in a library, surrounded by stacks of books, holding a magnifying glass over a manuscript page.",
-        "video_motion_prompt": "Slow dolly in on the scholar, focus shift to the magnifying glass, soft focus effect.",
+        "dialogue": "वाल्मीकि में सिता को मिट्टी से उगते हुए दिखाया गया है, जो साधारणता को दर्शाता है.",
+        "image_prompt": "मिट्टी से उगती सिता की चित्रकला, साधारण ग्रामीण परिदृश्य के साथ.",
+        "video_motion_prompt": "कैमरा पृष्ठभूमि में मिट्टी के रंगों पर पैन करता है, सिता की आकृति पर फोकस करता है।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस रोचक अंतर को जानकर हम भारतीय पौराणिक कथाओं की समृद्ध विविधता को समझ सकते हैं।",
-        "image_prompt": "A panoramic view of a temple with carvings of Sita, surrounded by diverse cultural symbols and people from different regions.",
-        "video_motion_prompt": "Wide panoramic sweep, gentle upward tilt, vibrant color palette to showcase diversity.",
+        "dialogue": "इन दोनों कथाओं से हमें मिलता है भारतीय साहित्य की विविधता का साक्ष्य.",
+        "image_prompt": "भारतीय पांडुलिपियों के पृष्ठों का एक कोलाज, विविधता को दर्शाते हुए.",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठों के बीच से पैन करता है, कोलाज को दिखाता है.",
         "claim_refs": [
             "C1"
         ]

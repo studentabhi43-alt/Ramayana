@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "Sita's Birth: Valmiki vs Ramcharitmanas",
-    "title": "सीता का रहस्यमय जन्म: वैल्मीकी बनाम रामचरितमानस",
+    "topic": "Origin of Sita in Ramcharitmanas vs Valmiki Ramayana",
+    "title": "सिता की अनोखी उत्पत्ति: रामचरितमानस बनाम वाल्मीकि रामायण",
     "total_scenes": 7,
-    "total_dialogue_words": 107,
+    "total_dialogue_words": 92,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"
