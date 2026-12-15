@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 44.376,
+    "actual_total_audio_seconds": 28.536,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
-    "all_scenes_within_target": false,
-    "final_duration_within_target": true,
+    "all_scenes_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि राम के जन्म की कहानी दो अलग-अलग ग्रंथों में अलग है?"
+            "dialogue": "क्या आप जानते हैं कि महाभारत में भी वही मृत्युंजयी मंत्र है जो ऋग्वेद में मिलता है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.664,
-            "difference_seconds": -1.336,
+            "actual_duration_seconds": 4.368,
+            "difference_seconds": -2.632,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में सीता को खेत में पाया गया, जबकि रामचरितमानस में वह एक तालाब में जन्मी।"
+            "dialogue": "ऋग्वेद के दसवें मंडल में एक स्तुति है, जिसे मृत्युंजयी कहा जाता है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.864,
-            "difference_seconds": -0.136,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "वाल्मीकि के अनुसार, राजा जनक ने सीता को मिट्टी के गड्ढे में खोजा, जबकि रामचरितमानस में वह जल में प्रकट हुई।"
+            "dialogue": "महाभारत के शान्ति परवा में भी इसी मंत्र का उल्लेख मिलता है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.568,
-            "difference_seconds": -1.432,
+            "actual_duration_seconds": 4.848,
+            "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "यह अंतर हमें बताता है कि प्राचीन कथाएँ किस प्रकार सांस्कृतिक संदर्भ के अनुसार बदलती हैं।"
+            "dialogue": "यह दिखाता है कि प्राचीन ग्रंथों में एक ही आध्यात्मिक संदेश कैसे प्रकट हुआ।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 8.856,
-            "difference_seconds": 1.856,
-            "within_target": false,
-            "dialogue": "वाल्मीकि रामायण, सर्ग 1, अध्याय 1, श्लोक 1-2; रामचरितमानस, सर्ग 1, अध्याय 1, श्लोक 1-2।"
+            "actual_duration_seconds": 3.336,
+            "difference_seconds": -3.664,
+            "within_target": true,
+            "dialogue": "लेकिन विद्वानों का कहना है कि यह जोड़ बाद में हुआ हो सकता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.968,
-            "difference_seconds": 0.968,
+            "actual_duration_seconds": 3.744,
+            "difference_seconds": -3.256,
             "within_target": true,
-            "dialogue": "दोनों ग्रंथों की यह भिन्नता हमें यह सिखाती है कि कथा के मूल तत्व समान रहते हैं, पर प्रस्तुति भिन्न हो सकती है।"
+            "dialogue": "फिर भी, यह हमें प्राचीन ज्ञान की निरंतरता का अनुभव कराता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप रामायण पढ़ें, तो दोनों संस्करणों को एक साथ देखें।"
+            "dialogue": "तो अगली बार जब आप मंत्र पाठ करें, तो याद रखें इसकी गहरी जड़ें।"
         }
     ]
 }
