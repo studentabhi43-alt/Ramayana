@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 28.536,
+    "actual_total_audio_seconds": 40.872,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 7.176,
+            "difference_seconds": 0.176,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि महाभारत में भी वही मृत्युंजयी मंत्र है जो ऋग्वेद में मिलता है?"
+            "dialogue": "क्या आप जानते हैं कि रामायण की दो प्रमुख कथाएँ, वाल्मीकि और तुलसीदास, सिता के चरित्र को अलग ढंग से दिखाती हैं?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.368,
-            "difference_seconds": -2.632,
+            "actual_duration_seconds": 6.864,
+            "difference_seconds": -0.136,
             "within_target": true,
-            "dialogue": "ऋग्वेद के दसवें मंडल में एक स्तुति है, जिसे मृत्युंजयी कहा जाता है।"
+            "dialogue": "वाल्मीकि रामायण में सिता को शुद्ध और सरल रूप में दर्शाया गया है, जबकि तुलसीदास की रचना में उसकी भावनाएँ गहरी हैं।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 7.344,
+            "difference_seconds": 0.344,
             "within_target": true,
-            "dialogue": "महाभारत के शान्ति परवा में भी इसी मंत्र का उल्लेख मिलता है।"
+            "dialogue": "वाल्मीकि के 'उत्तर काण्ड' में सिता का वर्णन 'सद्गुणी' है, जबकि रामचरितमानस के 'काण्ड 4' में उसकी पीड़ा पर बल दिया गया है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 5.808,
+            "difference_seconds": -1.192,
             "within_target": true,
-            "dialogue": "यह दिखाता है कि प्राचीन ग्रंथों में एक ही आध्यात्मिक संदेश कैसे प्रकट हुआ।"
+            "dialogue": "इस अंतर से पता चलता है कि कैसे सांस्कृतिक संदर्भ और समय ने पात्रों के चित्रण को प्रभावित किया।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.336,
-            "difference_seconds": -3.664,
+            "actual_duration_seconds": 4.776,
+            "difference_seconds": -2.224,
             "within_target": true,
-            "dialogue": "लेकिन विद्वानों का कहना है कि यह जोड़ बाद में हुआ हो सकता है।"
+            "dialogue": "सिता के इस दोहरे चित्रण से हमें यह सीख मिलती है कि कहानी कैसे बदलती है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.744,
-            "difference_seconds": -3.256,
+            "actual_duration_seconds": 5.016,
+            "difference_seconds": -1.984,
             "within_target": true,
-            "dialogue": "फिर भी, यह हमें प्राचीन ज्ञान की निरंतरता का अनुभव कराता है।"
+            "dialogue": "आइए, इन दोनों संस्करणों को एक साथ पढ़कर समझें कि कहानी कैसे बदलती है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 3.888,
+            "difference_seconds": -3.112,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप मंत्र पाठ करें, तो याद रखें इसकी गहरी जड़ें।"
+            "dialogue": "साथ मिलकर हम भारतीय साहित्य की समृद्ध परतों को खोलते हैं।"
         }
     ]
 }
