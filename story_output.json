@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि रामायण की दो प्रमुख कथाएँ, वाल्मीकि और तुलसीदास, सिता के चरित्र को अलग ढंग से दिखाती हैं?",
-        "image_prompt": "दो प्राचीन पांडुलिपियों का क्लोज़‑अप, एक पर वाल्मीकि रामायण के पृष्ठ और दूसरे पर रामचरितमानस के पृष्ठ, दोनों को साथ-साथ दिखाया गया है।",
-        "video_motion_prompt": "धीमी पैनिंग, दोनों पांडुलिपियों को धीरे-धीरे एक-दूसरे के पास लाते हुए।",
+        "dialogue": "क्या आप जानते हैं कि कंधावा वन की ज्वाला किसने प्रज्वलित की?",
+        "image_prompt": "Ancient Sanskrit manuscript page from Mahabharata with illustration of Arjuna and Bhima preparing to set fire to Khandava forest.",
+        "video_motion_prompt": "Slow pan from left to right across the manuscript page, slight zoom into the illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में सिता को शुद्ध और सरल रूप में दर्शाया गया है, जबकि तुलसीदास की रचना में उसकी भावनाएँ गहरी हैं।",
-        "image_prompt": "वाल्मीकि रामायण के पृष्ठ पर सिता का शांत, सरल चित्रण, और रामचरितमानस के पृष्ठ पर सिता का भावपूर्ण चित्रण, दोनों को बगल में दिखाया गया है।",
-        "video_motion_prompt": "सॉफ्ट ज़ूम इन, सिता के दोनों चित्रों पर ध्यान केंद्रित करते हुए।",
+        "dialogue": "महालाभ्यां में अर्जुन और भीम ने आग लगाई, परंतु विष्णु पुराण में कृष्ण और अर्जुन का उल्लेख है।",
+        "image_prompt": "Illustration from Vishnu Purana showing Krishna and Arjuna with flames, set against a stylized forest backdrop.",
+        "video_motion_prompt": "Camera slowly zooms into Krishna and Arjuna, with a subtle upward tilt to emphasize the flames.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि के 'उत्तर काण्ड' में सिता का वर्णन 'सद्गुणी' है, जबकि रामचरितमानस के 'काण्ड 4' में उसकी पीड़ा पर बल दिया गया है।",
-        "image_prompt": "वाल्मीकि के 'उत्तर काण्ड' से एक पंक्ति और रामचरितमानस के 'काण्ड 4' से एक पंक्ति, दोनों को स्क्रीन पर ओवरले के रूप में दिखाया गया है।",
-        "video_motion_prompt": "ट्रांज़िशन शिफ्ट, पंक्तियों के बीच धीरे-धीरे स्विच करते हुए।",
+        "dialogue": "यह अंतर कथानक के फोकस से उत्पन्न होता है, न कि किसी त्रुटि से।",
+        "image_prompt": "Side-by-side comparison of Mahabharata and Vishnu Purana pages highlighting the different protagonists.",
+        "video_motion_prompt": "Split-screen effect with a gentle swipe transition between the two manuscripts.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस अंतर से पता चलता है कि कैसे सांस्कृतिक संदर्भ और समय ने पात्रों के चित्रण को प्रभावित किया।",
-        "image_prompt": "एक टाइमलाइन ग्राफ़, जिसमें 5वीं शताब्दी से 16वीं शताब्दी तक के प्रमुख सांस्कृतिक घटनाएँ और दोनों रामायणों के प्रकाशन वर्ष दिखाए गए हैं।",
-        "video_motion_prompt": "पैनिंग, टाइमलाइन के ऊपर से नीचे की ओर चलते हुए।",
+        "dialogue": "महालाभ्यां के अनुसार, अर्जुन और भीम ने अग्नि के साथ मिलकर वन को जलाया।",
+        "image_prompt": "Detailed illustration from Mahabharata showing Arjuna and Bhima invoking Agni to burn the forest.",
+        "video_motion_prompt": "Camera pans over the illustration, focusing on the sparks rising from the fire.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "सिता के इस दोहरे चित्रण से हमें यह सीख मिलती है कि कहानी कैसे बदलती है।",
-        "image_prompt": "दोनों ग्रंथों के पृष्ठों को ओवरले करते हुए, एक तरफ शुद्ध सिता और दूसरी तरफ भावपूर्ण सिता को दिखाया गया है।",
-        "video_motion_prompt": "सॉफ्ट ज़ूम आउट, दोनों पृष्ठों को एक साथ दिखाते हुए।",
+        "dialogue": "विष्णु पुराण में, कृष्ण और अर्जुन ने मिलकर अग्नि को नियंत्रित किया।",
+        "image_prompt": "Vishnu Purana illustration depicting Krishna guiding Arjuna as they control the flames.",
+        "video_motion_prompt": "Camera follows the flame's movement, then zooms into Krishna's hand as he directs it.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आइए, इन दोनों संस्करणों को एक साथ पढ़कर समझें कि कहानी कैसे बदलती है।",
-        "image_prompt": "एक समूह के लोग दोनों ग्रंथों को हाथ में लेकर एकत्रित होकर पढ़ रहे हैं, उनके चेहरे पर ध्यान और जिज्ञासा दिखाई दे रही है।",
-        "video_motion_prompt": "ट्रैकिंग शॉट, समूह के चारों ओर घूमते हुए।",
+        "dialogue": "इस प्रकार, दोनों ग्रंथों में समान घटना है, परंतु प्रमुख पात्र भिन्न हैं।",
+        "image_prompt": "A visual timeline showing the burning of Khandava forest in both texts with highlighted protagonists.",
+        "video_motion_prompt": "Timeline scrolls horizontally, highlighting Arjuna & Bhima on one side and Krishna & Arjuna on the other.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "साथ मिलकर हम भारतीय साहित्य की समृद्ध परतों को खोलते हैं।",
-        "image_prompt": "भारतीय साहित्य के प्रमुख ग्रंथों का एक कोलाज, जिसमें रामायण, रामचरितमानस, और अन्य प्राचीन पांडुलिपियाँ शामिल हैं।",
-        "video_motion_prompt": "ज़ूम आउट, कोलाज को धीरे-धीरे विस्तारित करते हुए।",
+        "dialogue": "अंत में, यह हमें सिखाता है कि कथा के दृष्टिकोण से इतिहास बदल सकता है।",
+        "image_prompt": "Closing shot of a scroll unrolling, revealing both Mahabharata and Vishnu Purana passages side by side.",
+        "video_motion_prompt": "Slow zoom out to reveal the entire scroll, then fade to black.",
         "claim_refs": [
             "C1"
         ]

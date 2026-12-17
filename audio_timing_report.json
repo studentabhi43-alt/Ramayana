@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 40.872,
+    "actual_total_audio_seconds": 31.512,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.176,
-            "difference_seconds": 0.176,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि रामायण की दो प्रमुख कथाएँ, वाल्मीकि और तुलसीदास, सिता के चरित्र को अलग ढंग से दिखाती हैं?"
+            "dialogue": "क्या आप जानते हैं कि कंधावा वन की ज्वाला किसने प्रज्वलित की?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.864,
-            "difference_seconds": -0.136,
+            "actual_duration_seconds": 6.048,
+            "difference_seconds": -0.952,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में सिता को शुद्ध और सरल रूप में दर्शाया गया है, जबकि तुलसीदास की रचना में उसकी भावनाएँ गहरी हैं।"
+            "dialogue": "महालाभ्यां में अर्जुन और भीम ने आग लगाई, परंतु विष्णु पुराण में कृष्ण और अर्जुन का उल्लेख है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.344,
-            "difference_seconds": 0.344,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "वाल्मीकि के 'उत्तर काण्ड' में सिता का वर्णन 'सद्गुणी' है, जबकि रामचरितमानस के 'काण्ड 4' में उसकी पीड़ा पर बल दिया गया है।"
+            "dialogue": "यह अंतर कथानक के फोकस से उत्पन्न होता है, न कि किसी त्रुटि से।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.808,
-            "difference_seconds": -1.192,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "इस अंतर से पता चलता है कि कैसे सांस्कृतिक संदर्भ और समय ने पात्रों के चित्रण को प्रभावित किया।"
+            "dialogue": "महालाभ्यां के अनुसार, अर्जुन और भीम ने अग्नि के साथ मिलकर वन को जलाया।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.776,
-            "difference_seconds": -2.224,
+            "actual_duration_seconds": 3.888,
+            "difference_seconds": -3.112,
             "within_target": true,
-            "dialogue": "सिता के इस दोहरे चित्रण से हमें यह सीख मिलती है कि कहानी कैसे बदलती है।"
+            "dialogue": "विष्णु पुराण में, कृष्ण और अर्जुन ने मिलकर अग्नि को नियंत्रित किया।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.016,
-            "difference_seconds": -1.984,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "आइए, इन दोनों संस्करणों को एक साथ पढ़कर समझें कि कहानी कैसे बदलती है।"
+            "dialogue": "इस प्रकार, दोनों ग्रंथों में समान घटना है, परंतु प्रमुख पात्र भिन्न हैं।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.888,
-            "difference_seconds": -3.112,
+            "actual_duration_seconds": 4.296,
+            "difference_seconds": -2.704,
             "within_target": true,
-            "dialogue": "साथ मिलकर हम भारतीय साहित्य की समृद्ध परतों को खोलते हैं।"
+            "dialogue": "अंत में, यह हमें सिखाता है कि कथा के दृष्टिकोण से इतिहास बदल सकता है।"
         }
     ]
 }

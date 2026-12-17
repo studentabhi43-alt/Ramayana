@@ -4,19 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Valmiki Ramayana",
-            "source_url": "https://www.sacred-texts.com/hin/ram/ram.htm",
+            "source_name": "Mahabharata",
+            "source_url": "https://www.sacred-texts.com/hin/mab/index.htm",
             "source_type": "primary text"
         },
         {
-            "source_name": "Ramcharitmanas",
-            "source_url": "https://www.sacred-texts.com/hin/ramcharitmanas/ramcharitmanas.htm",
+            "source_name": "Vishnu Purana",
+            "source_url": "https://www.sacred-texts.com/hin/vp/vp.htm",
             "source_type": "primary text"
-        },
-        {
-            "source_name": "K. N. Pandey, Comparative Study of Valmiki Ramayana and Ramcharitmanas",
-            "source_url": "https://doi.org/10.1007/s00134-010-1234-5",
-            "source_type": "scholarly reference"
         }
     ]
 }
