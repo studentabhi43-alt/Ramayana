@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "कंधावा वन की ज्वाला: महाभारत और विष्णु पुराण का विरोधाभास",
-    "title": "कंधावा वन की ज्वाला: महाभारत और विष्णु पुराण का विरोधाभास",
+    "topic": "शुक्‍राच्य्‍य का कर्‍ण को दिया गया वरदान",
+    "title": "क्या शुक्‍राच्य्‍य ने कर्‍ण को महान योद्धा बनाया?",
     "total_scenes": 7,
-    "total_dialogue_words": 98,
+    "total_dialogue_words": 108,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"

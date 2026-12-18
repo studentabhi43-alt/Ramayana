@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 31.512,
+    "actual_total_audio_seconds": 33.192,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि कंधावा वन की ज्वाला किसने प्रज्वलित की?"
+            "dialogue": "क्या आपने सुना है कि शुक्‍राच्य्‍या ने कर्‍ण को एक महान योद्धा बनने का वरदान दिया?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.048,
-            "difference_seconds": -0.952,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "महालाभ्यां में अर्जुन और भीम ने आग लगाई, परंतु विष्णु पुराण में कृष्ण और अर्जुन का उल्लेख है।"
+            "dialogue": "यह कथन मानक महाभारत में नहीं मिलता, परन्तु बाद के व्याख्यानों में मिलता है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "यह अंतर कथानक के फोकस से उत्पन्न होता है, न कि किसी त्रुटि से।"
+            "dialogue": "शुक्‍राच्य्‍य की कथा में, कर्‍ण को सूर्य के प्रकाश से शक्ति प्राप्त होती है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 5.184,
+            "difference_seconds": -1.816,
             "within_target": true,
-            "dialogue": "महालाभ्यां के अनुसार, अर्जुन और भीम ने अग्नि के साथ मिलकर वन को जलाया।"
+            "dialogue": "इस वरदान से कर्‍ण ने युद्ध में अपार बल दिखाया, परन्तु उसे अपनी नियति से बच नहीं पाया।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.888,
-            "difference_seconds": -3.112,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "विष्णु पुराण में, कृष्ण और अर्जुन ने मिलकर अग्नि को नियंत्रित किया।"
+            "dialogue": "शुक्‍राच्य्‍य का वरदान महाभारत के मूल पाठ में नहीं है, परन्तु यह पौराणिक परंपरा में है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.848,
+            "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "इस प्रकार, दोनों ग्रंथों में समान घटना है, परंतु प्रमुख पात्र भिन्न हैं।"
+            "dialogue": "इसलिए, शुक्‍राच्य्‍य के वरदान को एक पौराणिक कथा के रूप में देखना चाहिए।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.296,
-            "difference_seconds": -2.704,
+            "actual_duration_seconds": 5.016,
+            "difference_seconds": -1.984,
             "within_target": true,
-            "dialogue": "अंत में, यह हमें सिखाता है कि कथा के दृष्टिकोण से इतिहास बदल सकता है।"
+            "dialogue": "अंत में, महाभारत के मूल ग्रंथ में यह नहीं मिलता, पर पौराणिक परंपराओं में यह मौजूद है।"
         }
     ]
 }

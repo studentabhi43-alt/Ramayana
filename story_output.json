@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि कंधावा वन की ज्वाला किसने प्रज्वलित की?",
-        "image_prompt": "Ancient Sanskrit manuscript page from Mahabharata with illustration of Arjuna and Bhima preparing to set fire to Khandava forest.",
-        "video_motion_prompt": "Slow pan from left to right across the manuscript page, slight zoom into the illustration.",
+        "dialogue": "क्या आपने सुना है कि शुक्‍राच्य्‍या ने कर्‍ण को एक महान योद्धा बनने का वरदान दिया?",
+        "image_prompt": "एक प्राचीन भारतीय पांडुलिपि का क्लोज़-अप, जिसमें शुक्‍राच्य्‍य और कर्‍ण के चित्रण दिख रहे हैं, पृष्ठभूमि में धुंधले पौराणिक प्रतीक।",
+        "video_motion_prompt": "धीरे-धीरे ज़ूम इन करते हुए पांडुलिपि के पृष्ठ पर शुक्‍राच्य्‍य और कर्‍ण के चित्रण पर फोकस, हल्की पृष्ठभूमि संगीत।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महालाभ्यां में अर्जुन और भीम ने आग लगाई, परंतु विष्णु पुराण में कृष्ण और अर्जुन का उल्लेख है।",
-        "image_prompt": "Illustration from Vishnu Purana showing Krishna and Arjuna with flames, set against a stylized forest backdrop.",
-        "video_motion_prompt": "Camera slowly zooms into Krishna and Arjuna, with a subtle upward tilt to emphasize the flames.",
+        "dialogue": "यह कथन मानक महाभारत में नहीं मिलता, परन्तु बाद के व्याख्यानों में मिलता है।",
+        "image_prompt": "एक खुली हुई महाभारत की पांडुलिपि, पृष्ठ पर खाली पंक्तियाँ, पृष्ठभूमि में एक धुंधली पांडुलिपि के पन्ने।",
+        "video_motion_prompt": "पृष्ठ को धीरे-धीरे घुमाते हुए, पृष्ठ के खाली हिस्से पर ज़ूम, हल्की ध्वनि प्रभाव।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह अंतर कथानक के फोकस से उत्पन्न होता है, न कि किसी त्रुटि से।",
-        "image_prompt": "Side-by-side comparison of Mahabharata and Vishnu Purana pages highlighting the different protagonists.",
-        "video_motion_prompt": "Split-screen effect with a gentle swipe transition between the two manuscripts.",
+        "dialogue": "शुक्‍राच्य्‍य की कथा में, कर्‍ण को सूर्य के प्रकाश से शक्ति प्राप्त होती है।",
+        "image_prompt": "सूर्य के प्रकाश की किरणें, कर्‍ण के ऊपर चमकती हुई, पृष्ठभूमि में शुक्‍राच्य्‍य की छाया।",
+        "video_motion_prompt": "सूर्य की किरणें धीरे-धीरे कर्‍ण पर पड़ती हुई, हल्की चमक के साथ।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महालाभ्यां के अनुसार, अर्जुन और भीम ने अग्नि के साथ मिलकर वन को जलाया।",
-        "image_prompt": "Detailed illustration from Mahabharata showing Arjuna and Bhima invoking Agni to burn the forest.",
-        "video_motion_prompt": "Camera pans over the illustration, focusing on the sparks rising from the fire.",
+        "dialogue": "इस वरदान से कर्‍ण ने युद्ध में अपार बल दिखाया, परन्तु उसे अपनी नियति से बच नहीं पाया।",
+        "image_prompt": "कर्‍ण का युद्ध के दौरान वीरतापूर्ण दृश्य, पृष्ठभूमि में युद्ध के धुएँ और तलवारें।",
+        "video_motion_prompt": "कर्‍ण के युद्ध के दौरान तेज़ गति से चलते हुए दृश्य, हल्की ध्वनि प्रभाव।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "विष्णु पुराण में, कृष्ण और अर्जुन ने मिलकर अग्नि को नियंत्रित किया।",
-        "image_prompt": "Vishnu Purana illustration depicting Krishna guiding Arjuna as they control the flames.",
-        "video_motion_prompt": "Camera follows the flame's movement, then zooms into Krishna's hand as he directs it.",
+        "dialogue": "शुक्‍राच्य्‍य का वरदान महाभारत के मूल पाठ में नहीं है, परन्तु यह पौराणिक परंपरा में है।",
+        "image_prompt": "पौराणिक परंपरा के चित्र, शुक्‍राच्य्‍य और कर्‍ण के प्रतीकात्मक चित्रण, पृष्ठभूमि में प्राचीन पांडुलिपि।",
+        "video_motion_prompt": "पृष्ठभूमि में पांडुलिपि के पन्नों को धीरे-धीरे पलटते हुए, शुक्‍राच्य्‍य और कर्‍ण के प्रतीकात्मक चित्रण पर ज़ूम।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, दोनों ग्रंथों में समान घटना है, परंतु प्रमुख पात्र भिन्न हैं।",
-        "image_prompt": "A visual timeline showing the burning of Khandava forest in both texts with highlighted protagonists.",
-        "video_motion_prompt": "Timeline scrolls horizontally, highlighting Arjuna & Bhima on one side and Krishna & Arjuna on the other.",
+        "dialogue": "इसलिए, शुक्‍राच्य्‍य के वरदान को एक पौराणिक कथा के रूप में देखना चाहिए।",
+        "image_prompt": "एक पौराणिक कथा की पृष्ठभूमि, शुक्‍राच्य्‍य और कर्‍ण के प्रतीकात्मक चित्रण, पृष्ठभूमि में प्राचीन पांडुलिपि।",
+        "video_motion_prompt": "पृष्ठभूमि में पांडुलिपि के पन्नों को धीरे-धीरे पलटते हुए, शुक्‍राच्य्‍य और कर्‍ण के प्रतीकात्मक चित्रण पर ज़ूम।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अंत में, यह हमें सिखाता है कि कथा के दृष्टिकोण से इतिहास बदल सकता है।",
-        "image_prompt": "Closing shot of a scroll unrolling, revealing both Mahabharata and Vishnu Purana passages side by side.",
-        "video_motion_prompt": "Slow zoom out to reveal the entire scroll, then fade to black.",
+        "dialogue": "अंत में, महाभारत के मूल ग्रंथ में यह नहीं मिलता, पर पौराणिक परंपराओं में यह मौजूद है।",
+        "image_prompt": "महाभारत के मूल ग्रंथ की पृष्ठभूमि, पौराणिक परंपराओं के प्रतीकात्मक चित्रण, पृष्ठभूमि में प्राचीन पांडुलिपि।",
+        "video_motion_prompt": "पृष्ठभूमि में पांडुलिपि के पन्नों को धीरे-धीरे पलटते हुए, पौराणिक परंपराओं के प्रतीकात्मक चित्रण पर ज़ूम।",
         "claim_refs": [
             "C1"
         ]

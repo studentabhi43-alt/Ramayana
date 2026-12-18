@@ -4,13 +4,8 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Mahabharata",
-            "source_url": "https://www.sacred-texts.com/hin/mab/index.htm",
-            "source_type": "primary text"
-        },
-        {
-            "source_name": "Vishnu Purana",
-            "source_url": "https://www.sacred-texts.com/hin/vp/vp.htm",
+            "source_name": "Mahabharata (English Translation)",
+            "source_url": "https://www.sacred-texts.com/hin/mg/mg01.htm",
             "source_type": "primary text"
         }
     ]
