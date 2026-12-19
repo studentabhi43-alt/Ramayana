@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 33.192,
+    "actual_total_audio_seconds": 32.976,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 4.296,
+            "difference_seconds": -2.704,
             "within_target": true,
-            "dialogue": "क्या आपने सुना है कि शुक्‍राच्य्‍या ने कर्‍ण को एक महान योद्धा बनने का वरदान दिया?"
+            "dialogue": "क्या आपने सुना है कि रावण को तुलसीदास ने संस्कृत के महान विद्वान के रूप में लिखा है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "यह कथन मानक महाभारत में नहीं मिलता, परन्तु बाद के व्याख्यानों में मिलता है।"
+            "dialogue": "रामचरितमानस में रावण को संस्कृत के गहन अध्ययन के लिए प्रसिद्ध दिखाया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "शुक्‍राच्य्‍य की कथा में, कर्‍ण को सूर्य के प्रकाश से शक्ति प्राप्त होती है।"
+            "dialogue": "वाल्मीकि रामायण में रावण को विद्वान के रूप में नहीं दर्शाया गया है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.184,
-            "difference_seconds": -1.816,
+            "actual_duration_seconds": 6.048,
+            "difference_seconds": -0.952,
             "within_target": true,
-            "dialogue": "इस वरदान से कर्‍ण ने युद्ध में अपार बल दिखाया, परन्तु उसे अपनी नियति से बच नहीं पाया।"
+            "dialogue": "तुलसीदास ने रावण को संस्कृत के गहन ज्ञान से युक्त किया, ताकि उसकी बुद्धिमत्ता पर बल दिया जा सके।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "शुक्‍राच्य्‍य का वरदान महाभारत के मूल पाठ में नहीं है, परन्तु यह पौराणिक परंपरा में है।"
+            "dialogue": "इससे हमें मिलता है कि साहित्यिक रचनाएँ पात्रों को अलग-अलग गुण देते हैं।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "इसलिए, शुक्‍राच्य्‍य के वरदान को एक पौराणिक कथा के रूप में देखना चाहिए।"
+            "dialogue": "यह तथ्य ऐतिहासिक वास्तविकता को नहीं दर्शाता, बल्कि तुलसीदास की कलात्मक कल्पना है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.016,
-            "difference_seconds": -1.984,
+            "actual_duration_seconds": 5.256,
+            "difference_seconds": -1.744,
             "within_target": true,
-            "dialogue": "अंत में, महाभारत के मूल ग्रंथ में यह नहीं मिलता, पर पौराणिक परंपराओं में यह मौजूद है।"
+            "dialogue": "तो, क्या रावण वास्तव में संस्कृत विद्वान थे? यह प्रश्न हमें साहित्य की गहराई दिखाता है।"
         }
     ]
 }

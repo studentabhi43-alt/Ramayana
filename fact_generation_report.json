@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "शुक्‍राच्य्‍य का कर्‍ण को दिया गया वरदान",
-    "title": "क्या शुक्‍राच्य्‍य ने कर्‍ण को महान योद्धा बनाया?",
+    "topic": "रावण को तुलसीदास ने संस्कृत के महान विद्वान के रूप में चित्रित किया",
+    "title": "क्या रावण वास्तव में एक महान संस्कृत विद्वान थे? | Ramcharitmanas Insight",
     "total_scenes": 7,
-    "total_dialogue_words": 108,
+    "total_dialogue_words": 106,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"
