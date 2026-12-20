@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 32.976,
+    "actual_total_audio_seconds": 25.896,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.296,
-            "difference_seconds": -2.704,
+            "actual_duration_seconds": 2.688,
+            "difference_seconds": -4.312,
             "within_target": true,
-            "dialogue": "क्या आपने सुना है कि रावण को तुलसीदास ने संस्कृत के महान विद्वान के रूप में लिखा है?"
+            "dialogue": "क्या आप जानते हैं कि सीता का जन्म पत्थर से हुआ था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.224,
-            "difference_seconds": -2.776,
+            "actual_duration_seconds": 3.816,
+            "difference_seconds": -3.184,
             "within_target": true,
-            "dialogue": "रामचरितमानस में रावण को संस्कृत के गहन अध्ययन के लिए प्रसिद्ध दिखाया गया है।"
+            "dialogue": "विष्णु पुराण में यह स्पष्ट रूप से वर्णित है, पर रामायण में नहीं।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 4.368,
+            "difference_seconds": -2.632,
             "within_target": true,
-            "dialogue": "वाल्मीकि रामायण में रावण को विद्वान के रूप में नहीं दर्शाया गया है।"
+            "dialogue": "पहला पुस्तक, चौथा अध्याय, सटीक पद हमें यह कहानी बताता है बिल्कुल."
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.048,
-            "difference_seconds": -0.952,
+            "actual_duration_seconds": 3.168,
+            "difference_seconds": -3.832,
             "within_target": true,
-            "dialogue": "तुलसीदास ने रावण को संस्कृत के गहन ज्ञान से युक्त किया, ताकि उसकी बुद्धिमत्ता पर बल दिया जा सके।"
+            "dialogue": "रामायण में सीता को एक दिव्य स्त्री के रूप में दिखाया गया है."
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "इससे हमें मिलता है कि साहित्यिक रचनाएँ पात्रों को अलग-अलग गुण देते हैं।"
+            "dialogue": "इस अंतर से हमें मिलता है पौराणिक कथाओं की विविधता का सबक."
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "यह तथ्य ऐतिहासिक वास्तविकता को नहीं दर्शाता, बल्कि तुलसीदास की कलात्मक कल्पना है।"
+            "dialogue": "स्रोतों की तुलना करने से स्पष्ट होता है कि कथाएँ समय के साथ बदलती हैं."
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.256,
-            "difference_seconds": -1.744,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "तो, क्या रावण वास्तव में संस्कृत विद्वान थे? यह प्रश्न हमें साहित्य की गहराई दिखाता है।"
+            "dialogue": "आइए, आगे भी इन रोचक पौराणिक रहस्यों को खोजते रहें साथ हम."
         }
     ]
 }

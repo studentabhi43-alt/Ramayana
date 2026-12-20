@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आपने सुना है कि रावण को तुलसीदास ने संस्कृत के महान विद्वान के रूप में लिखा है?",
-        "image_prompt": "Illustration of a dusty manuscript of Ramcharitmanas with a close-up of a page showing Ravana's portrait.",
-        "video_motion_prompt": "Slow zoom into the manuscript page.",
+        "dialogue": "क्या आप जानते हैं कि सीता का जन्म पत्थर से हुआ था?",
+        "image_prompt": "Ancient Sanskrit manuscript page with illustration of Sita emerging from a stone.",
+        "video_motion_prompt": "Slow pan across the manuscript page, gentle zoom on the illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामचरितमानस में रावण को संस्कृत के गहन अध्ययन के लिए प्रसिद्ध दिखाया गया है।",
-        "image_prompt": "Close-up of a Sanskrit text with a stylized depiction of Ravana reading.",
-        "video_motion_prompt": "Pan across the Sanskrit text.",
+        "dialogue": "विष्णु पुराण में यह स्पष्ट रूप से वर्णित है, पर रामायण में नहीं।",
+        "image_prompt": "Illustration of Vishnu Purana text with a stylized stone and divine light.",
+        "video_motion_prompt": "Camera tilts down to reveal the stone, subtle light effect.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वाल्मीकि रामायण में रावण को विद्वान के रूप में नहीं दर्शाया गया है।",
-        "image_prompt": "Illustration of Valmiki Ramayana manuscript with a page showing Ravana without scholarly attributes.",
-        "video_motion_prompt": "Zoom out to show the entire manuscript.",
+        "dialogue": "पहला पुस्तक, चौथा अध्याय, सटीक पद हमें यह कहानी बताता है बिल्कुल.",
+        "image_prompt": "Close-up of a stone with faint script etched, glowing faintly.",
+        "video_motion_prompt": "Slow rotation of stone, focus shift to the etched verse.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तुलसीदास ने रावण को संस्कृत के गहन ज्ञान से युक्त किया, ताकि उसकी बुद्धिमत्ता पर बल दिया जा सके।",
-        "image_prompt": "Artist's rendering of Tulsidas writing in a study, with a portrait of Ravana in the background.",
-        "video_motion_prompt": "Tilt down from Tulsidas's quill to the portrait.",
+        "dialogue": "रामायण में सीता को एक दिव्य स्त्री के रूप में दिखाया गया है.",
+        "image_prompt": "Ramayana illustration of Sita in a forest, serene and divine.",
+        "video_motion_prompt": "Camera pans from Sita's face to the surrounding forest.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इससे हमें मिलता है कि साहित्यिक रचनाएँ पात्रों को अलग-अलग गुण देते हैं।",
-        "image_prompt": "A montage of various Indian epics showing different portrayals of Ravana.",
-        "video_motion_prompt": "Cross dissolve between illustrations.",
+        "dialogue": "इस अंतर से हमें मिलता है पौराणिक कथाओं की विविधता का सबक.",
+        "image_prompt": "Collage of various Puranic illustrations showing stone origins.",
+        "video_motion_prompt": "Crossfade between illustrations, slight zoom on each.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह तथ्य ऐतिहासिक वास्तविकता को नहीं दर्शाता, बल्कि तुलसीदास की कलात्मक कल्पना है।",
-        "image_prompt": "A scholar in a library holding a Ramcharitmanas and a Valmiki Ramayana side by side.",
-        "video_motion_prompt": "Track left to right across the two manuscripts.",
+        "dialogue": "स्रोतों की तुलना करने से स्पष्ट होता है कि कथाएँ समय के साथ बदलती हैं.",
+        "image_prompt": "Side-by-side comparison of Vishnu Purana and Ramayana pages.",
+        "video_motion_prompt": "Split-screen with a sliding divider moving from left to right.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो, क्या रावण वास्तव में संस्कृत विद्वान थे? यह प्रश्न हमें साहित्य की गहराई दिखाता है।",
-        "image_prompt": "A reflective shot of a candlelit study with a stack of epic manuscripts.",
-        "video_motion_prompt": "Slow pan across the candlelit study.",
+        "dialogue": "आइए, आगे भी इन रोचक पौराणिक रहस्यों को खोजते रहें साथ हम.",
+        "image_prompt": "Animated text 'Explore more myths' with background of ancient scrolls.",
+        "video_motion_prompt": "Text fades in, scroll ripples effect.",
         "claim_refs": [
             "C1"
         ]
