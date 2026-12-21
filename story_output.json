@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि सीता का जन्म पत्थर से हुआ था?",
-        "image_prompt": "Ancient Sanskrit manuscript page with illustration of Sita emerging from a stone.",
-        "video_motion_prompt": "Slow pan across the manuscript page, gentle zoom on the illustration.",
+        "dialogue": "क्या आप जानते हैं कि सीता का जन्म कैसे हुआ? चलिए जानते हैं!",
+        "image_prompt": "Ancient manuscript pages of Valmiki Ramayana with illustrations of a lotus emerging from earth.",
+        "video_motion_prompt": "Slow pan across manuscript, subtle zoom on lotus illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "विष्णु पुराण में यह स्पष्ट रूप से वर्णित है, पर रामायण में नहीं।",
-        "image_prompt": "Illustration of Vishnu Purana text with a stylized stone and divine light.",
-        "video_motion_prompt": "Camera tilts down to reveal the stone, subtle light effect.",
+        "dialogue": "Valmiki Ramayana के अनुसार, सीता एक पवित्र यज्ञ के बाद पृथ्वी से उभरी।",
+        "image_prompt": "Illustration of King Janaka performing yajna, with a glowing lotus sprouting from earth.",
+        "video_motion_prompt": "Camera tilts upward from earth to lotus, with subtle light effect.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "पहला पुस्तक, चौथा अध्याय, सटीक पद हमें यह कहानी बताता है बिल्कुल.",
-        "image_prompt": "Close-up of a stone with faint script etched, glowing faintly.",
-        "video_motion_prompt": "Slow rotation of stone, focus shift to the etched verse.",
+        "dialogue": "यह विवरण Uttara Kanda, अध्याय 1 में मिलता है, जहाँ सीता की उत्पत्ति का वर्णन है।",
+        "image_prompt": "Page from Valmiki Ramayana with Sanskrit text and marginal notes.",
+        "video_motion_prompt": "Zoom into the specific verse, highlighting the words.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रामायण में सीता को एक दिव्य स्त्री के रूप में दिखाया गया है.",
-        "image_prompt": "Ramayana illustration of Sita in a forest, serene and divine.",
-        "video_motion_prompt": "Camera pans from Sita's face to the surrounding forest.",
+        "dialogue": "दूसरी ओर, रामचरितमानस में सीता को राजा जनक की पुत्री के रूप में दर्शाया गया है।",
+        "image_prompt": "Illustration of King Janaka with his daughter Sita, seated on a throne.",
+        "video_motion_prompt": "Camera pans from Janaka's throne to Sita's face.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस अंतर से हमें मिलता है पौराणिक कथाओं की विविधता का सबक.",
-        "image_prompt": "Collage of various Puranic illustrations showing stone origins.",
-        "video_motion_prompt": "Crossfade between illustrations, slight zoom on each.",
+        "dialogue": "रामचरितमानस के सिता पुराण, अध्याय 1 में इस विवरण का उल्लेख नहीं है।",
+        "image_prompt": "Page from Ramcharitmanas with Sanskrit text, showing Sita Puran Chapter 1.",
+        "video_motion_prompt": "Highlight the absence of earth-born motif by showing blank space.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "स्रोतों की तुलना करने से स्पष्ट होता है कि कथाएँ समय के साथ बदलती हैं.",
-        "image_prompt": "Side-by-side comparison of Vishnu Purana and Ramayana pages.",
-        "video_motion_prompt": "Split-screen with a sliding divider moving from left to right.",
+        "dialogue": "यह अंतर लेखक के शैलीगत विकल्पों को दर्शाता है, न कि धार्मिक मतभेद को।",
+        "image_prompt": "Illustration of Tulsidas composing Ramcharitmanas, with quill and parchment.",
+        "video_motion_prompt": "Camera slowly zooms into Tulsidas's face, showing concentration.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आइए, आगे भी इन रोचक पौराणिक रहस्यों को खोजते रहें साथ हम.",
-        "image_prompt": "Animated text 'Explore more myths' with background of ancient scrolls.",
-        "video_motion_prompt": "Text fades in, scroll ripples effect.",
+        "dialogue": "दोनों ग्रंथ सीता को दिव्य और पवित्र दर्शाते हैं, पर कथन शैली में भिन्नता है।",
+        "image_prompt": "Side-by-side illustration of Valmiki Ramayana and Ramcharitmanas pages.",
+        "video_motion_prompt": "Split-screen fade from left to right, showing both texts.",
         "claim_refs": [
             "C1"
         ]
