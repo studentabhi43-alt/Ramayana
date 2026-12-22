@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 32.448,
+    "actual_total_audio_seconds": 30.48,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.408,
-            "difference_seconds": -3.592,
+            "actual_duration_seconds": 4.776,
+            "difference_seconds": -2.224,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि सीता का जन्म कैसे हुआ? चलिए जानते हैं!"
+            "dialogue": "क्या आपने सुना है कि शकुनी डाइस के मास्टर थे, और यह किस ग्रंथ में लिखा है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "Valmiki Ramayana के अनुसार, सीता एक पवित्र यज्ञ के बाद पृथ्वी से उभरी।"
+            "dialogue": "Mahabharata के अनुशासन परव में, शकुनी को डाइस के मास्टर के रूप में वर्णित किया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.088,
-            "difference_seconds": -1.912,
+            "actual_duration_seconds": 5.904,
+            "difference_seconds": -1.096,
             "within_target": true,
-            "dialogue": "यह विवरण Uttara Kanda, अध्याय 1 में मिलता है, जहाँ सीता की उत्पत्ति का वर्णन है।"
+            "dialogue": "यह विवरण अनुशासन परव, अध्याय 4, श्लोक 1-10 में मिलता है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.088,
-            "difference_seconds": -1.912,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "दूसरी ओर, रामचरितमानस में सीता को राजा जनक की पुत्री के रूप में दर्शाया गया है।"
+            "dialogue": "लेकिन भगवद पुराण में शकुनी के डाइस खेलने का कोई उल्लेख नहीं है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 3.408,
+            "difference_seconds": -3.592,
             "within_target": true,
-            "dialogue": "रामचरितमानस के सिता पुराण, अध्याय 1 में इस विवरण का उल्लेख नहीं है।"
+            "dialogue": "यह अंतर दोनों ग्रंथों के चरित्र चित्रण में भिन्नता दर्शाता है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 3.648,
+            "difference_seconds": -3.352,
             "within_target": true,
-            "dialogue": "यह अंतर लेखक के शैलीगत विकल्पों को दर्शाता है, न कि धार्मिक मतभेद को।"
+            "dialogue": "इससे हमें मिलता है कि ग्रंथों के बीच विवरणों में अंतर हो सकता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 4.296,
+            "difference_seconds": -2.704,
             "within_target": true,
-            "dialogue": "दोनों ग्रंथ सीता को दिव्य और पवित्र दर्शाते हैं, पर कथन शैली में भिन्नता है।"
+            "dialogue": "तो, शकुनी की डाइस कौशल की कहानी महाभारत की विशिष्टता है।"
         }
     ]
 }
