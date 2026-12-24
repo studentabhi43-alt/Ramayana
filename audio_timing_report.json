@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 29.976,
+    "actual_total_audio_seconds": 38.16,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": false,
+    "final_duration_within_target": true,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 3.024,
+            "difference_seconds": -3.976,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि महाभारत में कunti ने एक रहस्यमय जन्म दिया?"
+            "dialogue": "क्या आप जानते हैं कि कर्ण का कवच शुक गुरु से मिला था?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.816,
-            "difference_seconds": -3.184,
+            "actual_duration_seconds": 5.256,
+            "difference_seconds": -1.744,
             "within_target": true,
-            "dialogue": "कunti ने अपने दिव्य वरदान का उपयोग कर एक देवता को बुलाया।"
+            "dialogue": "महाभारत के उद्योग पर में शुक गुरु ने कर्ण को एक अनोखा कवच दिया।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.648,
-            "difference_seconds": -3.352,
+            "actual_duration_seconds": 5.568,
+            "difference_seconds": -1.432,
             "within_target": true,
-            "dialogue": "उस देवता ने उसे एक पुत्र दिया, जिसे बाद में करन कहा गया।"
+            "dialogue": "यह कवच उसे युद्ध में अजेय बनाता था, पर उसकी शक्ति के रहस्य अभी भी अस्पष्ट हैं।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.808,
-            "difference_seconds": -1.192,
+            "actual_duration_seconds": 7.176,
+            "difference_seconds": 0.176,
             "within_target": true,
-            "dialogue": "यह कहानी महाभारत के उdyoga परवा, अध्याय 2, श्लोक 1-5 में मिलती है।"
+            "dialogue": "शुक गुरु ने यह उपहार क्यों दिया? यह शुक के शिक्षण और कर्ण के भाग्य के बीच गहरा संबंध दर्शाता है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 6.456,
+            "difference_seconds": -0.544,
             "within_target": true,
-            "dialogue": "कunti ने यह जन्म गुप्त रखा, ताकि उसे समाज से अलग न किया जाए।"
+            "dialogue": "उद्योग पर में शुक गुरु ने कर्ण को कवच दिया, पर यह कवच शुक के मंत्रों से सुसज्जित था।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.336,
-            "difference_seconds": -3.664,
+            "actual_duration_seconds": 5.736,
+            "difference_seconds": -1.264,
             "within_target": true,
-            "dialogue": "इस घटना से महिलाओं की शक्ति और रहस्य की झलक मिलती है।"
+            "dialogue": "इस कवच के कारण कर्ण ने युद्ध में कई बार अपनी जान बचाई, पर उसकी मृत्यु का कारण अलग था।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.664,
-            "difference_seconds": -1.336,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "कunti के इस रहस्यमय जन्म को याद रखिए, यह महाभारत की एक अनोखी कहानी है।"
+            "dialogue": "अंत में, शुक गुरु का यह उपहार कर्ण के वीरता के प्रतीक के रूप में याद रहेगा।"
         }
     ]
 }
