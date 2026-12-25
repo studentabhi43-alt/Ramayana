@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 38.16,
+    "actual_total_audio_seconds": 29.592,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.024,
-            "difference_seconds": -3.976,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि कर्ण का कवच शुक गुरु से मिला था?"
+            "dialogue": "क्या आप जानते हैं कि वेदों में वर्णित देवी सरस्वती का नाम अलग है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.256,
-            "difference_seconds": -1.744,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "महाभारत के उद्योग पर में शुक गुरु ने कर्ण को एक अनोखा कवच दिया।"
+            "dialogue": "वेदों में उसे 'वेदों की माता' कहा गया है, एक पवित्र स्रोत के रूप में।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.568,
-            "difference_seconds": -1.432,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "यह कवच उसे युद्ध में अजेय बनाता था, पर उसकी शक्ति के रहस्य अभी भी अस्पष्ट हैं।"
+            "dialogue": "लेकिन पुराणों में, सरस्वती को ब्रह्मा की पत्नी के रूप में दर्शाया गया है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.176,
-            "difference_seconds": 0.176,
+            "actual_duration_seconds": 3.264,
+            "difference_seconds": -3.736,
             "within_target": true,
-            "dialogue": "शुक गुरु ने यह उपहार क्यों दिया? यह शुक के शिक्षण और कर्ण के भाग्य के बीच गहरा संबंध दर्शाता है।"
+            "dialogue": "यह दर्शाता है कि देवी की भूमिका समय के साथ विकसित हुई।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.456,
-            "difference_seconds": -0.544,
+            "actual_duration_seconds": 6.048,
+            "difference_seconds": -0.952,
             "within_target": true,
-            "dialogue": "उद्योग पर में शुक गुरु ने कर्ण को कवच दिया, पर यह कवच शुक के मंत्रों से सुसज्जित था।"
+            "dialogue": "वेदों में यह नाम ज्ञान की स्रोत को दर्शाता है, जबकि पुराणों में वह सृष्टि की रक्षक है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.736,
-            "difference_seconds": -1.264,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "इस कवच के कारण कर्ण ने युद्ध में कई बार अपनी जान बचाई, पर उसकी मृत्यु का कारण अलग था।"
+            "dialogue": "इस परिवर्तन को समझने से हमें भारतीय धर्मग्रंथों की गहराई का पता चलता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "अंत में, शुक गुरु का यह उपहार कर्ण के वीरता के प्रतीक के रूप में याद रहेगा।"
+            "dialogue": "तो अगली बार जब आप सरस्वती की पूजा करें, तो उसके दोहरे स्वरूप को याद रखें।"
         }
     ]
 }

@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि कर्ण का कवच शुक गुरु से मिला था?",
-        "image_prompt": "एक प्राचीन पांडुलिपि की पृष्ठभूमि पर शुक गुरु और कर्ण के बीच एक अनमोल क्षण, जहाँ शुक गुरु एक चमकते कवच को कर्ण को सौंपते हैं।",
-        "video_motion_prompt": "धीरे-धीरे पैन करते हुए पांडुलिपि के पृष्ठ पर शुक गुरु और कर्ण के चित्र, हल्की रोशनी के साथ।",
+        "dialogue": "क्या आप जानते हैं कि वेदों में वर्णित देवी सरस्वती का नाम अलग है?",
+        "image_prompt": "Ancient Vedic scrolls lying on a stone altar, with a subtle glow, symbolizing ancient wisdom.",
+        "video_motion_prompt": "Slow pan across the scrolls, gentle zoom to focus on the title.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महाभारत के उद्योग पर में शुक गुरु ने कर्ण को एक अनोखा कवच दिया।",
-        "image_prompt": "उद्योग पर की पृष्ठभूमि पर शुक गुरु के हाथ में एक चमकदार कवच, कर्ण को सौंपते हुए।",
-        "video_motion_prompt": "कैमरा शुक गुरु के हाथ से कर्ण के हाथ तक धीरे-धीरे फॉलो करता है, कवच की चमक पर ज़ूम।",
+        "dialogue": "वेदों में उसे 'वेदों की माता' कहा गया है, एक पवित्र स्रोत के रूप में।",
+        "image_prompt": "Close-up of a Vedic hymn text, with Sanskrit verses in Devanagari script, illuminated by candlelight.",
+        "video_motion_prompt": "Slow dolly in to the text, slight tilt to reveal the verses.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह कवच उसे युद्ध में अजेय बनाता था, पर उसकी शक्ति के रहस्य अभी भी अस्पष्ट हैं।",
-        "image_prompt": "कर्ण युद्ध में कवच पहने हुए, एक भयंकर युद्ध दृश्य के बीच, उसकी आँखों में दृढ़ संकल्प।",
-        "video_motion_prompt": "स्लो मोशन में कर्ण के कवच की चमक और युद्ध के धुएँ के बीच तेज़ी से कट।",
+        "dialogue": "लेकिन पुराणों में, सरस्वती को ब्रह्मा की पत्नी के रूप में दर्शाया गया है।",
+        "image_prompt": "Illustration of Saraswati as a graceful woman holding a veena, standing beside a stylized depiction of Brahma.",
+        "video_motion_prompt": "Camera circles the illustration, slowly zooming to highlight Saraswati's attributes.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "शुक गुरु ने यह उपहार क्यों दिया? यह शुक के शिक्षण और कर्ण के भाग्य के बीच गहरा संबंध दर्शाता है।",
-        "image_prompt": "शुक गुरु के शिक्षण के प्रतीकात्मक दृश्य, कर्ण के भाग्य को दर्शाते हुए, पृष्ठभूमि में युद्ध के दृश्य।",
-        "video_motion_prompt": "कैमरा शुक गुरु के चेहरे पर ज़ूम करता है, फिर कर्ण के युद्ध दृश्य पर ट्रांज़िशन।",
+        "dialogue": "यह दर्शाता है कि देवी की भूमिका समय के साथ विकसित हुई।",
+        "image_prompt": "A split-screen showing a Vedic sage reciting verses on one side, and a Puranic illustration of Saraswati on the other.",
+        "video_motion_prompt": "Cross-dissolve between the sage and illustration, with a subtle zoom on each.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "उद्योग पर में शुक गुरु ने कर्ण को कवच दिया, पर यह कवच शुक के मंत्रों से सुसज्जित था।",
-        "image_prompt": "कवच पर शुक के मंत्रों के अंकित प्रतीक, कर्ण के हाथ में चमकते हुए।",
-        "video_motion_prompt": "कवच पर अंकित मंत्रों के ऊपर हल्की रोशनी का प्रभाव, धीरे-धीरे ज़ूम।",
+        "dialogue": "वेदों में यह नाम ज्ञान की स्रोत को दर्शाता है, जबकि पुराणों में वह सृष्टि की रक्षक है।",
+        "image_prompt": "A montage of Vedic manuscripts and Puranic manuscripts side by side, highlighting differences in depiction.",
+        "video_motion_prompt": "Side-to-side pan comparing manuscripts, with a brief zoom on key differences.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस कवच के कारण कर्ण ने युद्ध में कई बार अपनी जान बचाई, पर उसकी मृत्यु का कारण अलग था।",
-        "image_prompt": "कर्ण के युद्ध के दृश्य, कवच की चमक के साथ, उसकी मृत्यु के क्षण का प्रतीकात्मक चित्रण।",
-        "video_motion_prompt": "कवच की चमक से प्रकाश की किरणें निकलती हैं, फिर धीरे-धीरे धुंधली होती हैं।",
+        "dialogue": "इस परिवर्तन को समझने से हमें भारतीय धर्मग्रंथों की गहराई का पता चलता है।",
+        "image_prompt": "A scholar in a library, surrounded by ancient texts, pointing at a diagram of Saraswati's roles.",
+        "video_motion_prompt": "Slow zoom in on the scholar's hand pointing, then a pull back to the entire library.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अंत में, शुक गुरु का यह उपहार कर्ण के वीरता के प्रतीक के रूप में याद रहेगा।",
-        "image_prompt": "कर्ण के वीरता का प्रतीक, शुक गुरु के उपहार के साथ, पृष्ठभूमि में युद्ध के धुएँ के साथ।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पैन करता है, कर्ण के कवच पर प्रकाश की किरणें पड़ती हैं।",
+        "dialogue": "तो अगली बार जब आप सरस्वती की पूजा करें, तो उसके दोहरे स्वरूप को याद रखें।",
+        "image_prompt": "A modern temple setting with devotees offering flowers to a Saraswati idol, with a subtle overlay of ancient symbols.",
+        "video_motion_prompt": "Wide shot of the temple, then a gentle zoom on the idol, with a slow pan of devotees.",
         "claim_refs": [
             "C1"
         ]
