@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि वेदों में वर्णित देवी सरस्वती का नाम अलग है?",
-        "image_prompt": "Ancient Vedic scrolls lying on a stone altar, with a subtle glow, symbolizing ancient wisdom.",
-        "video_motion_prompt": "Slow pan across the scrolls, gentle zoom to focus on the title.",
+        "dialogue": "क्या आप जानते हैं कि सोम एक देवता था, न सिर्फ एक पेय?",
+        "image_prompt": "Ancient Vedic manuscript illustration of Soma as a deity, with stylized celestial symbols.",
+        "video_motion_prompt": "Slow pan across the manuscript, subtle zoom on the deity illustration.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वेदों में उसे 'वेदों की माता' कहा गया है, एक पवित्र स्रोत के रूप में।",
-        "image_prompt": "Close-up of a Vedic hymn text, with Sanskrit verses in Devanagari script, illuminated by candlelight.",
-        "video_motion_prompt": "Slow dolly in to the text, slight tilt to reveal the verses.",
+        "dialogue": "रिगवेद के पहले अध्याय में सोम को एक दिव्य अस्तित्व के रूप में वर्णित किया गया है।",
+        "image_prompt": "Close-up of Rigveda hymnal page 1.89.1, with Sanskrit verses in Devanagari script.",
+        "video_motion_prompt": "Camera gently tilts down to reveal the verse, with ambient temple sound.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "लेकिन पुराणों में, सरस्वती को ब्रह्मा की पत्नी के रूप में दर्शाया गया है।",
-        "image_prompt": "Illustration of Saraswati as a graceful woman holding a veena, standing beside a stylized depiction of Brahma.",
-        "video_motion_prompt": "Camera circles the illustration, slowly zooming to highlight Saraswati's attributes.",
+        "dialogue": "उदाहरण के तौर पर, रिगवेद 1.89.1 में सोम को देवता के रूप में पूजा जाता है।",
+        "image_prompt": "Illustration of Soma being offered in Vedic ritual, with priests and sacrificial fire.",
+        "video_motion_prompt": "Camera circles the scene, capturing the ritualistic atmosphere.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह दर्शाता है कि देवी की भूमिका समय के साथ विकसित हुई।",
-        "image_prompt": "A split-screen showing a Vedic sage reciting verses on one side, and a Puranic illustration of Saraswati on the other.",
-        "video_motion_prompt": "Cross-dissolve between the sage and illustration, with a subtle zoom on each.",
+        "dialogue": "परंतु बाद के पुराणों में सोम को एक पवित्र पेय के रूप में वर्णित किया गया है।",
+        "image_prompt": "Illustration from a Puranic manuscript showing Soma as a liquid in a vessel.",
+        "video_motion_prompt": "Camera pans horizontally across the manuscript, highlighting the depiction of the drink.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "वेदों में यह नाम ज्ञान की स्रोत को दर्शाता है, जबकि पुराणों में वह सृष्टि की रक्षक है।",
-        "image_prompt": "A montage of Vedic manuscripts and Puranic manuscripts side by side, highlighting differences in depiction.",
-        "video_motion_prompt": "Side-to-side pan comparing manuscripts, with a brief zoom on key differences.",
+        "dialogue": "विष्णु पुराण में भी सोम को पेय के रूप में उल्लेखित किया गया है।",
+        "image_prompt": "Page from Vishnu Purana depicting Soma as a divine beverage, with symbolic motifs.",
+        "video_motion_prompt": "Slow zoom into the illustration, focusing on the liquid representation.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस परिवर्तन को समझने से हमें भारतीय धर्मग्रंथों की गहराई का पता चलता है।",
-        "image_prompt": "A scholar in a library, surrounded by ancient texts, pointing at a diagram of Saraswati's roles.",
-        "video_motion_prompt": "Slow zoom in on the scholar's hand pointing, then a pull back to the entire library.",
+        "dialogue": "इस परिवर्तन से हमें प्राचीन भारतीय धर्मशास्त्र की गतिशीलता का पता चलता है।",
+        "image_prompt": "A scholar comparing Vedic and Puranic texts, with open books and notes.",
+        "video_motion_prompt": "Camera pans across the scholar's desk, showing both texts side by side.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो अगली बार जब आप सरस्वती की पूजा करें, तो उसके दोहरे स्वरूप को याद रखें।",
-        "image_prompt": "A modern temple setting with devotees offering flowers to a Saraswati idol, with a subtle overlay of ancient symbols.",
-        "video_motion_prompt": "Wide shot of the temple, then a gentle zoom on the idol, with a slow pan of devotees.",
+        "dialogue": "तो अगली बार जब आप सोम का जिक्र सुनें, तो उसके दोहरे अर्थ को याद रखें।",
+        "image_prompt": "Modern graphic showing dual representation of Soma: deity icon and liquid symbol.",
+        "video_motion_prompt": "Camera zooms out to reveal both icons side by side, with subtle lighting.",
         "claim_refs": [
             "C1"
         ]
