@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि सोम एक देवता था, न सिर्फ एक पेय?",
-        "image_prompt": "Ancient Vedic manuscript illustration of Soma as a deity, with stylized celestial symbols.",
-        "video_motion_prompt": "Slow pan across the manuscript, subtle zoom on the deity illustration.",
+        "dialogue": "क्या आप जानते हैं कि काली का उल्लेख केवल अथर्ववेद में मिलता है?",
+        "image_prompt": "सुवर्ण पृष्ठ पर अथर्ववेद का पृष्ठ, काली की छवि, प्राचीन हस्तलिपि।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठ पर ज़ूम करता है, पृष्ठभूमि में प्राचीन संगीत।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रिगवेद के पहले अध्याय में सोम को एक दिव्य अस्तित्व के रूप में वर्णित किया गया है।",
-        "image_prompt": "Close-up of Rigveda hymnal page 1.89.1, with Sanskrit verses in Devanagari script.",
-        "video_motion_prompt": "Camera gently tilts down to reveal the verse, with ambient temple sound.",
+        "dialogue": "अथर्ववेद के 12.1.1 में काली को एक शक्तिशाली देवी के रूप में वर्णित किया गया है।",
+        "image_prompt": "अथर्ववेद की पंक्ति 12.1.1 का पठन, काली की प्रतीकात्मक चित्रण।",
+        "video_motion_prompt": "कैमरा पंक्ति पर फोकस करता है, हल्की पृष्ठभूमि धुंधलापन।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "उदाहरण के तौर पर, रिगवेद 1.89.1 में सोम को देवता के रूप में पूजा जाता है।",
-        "image_prompt": "Illustration of Soma being offered in Vedic ritual, with priests and sacrificial fire.",
-        "video_motion_prompt": "Camera circles the scene, capturing the ritualistic atmosphere.",
+        "dialogue": "अन्य वेदों में काली का उल्लेख नहीं मिलता, जिससे यह एक अनूठा तथ्य बनता है।",
+        "image_prompt": "रिग वeda, यजुर्वेद, और सामवेद के पृष्ठ, खाली स्थान।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठों के बीच स्वाइप करता है, पृष्ठभूमि में शास्त्रीय संगीत।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "परंतु बाद के पुराणों में सोम को एक पवित्र पेय के रूप में वर्णित किया गया है।",
-        "image_prompt": "Illustration from a Puranic manuscript showing Soma as a liquid in a vessel.",
-        "video_motion_prompt": "Camera pans horizontally across the manuscript, highlighting the depiction of the drink.",
+        "dialogue": "यह पंक्ति हमें वेदों के बीच धार्मिक विविधता की झलक देती है।",
+        "image_prompt": "वेदों के प्रतीकात्मक चित्र, विविधता का प्रतीक।",
+        "video_motion_prompt": "कैमरा पृष्ठभूमि में धीरे-धीरे घूमता है, प्रकाश की चमक।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "विष्णु पुराण में भी सोम को पेय के रूप में उल्लेखित किया गया है।",
-        "image_prompt": "Page from Vishnu Purana depicting Soma as a divine beverage, with symbolic motifs.",
-        "video_motion_prompt": "Slow zoom into the illustration, focusing on the liquid representation.",
+        "dialogue": "ध्यान दें कि यह केवल एक पंक्ति है, और व्यापक पूजन का संकेत नहीं देती।",
+        "image_prompt": "अथर्ववेद के पृष्ठ पर एक पंक्ति, आसपास के पृष्ठ खाली।",
+        "video_motion_prompt": "कैमरा पंक्ति पर ज़ूम करता है, हल्की ध्वनि प्रभाव।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस परिवर्तन से हमें प्राचीन भारतीय धर्मशास्त्र की गतिशीलता का पता चलता है।",
-        "image_prompt": "A scholar comparing Vedic and Puranic texts, with open books and notes.",
-        "video_motion_prompt": "Camera pans across the scholar's desk, showing both texts side by side.",
+        "dialogue": "इस तथ्य से हमें प्राचीन भारतीय धर्म के गहरे परतों को समझने में मदद मिलती है।",
+        "image_prompt": "प्राचीन पांडुलिपि और आधुनिक शोधकर्ता की छवि।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे ऊपर से नीचे तक पैन करता है, पृष्ठभूमि में शास्त्रीय संगीत।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "तो अगली बार जब आप सोम का जिक्र सुनें, तो उसके दोहरे अर्थ को याद रखें।",
-        "image_prompt": "Modern graphic showing dual representation of Soma: deity icon and liquid symbol.",
-        "video_motion_prompt": "Camera zooms out to reveal both icons side by side, with subtle lighting.",
+        "dialogue": "अथर्ववेद के इस अनोखे उल्लेख के लिए आगे अध्ययन आवश्यक है।",
+        "image_prompt": "अध्ययन के लिए खुली पुस्तकें और नोट्स।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे ज़ूम आउट करता है, पृष्ठभूमि में शास्त्रीय संगीत समाप्त होता है।",
         "claim_refs": [
             "C1"
         ]

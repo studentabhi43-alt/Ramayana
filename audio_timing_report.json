@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 32.064,
+    "actual_total_audio_seconds": 31.2,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.648,
-            "difference_seconds": -3.352,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि सोम एक देवता था, न सिर्फ एक पेय?"
+            "dialogue": "क्या आप जानते हैं कि काली का उल्लेख केवल अथर्ववेद में मिलता है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.704,
-            "difference_seconds": -2.296,
+            "actual_duration_seconds": 5.664,
+            "difference_seconds": -1.336,
             "within_target": true,
-            "dialogue": "रिगवेद के पहले अध्याय में सोम को एक दिव्य अस्तित्व के रूप में वर्णित किया गया है।"
+            "dialogue": "अथर्ववेद के 12.1.1 में काली को एक शक्तिशाली देवी के रूप में वर्णित किया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.248,
-            "difference_seconds": 0.248,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "उदाहरण के तौर पर, रिगवेद 1.89.1 में सोम को देवता के रूप में पूजा जाता है।"
+            "dialogue": "अन्य वेदों में काली का उल्लेख नहीं मिलता, जिससे यह एक अनूठा तथ्य बनता है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.368,
-            "difference_seconds": -2.632,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "परंतु बाद के पुराणों में सोम को एक पवित्र पेय के रूप में वर्णित किया गया है।"
+            "dialogue": "यह पंक्ति हमें वेदों के बीच धार्मिक विविधता की झलक देती है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 4.536,
+            "difference_seconds": -2.464,
             "within_target": true,
-            "dialogue": "विष्णु पुराण में भी सोम को पेय के रूप में उल्लेखित किया गया है।"
+            "dialogue": "ध्यान दें कि यह केवल एक पंक्ति है, और व्यापक पूजन का संकेत नहीं देती।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "इस परिवर्तन से हमें प्राचीन भारतीय धर्मशास्त्र की गतिशीलता का पता चलता है।"
+            "dialogue": "इस तथ्य से हमें प्राचीन भारतीय धर्म के गहरे परतों को समझने में मदद मिलती है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.984,
-            "difference_seconds": -3.016,
+            "actual_duration_seconds": 4.368,
+            "difference_seconds": -2.632,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप सोम का जिक्र सुनें, तो उसके दोहरे अर्थ को याद रखें।"
+            "dialogue": "अथर्ववेद के इस अनोखे उल्लेख के लिए आगे अध्ययन आवश्यक है।"
         }
     ]
 }

@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "Soma: Deity or Drink?",
-    "title": "स्मृति का परिवर्तन: सोम का दोहरा रूप",
+    "topic": "अथर्ववेद में काली की अनोखी स्तुति",
+    "title": "क्या काली का वर्णन अथर्ववेद में मिलता है? एक कम ज्ञात तथ्य",
     "total_scenes": 7,
-    "total_dialogue_words": 106,
+    "total_dialogue_words": 98,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"

@@ -4,13 +4,8 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "WisdomLib – Rigveda",
-            "source_url": "https://www.wisdomlib.org/veda/rigveda/1/1.html",
-            "source_type": "primary text"
-        },
-        {
-            "source_name": "WisdomLib – Puranas",
-            "source_url": "https://www.wisdomlib.org/veda/puranas",
+            "source_name": "Atharva Veda Samhita",
+            "source_url": "https://www.sacred-texts.com/hin/av/av.htm",
             "source_type": "primary text"
         }
     ]
