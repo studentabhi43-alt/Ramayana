@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि काली का उल्लेख केवल अथर्ववेद में मिलता है?",
-        "image_prompt": "सुवर्ण पृष्ठ पर अथर्ववेद का पृष्ठ, काली की छवि, प्राचीन हस्तलिपि।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठ पर ज़ूम करता है, पृष्ठभूमि में प्राचीन संगीत।",
+        "dialogue": "क्या आप जानते हैं कि कृष्ण ने कालीया नाग को पराजित किया, पर यह किस ग्रंथ में है?",
+        "image_prompt": "Ancient manuscript of Bhagavata Purana with open pages, illuminated with golden script, surrounded by traditional Indian scrolls.",
+        "video_motion_prompt": "Slow pan across the manuscript, gentle zoom to highlight the title.",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अथर्ववेद के 12.1.1 में काली को एक शक्तिशाली देवी के रूप में वर्णित किया गया है।",
-        "image_prompt": "अथर्ववेद की पंक्ति 12.1.1 का पठन, काली की प्रतीकात्मक चित्रण।",
-        "video_motion_prompt": "कैमरा पंक्ति पर फोकस करता है, हल्की पृष्ठभूमि धुंधलापन।",
+        "dialogue": "ब्रह्मांड के पवित्र ग्रंथ भगवद् पुराण में यह घटना वर्णित है।",
+        "image_prompt": "Close-up of a hand turning pages of a Sanskrit text, with a faint glow highlighting the text.",
+        "video_motion_prompt": "Smooth hand-over-hand movement, following the finger as it turns the page.",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अन्य वेदों में काली का उल्लेख नहीं मिलता, जिससे यह एक अनूठा तथ्य बनता है।",
-        "image_prompt": "रिग वeda, यजुर्वेद, और सामवेद के पृष्ठ, खाली स्थान।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठों के बीच स्वाइप करता है, पृष्ठभूमि में शास्त्रीय संगीत।",
+        "dialogue": "काव्य 10, अध्याय 1 में कृष्ण की नाग पर विजय का वर्णन मिलता है।",
+        "image_prompt": "Illustration of Krishna as a child, holding a rope, standing beside a serpent coiled in a river.",
+        "video_motion_prompt": "Dynamic shot of Krishna and serpent, slight dolly in to emphasize the confrontation.",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "यह पंक्ति हमें वेदों के बीच धार्मिक विविधता की झलक देती है।",
-        "image_prompt": "वेदों के प्रतीकात्मक चित्र, विविधता का प्रतीक।",
-        "video_motion_prompt": "कैमरा पृष्ठभूमि में धीरे-धीरे घूमता है, प्रकाश की चमक।",
+        "dialogue": "महालाभ्य में कालीया की कहानी नहीं पाई जाती, यह स्पष्ट अंतर है।",
+        "image_prompt": "A split-screen showing a page from the Mahabharata with no mention of Kaliya, contrasted with a blank page.",
+        "video_motion_prompt": "Quick split-screen transition, left side Mahabharata page, right side blank, subtle fade.",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "ध्यान दें कि यह केवल एक पंक्ति है, और व्यापक पूजन का संकेत नहीं देती।",
-        "image_prompt": "अथर्ववेद के पृष्ठ पर एक पंक्ति, आसपास के पृष्ठ खाली।",
-        "video_motion_prompt": "कैमरा पंक्ति पर ज़ूम करता है, हल्की ध्वनि प्रभाव।",
+        "dialogue": "इससे पता चलता है कि ग्रंथों में कथाएँ भिन्न हो सकती हैं।",
+        "image_prompt": "A scholar in a study, holding a book, looking thoughtful, with a backdrop of ancient manuscripts.",
+        "video_motion_prompt": "Static shot of scholar, slight tilt to capture expression, then fade to next.",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस तथ्य से हमें प्राचीन भारतीय धर्म के गहरे परतों को समझने में मदद मिलती है।",
-        "image_prompt": "प्राचीन पांडुलिपि और आधुनिक शोधकर्ता की छवि।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे ऊपर से नीचे तक पैन करता है, पृष्ठभूमि में शास्त्रीय संगीत।",
+        "dialogue": "कृष्ण के बाल्यकाल की लीलाएँ हमें आध्यात्मिक संदेश सिखाती हैं, हमें प्रेरित करती हैं।",
+        "image_prompt": "A serene depiction of Krishna's childhood leela, with butter pots, cows, and playful children.",
+        "video_motion_prompt": "Soft pan across the scene, capturing the playful atmosphere, then zoom out.",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अथर्ववेद के इस अनोखे उल्लेख के लिए आगे अध्ययन आवश्यक है।",
-        "image_prompt": "अध्ययन के लिए खुली पुस्तकें और नोट्स।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे ज़ूम आउट करता है, पृष्ठभूमि में शास्त्रीय संगीत समाप्त होता है।",
+        "dialogue": "इस कहानी से हम सीखते हैं कि दिव्य शक्ति सब पर विजय पाती है।",
+        "image_prompt": "A symbolic image of a serpent being subdued by a divine child, with rays of light.",
+        "video_motion_prompt": "High-angle shot of serpent being subdued, with light rays, then fade to black.",
         "claim_refs": [
             "C1"
         ]

@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 31.2,
+    "actual_total_audio_seconds": 30.504,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि काली का उल्लेख केवल अथर्ववेद में मिलता है?"
+            "dialogue": "क्या आप जानते हैं कि कृष्ण ने कालीया नाग को पराजित किया, पर यह किस ग्रंथ में है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.664,
-            "difference_seconds": -1.336,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "अथर्ववेद के 12.1.1 में काली को एक शक्तिशाली देवी के रूप में वर्णित किया गया है।"
+            "dialogue": "ब्रह्मांड के पवित्र ग्रंथ भगवद् पुराण में यह घटना वर्णित है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 4.848,
+            "difference_seconds": -2.152,
             "within_target": true,
-            "dialogue": "अन्य वेदों में काली का उल्लेख नहीं मिलता, जिससे यह एक अनूठा तथ्य बनता है।"
+            "dialogue": "काव्य 10, अध्याय 1 में कृष्ण की नाग पर विजय का वर्णन मिलता है।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 3.984,
+            "difference_seconds": -3.016,
             "within_target": true,
-            "dialogue": "यह पंक्ति हमें वेदों के बीच धार्मिक विविधता की झलक देती है।"
+            "dialogue": "महालाभ्य में कालीया की कहानी नहीं पाई जाती, यह स्पष्ट अंतर है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.536,
-            "difference_seconds": -2.464,
+            "actual_duration_seconds": 3.504,
+            "difference_seconds": -3.496,
             "within_target": true,
-            "dialogue": "ध्यान दें कि यह केवल एक पंक्ति है, और व्यापक पूजन का संकेत नहीं देती।"
+            "dialogue": "इससे पता चलता है कि ग्रंथों में कथाएँ भिन्न हो सकती हैं।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 5.184,
+            "difference_seconds": -1.816,
             "within_target": true,
-            "dialogue": "इस तथ्य से हमें प्राचीन भारतीय धर्म के गहरे परतों को समझने में मदद मिलती है।"
+            "dialogue": "कृष्ण के बाल्यकाल की लीलाएँ हमें आध्यात्मिक संदेश सिखाती हैं, हमें प्रेरित करती हैं।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.368,
-            "difference_seconds": -2.632,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "अथर्ववेद के इस अनोखे उल्लेख के लिए आगे अध्ययन आवश्यक है।"
+            "dialogue": "इस कहानी से हम सीखते हैं कि दिव्य शक्ति सब पर विजय पाती है।"
         }
     ]
 }
