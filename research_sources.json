@@ -4,13 +4,13 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Bhagavata Purana (English translation) – Sacred Texts",
-            "source_url": "https://www.sacred-texts.com/hin/bhagavata/",
+            "source_name": "Valmiki Ramayana (अनुवाद)",
+            "source_url": "https://www.wisdomlib.org/hinduism/book/ramayana",
             "source_type": "primary text"
         },
         {
-            "source_name": "Mahabharata (English translation) – Sacred Texts",
-            "source_url": "https://www.sacred-texts.com/hin/mahabharata/",
+            "source_name": "Ramcharitmanas (अनुवाद)",
+            "source_url": "https://www.wisdomlib.org/hinduism/book/ramcharitmanas",
             "source_type": "primary text"
         }
     ]

@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 30.504,
+    "actual_total_audio_seconds": 35.352,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि कृष्ण ने कालीया नाग को पराजित किया, पर यह किस ग्रंथ में है?"
+            "dialogue": "क्या आपने कभी सोचा है कि सिता के बालों का वर्णन दोनों रामायणों में अलग है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.464,
-            "difference_seconds": -2.536,
+            "actual_duration_seconds": 3.648,
+            "difference_seconds": -3.352,
             "within_target": true,
-            "dialogue": "ब्रह्मांड के पवित्र ग्रंथ भगवद् पुराण में यह घटना वर्णित है।"
+            "dialogue": "वैल्मिकी रामायण में सिता के बालों को काली और रेशमी बताया गया है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 4.224,
+            "difference_seconds": -2.776,
             "within_target": true,
-            "dialogue": "काव्य 10, अध्याय 1 में कृष्ण की नाग पर विजय का वर्णन मिलता है।"
+            "dialogue": "पर रामचरितमानस में तुर्सिदास कहते हैं कि सिता के बाल नदी के समान हैं।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.984,
-            "difference_seconds": -3.016,
+            "actual_duration_seconds": 5.184,
+            "difference_seconds": -1.816,
             "within_target": true,
-            "dialogue": "महालाभ्य में कालीया की कहानी नहीं पाई जाती, यह स्पष्ट अंतर है।"
+            "dialogue": "यह भिन्नता साहित्यिक शैली और सांस्कृतिक संदर्भ को दर्शाती है सभी पाठकों के लिए रोचक है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 6.696,
+            "difference_seconds": -0.304,
             "within_target": true,
-            "dialogue": "इससे पता चलता है कि ग्रंथों में कथाएँ भिन्न हो सकती हैं।"
+            "dialogue": "उल्लेखित श्लोक वैल्मिकी के ऊत्तरकाण्ड 3, श्लोक 12 और रामचरितमानस 3, श्लोक 5 में हैं।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.184,
-            "difference_seconds": -1.816,
+            "actual_duration_seconds": 5.976,
+            "difference_seconds": -1.024,
             "within_target": true,
-            "dialogue": "कृष्ण के बाल्यकाल की लीलाएँ हमें आध्यात्मिक संदेश सिखाती हैं, हमें प्रेरित करती हैं।"
+            "dialogue": "ये केवल वर्णनात्मक हैं, बालों के रंग या लंबाई के बारे में अन्य विवरण नहीं देते।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.576,
-            "difference_seconds": -3.424,
+            "actual_duration_seconds": 5.568,
+            "difference_seconds": -1.432,
             "within_target": true,
-            "dialogue": "इस कहानी से हम सीखते हैं कि दिव्य शक्ति सब पर विजय पाती है।"
+            "dialogue": "दोनों ग्रंथों के भिन्न वर्णन हमें सांस्कृतिक विविधता और साहित्यिक परंपरा की गहराई दिखाते हैं।"
         }
     ]
 }

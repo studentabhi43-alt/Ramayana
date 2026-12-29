@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि कृष्ण ने कालीया नाग को पराजित किया, पर यह किस ग्रंथ में है?",
-        "image_prompt": "Ancient manuscript of Bhagavata Purana with open pages, illuminated with golden script, surrounded by traditional Indian scrolls.",
-        "video_motion_prompt": "Slow pan across the manuscript, gentle zoom to highlight the title.",
+        "dialogue": "क्या आपने कभी सोचा है कि सिता के बालों का वर्णन दोनों रामायणों में अलग है?",
+        "image_prompt": "सिता के बालों का चित्रण करते हुए एक प्राचीन भारतीय चित्र, जिसमें दो अलग-अलग शैलियाँ दिख रही हों।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे ऊपर से नीचे पैन करता है, दोनों शैलियों को दिखाते हुए।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "ब्रह्मांड के पवित्र ग्रंथ भगवद् पुराण में यह घटना वर्णित है।",
-        "image_prompt": "Close-up of a hand turning pages of a Sanskrit text, with a faint glow highlighting the text.",
-        "video_motion_prompt": "Smooth hand-over-hand movement, following the finger as it turns the page.",
+        "dialogue": "वैल्मिकी रामायण में सिता के बालों को काली और रेशमी बताया गया है।",
+        "image_prompt": "वैल्मिकी रामायण के पृष्ठ पर सिता के बालों का वर्णन, काली और रेशमी।",
+        "video_motion_prompt": "क्लोज़-अप शॉट, पृष्ठ पर धीरे-धीरे फोकस बदलता है।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "काव्य 10, अध्याय 1 में कृष्ण की नाग पर विजय का वर्णन मिलता है।",
-        "image_prompt": "Illustration of Krishna as a child, holding a rope, standing beside a serpent coiled in a river.",
-        "video_motion_prompt": "Dynamic shot of Krishna and serpent, slight dolly in to emphasize the confrontation.",
+        "dialogue": "पर रामचरितमानस में तुर्सिदास कहते हैं कि सिता के बाल नदी के समान हैं।",
+        "image_prompt": "रामचरितमानस के पृष्ठ पर सिता के बालों का वर्णन, नदी के समान।",
+        "video_motion_prompt": "पृष्ठ पर धीरे-धीरे पैन, श्लोक पर ज़ूम।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "महालाभ्य में कालीया की कहानी नहीं पाई जाती, यह स्पष्ट अंतर है।",
-        "image_prompt": "A split-screen showing a page from the Mahabharata with no mention of Kaliya, contrasted with a blank page.",
-        "video_motion_prompt": "Quick split-screen transition, left side Mahabharata page, right side blank, subtle fade.",
+        "dialogue": "यह भिन्नता साहित्यिक शैली और सांस्कृतिक संदर्भ को दर्शाती है सभी पाठकों के लिए रोचक है।",
+        "image_prompt": "साहित्यिक शैली और सांस्कृतिक संदर्भ को दर्शाते हुए एक पौराणिक दृश्य।",
+        "video_motion_prompt": "स्लो मोशन, पृष्ठभूमि में धुंधली पृष्ठभूमि।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इससे पता चलता है कि ग्रंथों में कथाएँ भिन्न हो सकती हैं।",
-        "image_prompt": "A scholar in a study, holding a book, looking thoughtful, with a backdrop of ancient manuscripts.",
-        "video_motion_prompt": "Static shot of scholar, slight tilt to capture expression, then fade to next.",
+        "dialogue": "उल्लेखित श्लोक वैल्मिकी के ऊत्तरकाण्ड 3, श्लोक 12 और रामचरितमानस 3, श्लोक 5 में हैं।",
+        "image_prompt": "दोनों ग्रंथों के पृष्ठों का एक साथ दृश्य, श्लोकों को दिखाते हुए।",
+        "video_motion_prompt": "दोनों पृष्ठों के बीच स्लाइड ट्रांजिशन।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "कृष्ण के बाल्यकाल की लीलाएँ हमें आध्यात्मिक संदेश सिखाती हैं, हमें प्रेरित करती हैं।",
-        "image_prompt": "A serene depiction of Krishna's childhood leela, with butter pots, cows, and playful children.",
-        "video_motion_prompt": "Soft pan across the scene, capturing the playful atmosphere, then zoom out.",
+        "dialogue": "ये केवल वर्णनात्मक हैं, बालों के रंग या लंबाई के बारे में अन्य विवरण नहीं देते।",
+        "image_prompt": "वर्णनात्मक श्लोकों के बीच अंतर को दिखाते हुए एक ग्राफिक।",
+        "video_motion_prompt": "टेक्स्ट ओवरले, बुलेट पॉइंट्स।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस कहानी से हम सीखते हैं कि दिव्य शक्ति सब पर विजय पाती है।",
-        "image_prompt": "A symbolic image of a serpent being subdued by a divine child, with rays of light.",
-        "video_motion_prompt": "High-angle shot of serpent being subdued, with light rays, then fade to black.",
+        "dialogue": "दोनों ग्रंथों के भिन्न वर्णन हमें सांस्कृतिक विविधता और साहित्यिक परंपरा की गहराई दिखाते हैं।",
+        "image_prompt": "सांस्कृतिक विविधता और साहित्यिक परंपरा को दर्शाते हुए एक समृद्ध भारतीय परिदृश्य।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे परिदृश्य पर पैन करता है, संगीत के साथ।",
         "claim_refs": [
             "C1"
         ]
