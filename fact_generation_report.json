@@ -3,10 +3,10 @@
     "status": "SUCCESS",
     "winner": "GROQ",
     "winning_model": "openai/gpt-oss-20b",
-    "topic": "Evolution of the Concept of Karma in Vedic Literature",
-    "title": "कर्म का मूल: रिगवेद से उपनिषद तक",
+    "topic": "Kapila's Sankhya Philosophy in Bhagavata Purana",
+    "title": "कपिल और सन्ख्या: वेदों में न मिला दर्शन",
     "total_scenes": 7,
-    "total_dialogue_words": 101,
+    "total_dialogue_words": 123,
     "source_verification": "AI-generated source suggestions; not independently verified by Google Search.",
     "output_file": "story_output.json",
     "research_file": "research_sources.json"

@@ -4,14 +4,14 @@
     "verification_status": "AI-generated source suggestions; not independently verified by Google Search.",
     "sources": [
         {
-            "source_name": "Rig Veda (translated by Max Müller)",
-            "source_url": "https://www.sacred-texts.com/hin/rig/rig.htm",
-            "source_type": "translation"
+            "source_name": "Bhagavata Purana (English Translation)",
+            "source_url": "https://www.sacred-texts.com/hin/bp/",
+            "source_type": "primary text"
         },
         {
-            "source_name": "The Concept of Karma in Vedic Literature",
-            "source_url": "https://www.tandfonline.com/doi/abs/10.1080/00219266.1985.10487739",
-            "source_type": "scholarly reference"
+            "source_name": "Rig Veda (English Translation)",
+            "source_url": "https://www.sacred-texts.com/hin/rv/",
+            "source_type": "primary text"
         }
     ]
 }

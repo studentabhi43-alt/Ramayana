@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 30.624,
+    "actual_total_audio_seconds": 38.496,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 2.544,
-            "difference_seconds": -4.456,
+            "actual_duration_seconds": 6.144,
+            "difference_seconds": -0.856,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि 'कर्म' शब्द का मूल अर्थ क्या है?"
+            "dialogue": "क्या आप जानते हैं कि भारतीय ग्रंथों में एक ऐसा दर्शन है जिसे केवल एक ही ग्रंथ ने स्पष्ट रूप से बताया है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.976,
-            "difference_seconds": -1.024,
+            "actual_duration_seconds": 5.736,
+            "difference_seconds": -1.264,
             "within_target": true,
-            "dialogue": "रिगवेद में 'कर्म' शब्द पहले 10.129 श्लोक में मिलता है और यह क्रिया को दर्शाता है।"
+            "dialogue": "कपिल जी, एक महान ऋषि, ने सन्ख्या दर्शन को जन्म दिया, जैसा कि भक्ति पुराण में वर्णित है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.504,
-            "difference_seconds": -3.496,
+            "actual_duration_seconds": 5.736,
+            "difference_seconds": -1.264,
             "within_target": true,
-            "dialogue": "लेकिन यह 'कर्म' बाद में नैतिक कानून के रूप में विकसित हुआ।"
+            "dialogue": "वेदों में सन्ख्या दर्शन का कोई उल्लेख नहीं मिलता, जिससे यह स्पष्ट होता है कि यह दर्शन बाद में विकसित हुआ।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.808,
-            "difference_seconds": -1.192,
+            "actual_duration_seconds": 6.624,
+            "difference_seconds": -0.376,
             "within_target": true,
-            "dialogue": "उपनिषदों में 'कर्म' को कर्मफल के सिद्धांत से जोड़ा गया और यह कर्मफल का नियम बन गया।"
+            "dialogue": "भक्ति पुराण 10.3.1 में लिखा है, 'कपिलः सन्ख्या दर्शनस्य जनकः' और"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.056,
-            "difference_seconds": -2.944,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "इस परिवर्तन को समझने से हमें प्राचीन भारतीय दर्शन की गहराई दिखती है।"
+            "dialogue": "इस कथन से पता चलता है कि सन्ख्या दर्शन को कपिल ने व्यवस्थित रूप से प्रस्तुत किया।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.088,
-            "difference_seconds": -1.912,
+            "actual_duration_seconds": 5.496,
+            "difference_seconds": -1.504,
             "within_target": true,
-            "dialogue": "शास्त्रीय ग्रंथों के अध्ययन से यह स्पष्ट होता है कि शब्दों का अर्थ समय के साथ बदलता है।"
+            "dialogue": "यह दर्शाता है कि भारतीय दर्शन का विकास गतिशील है, और नए विचार बाद में प्रकट होते हैं।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 3.648,
-            "difference_seconds": -3.352,
+            "actual_duration_seconds": 4.056,
+            "difference_seconds": -2.944,
             "within_target": true,
-            "dialogue": "तो अगली बार जब आप 'कर्म' सुनें, याद रखें इसका मूल और विकास।"
+            "dialogue": "तो अगली बार जब आप वेद पढ़ें, तो सन्ख्या दर्शन की कहानी को याद रखें।"
         }
     ]
 }
