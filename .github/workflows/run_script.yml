@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
   schedule:
-    # Daily at 5:30 AM India time
+    # Daily at 5:30 AM India time (00:00 UTC)
     - cron: "0 0 * * *"
 
 permissions:
@@ -20,11 +20,9 @@ jobs:
     timeout-minutes: 120
 
     steps:
-
       # ==========================================
       # 1. CHECKOUT REPOSITORY
       # ==========================================
-
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
@@ -33,7 +31,6 @@ jobs:
       # ==========================================
       # 2. SETUP PYTHON
       # ==========================================
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -44,7 +41,6 @@ jobs:
       # ==========================================
       # 3. INSTALL FFMPEG AND HINDI FONTS
       # ==========================================
-
       - name: Install FFmpeg and Fonts
         run: |
           sudo apt-get update
@@ -56,17 +52,16 @@ jobs:
       # ==========================================
       # 4. INSTALL PYTHON DEPENDENCIES
       # ==========================================
-
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          python -c "import av, faster_whisper; print('av:', av.__version__, 'faster-whisper:', faster_whisper.__version__)"
 
       # ==========================================
-      # 5. CHECK API CONFIGURATION
+      # 5. CHECK API & ASSET CONFIGURATION
       # ==========================================
-
-      - name: Check API Secrets
+      - name: Check API Secrets and Assets
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -74,6 +69,9 @@ jobs:
           CLOUDFLARE_WORKER_URL: ${{ secrets.CLOUDFLARE_WORKER_URL }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
         run: |
+          test -s assets/hanuman_flight.png
+          test -s assets/logo.png
+
           python - <<'PY'
           import os
           import sys
@@ -97,13 +95,12 @@ jobs:
                   print("-", name)
               sys.exit(1)
 
-          print("All required API secrets are configured.")
+          print("All required API secrets and assets are configured.")
           PY
 
       # ==========================================
       # 6. GENERATE RESEARCH + SCRIPT
       # ==========================================
-
       - name: Generate Scripture Research and Script
         timeout-minutes: 15
         env:
@@ -111,7 +108,6 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_MODELS: gemini-3.8-flash,gemini-3.8-flash-lite
           GROQ_MODEL: openai/gpt-oss-20b
-
         run: |
           python main.py
 
@@ -151,9 +147,7 @@ jobs:
                   "claim_refs"
               ]:
                   if not scene.get(field):
-                      sys.exit(
-                          f"Scene {index} missing {field}"
-                      )
+                      sys.exit(f"Scene {index} missing {field}")
 
           print("SCRIPT VALIDATION PASSED")
           print("Total scenes:", len(scenes))
@@ -162,14 +156,12 @@ jobs:
       # ==========================================
       # 7. GENERATE SCENE IMAGES
       # ==========================================
-
       - name: Generate Scene Images
         timeout-minutes: 30
         env:
           CLOUDFLARE_WORKER_URL: ${{ secrets.CLOUDFLARE_WORKER_URL }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           POLLINATIONS_MODEL: flux
-
         run: |
           python image_generator.py
 
@@ -182,7 +174,7 @@ jobs:
           with open("story_output.json", encoding="utf-8") as f:
               scenes = json.load(f)
 
-          for index, scene in enumerate(scenes, 1):
+          for scene in scenes:
               scene_id = str(scene["scene_id"])
               path = Path("images") / f"scene_{scene_id}.png"
 
@@ -201,13 +193,11 @@ jobs:
       # ==========================================
       # 8. GENERATE VOICEOVERS
       # ==========================================
-
       - name: Generate Scene Voiceovers
         timeout-minutes: 30
         env:
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_SPEAKER: shubh_enhi_ads
-
         run: |
           python audio_generator.py
 
@@ -219,7 +209,7 @@ jobs:
           with open("story_output.json", encoding="utf-8") as f:
               scenes = json.load(f)
 
-          for index, scene in enumerate(scenes, 1):
+          for scene in scenes:
               scene_id = str(scene["scene_id"])
               path = Path("audio_files") / f"scene_{scene_id}.mp3"
 
@@ -235,7 +225,6 @@ jobs:
       # ==========================================
       # 9. CREATE ORIGINAL FINAL VIDEO
       # ==========================================
-
       - name: Create Final MP4
         timeout-minutes: 30
         run: |
@@ -251,7 +240,6 @@ jobs:
       # ==========================================
       # 10. VERIFY ORIGINAL VIDEO
       # ==========================================
-
       - name: Verify Original Video
         run: |
           python - <<'PY'
@@ -307,9 +295,10 @@ jobs:
       # ==========================================
       # 11. BADSAH POST-PRODUCTION
       # ==========================================
-
       - name: Create BADSAH Cinematic Version
         timeout-minutes: 40
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python post_production.py
 
@@ -328,7 +317,6 @@ jobs:
       # ==========================================
       # 12. VERIFY UPGRADED VIDEO
       # ==========================================
-
       - name: Verify BADSAH Cinematic Video
         run: |
           python - <<'PY'
@@ -357,21 +345,14 @@ jobs:
           original = probe("final_output.mp4")
           upgraded = probe("badsah_final.mp4")
 
-          original_duration = float(
-              original["format"]["duration"]
-          )
-
-          upgraded_duration = float(
-              upgraded["format"]["duration"]
-          )
+          original_duration = float(original["format"]["duration"])
+          upgraded_duration = float(upgraded["format"]["duration"])
 
           streams = upgraded.get("streams", [])
-
           video_stream = next(
               (s for s in streams if s.get("codec_type") == "video"),
               None
           )
-
           audio_stream = next(
               (s for s in streams if s.get("codec_type") == "audio"),
               None
@@ -395,17 +376,13 @@ jobs:
           print("BADSAH CINEMATIC VIDEO VERIFIED")
           print(f"Original duration: {original_duration:.2f}s")
           print(f"Upgraded duration: {upgraded_duration:.2f}s")
-          print(
-              f"Added duration: "
-              f"{upgraded_duration - original_duration:.2f}s"
-          )
+          print(f"Added duration: {upgraded_duration - original_duration:.2f}s")
           print("Resolution: 1080x1920")
           PY
 
       # ==========================================
       # 13. SAVE GENERATED EPISODE TO GITHUB
       # ==========================================
-
       - name: Commit Generated Episode
         run: |
           git config user.name "github-actions[bot]"
@@ -434,7 +411,6 @@ jobs:
       # ==========================================
       # 14. UPLOAD FINAL VIDEO ARTIFACTS
       # ==========================================
-
       - name: Upload BADSAH Episodes
         uses: actions/upload-artifact@v4
         with:
@@ -454,10 +430,10 @@ jobs:
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
+
       # ==========================================
       # 15. AUTOMATIC YOUTUBE UPLOAD
       # ==========================================
-
       - name: Upload BADSAH Video to YouTube
         timeout-minutes: 30
         env:
@@ -467,10 +443,10 @@ jobs:
         run: |
           pip install google-api-python-client google-auth
           python youtube_uploader.py
+
       # ==========================================
       # 16. COMPLETION
       # ==========================================
-
       - name: BADSAH Completed
         if: success()
         run: |
