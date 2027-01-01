@@ -6,9 +6,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "क्या आप जानते हैं कि प्राचीन वेदों में 'माया' शब्द का पहला उल्लेख कहाँ मिलता है?",
-        "image_prompt": "Ancient Sanskrit manuscript of Atharva Veda with a highlighted verse.",
-        "video_motion_prompt": "Slow zoom into the manuscript, gentle pan to the highlighted verse.",
+        "dialogue": "क्या आप जानते हैं कि काली के लिए अथर्ववेद में एक भजन है?",
+        "image_prompt": "पुरातन पांडुलिपि के पन्ने पर काली की चित्रकारी, पृष्ठभूमि में धुंधली पांडुलिपि के पन्ने।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पन्ने पर ज़ूम करता है, पृष्ठभूमि में हल्की धुंध।",
         "claim_refs": [
             "C1"
         ]
@@ -20,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अथर्ववेद के 3.1.1 श्लोक में 'माया' को संसार की भ्रमात्मक प्रकृति के रूप में परिभाषित किया गया है।",
-        "image_prompt": "Close-up of Atharva Veda Samhita 3.1.1 verse, with Sanskrit text visible.",
-        "video_motion_prompt": "Camera pans across the verse, slight tilt to emphasize the word 'माया'.",
+        "dialogue": "अथर्ववेद के 12वें पुस्तक के 3वें भजन में काली के गुणों का वर्णन मिलता है।",
+        "image_prompt": "पुस्तक के पन्ने पर काली के गुणों का वर्णन, पृष्ठ पर प्राचीन शिलालेख।",
+        "video_motion_prompt": "कैमरा पन्ने के ऊपर से धीरे-धीरे फिसलता है, पृष्ठभूमि में धुंधली रोशनी।",
         "claim_refs": [
             "C1"
         ]
@@ -34,9 +34,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "रिगवेद में 'माया' शब्द का कोई उल्लेख नहीं मिलता, जिससे यह स्पष्ट होता है कि यह अवधारणा बाद में उभरी।",
-        "image_prompt": "Illustration of Rig Veda scroll with no mention of 'माया' highlighted.",
-        "video_motion_prompt": "Static image with a subtle fade-in of the scroll.",
+        "dialogue": "यह भजन अक्सर अनदेखा रहता है क्योंकि अधिकांश लोग काली को केवल महाभारत में देखते हैं।",
+        "image_prompt": "महाभारत के पन्ने पर काली की छवि, पृष्ठभूमि में धुंधली पांडुलिपि।",
+        "video_motion_prompt": "कैमरा पृष्ठ के ऊपर से धीरे-धीरे फिसलता है, पृष्ठभूमि में हल्की धुंध।",
         "claim_refs": [
             "C1"
         ]
@@ -48,9 +48,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "अथर्ववेद में यह शब्द 'माया' का प्रयोग भौतिक भ्रम के लिए किया गया है, न कि दार्शनिक माया के लिए।",
-        "image_prompt": "Conceptual art depicting physical illusion vs philosophical illusion, split screen.",
-        "video_motion_prompt": "Split-screen transition, left side shows physical objects dissolving, right side shows abstract symbols.",
+        "dialogue": "अथर्ववेद के इस भजन में काली को शक्ति और ज्ञान की देवी के रूप में दर्शाया गया है।",
+        "image_prompt": "काली की चित्रकारी, हाथ में शंख और तलवार, पृष्ठभूमि में प्राचीन पांडुलिपि।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे काली के चित्र पर ज़ूम करता है, पृष्ठभूमि में हल्की रोशनी।",
         "claim_refs": [
             "C1"
         ]
@@ -62,9 +62,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "बाद में उपनिषदों में माया को वास्तविकता की गहरी परत के रूप में व्याख्यायित किया गया।",
-        "image_prompt": "Illustration of Upanishads with symbolic representation of Maya as a veil.",
-        "video_motion_prompt": "Camera slowly zooms into the veil, revealing subtle patterns.",
+        "dialogue": "इस भजन के शब्दों में काली को 'विध्वंसक' और 'संसार की रक्षक' दोनों के रूप में वर्णित किया गया है।",
+        "image_prompt": "काली के दो पहलुओं का चित्रण, एक हाथ में शंख, दूसरा हाथ में तलवार, पृष्ठभूमि में पांडुलिपि।",
+        "video_motion_prompt": "कैमरा दोनों पहलुओं के बीच धीरे-धीरे स्विच करता है, पृष्ठभूमि में हल्की धुंध।",
         "claim_refs": [
             "C1"
         ]
@@ -76,9 +76,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "इस प्रकार, अथर्ववेद हमें प्राचीन वेदों में माया के प्रारंभिक प्रयोग का प्रमाण देता है।",
-        "image_prompt": "Ancient Indian scholar studying Vedic manuscripts in a dimly lit library.",
-        "video_motion_prompt": "Camera pans across shelves, focusing on scholar's hands turning pages.",
+        "dialogue": "हालांकि यह भजन प्रमुख वैदिक ग्रंथों में कम चर्चा में आता है, परन्तु यह काली के प्रति श्रद्धा को दर्शाता है।",
+        "image_prompt": "काली की भक्ति के दृश्य, पृष्ठभूमि में पांडुलिपि के पन्ने, धुंधली रोशनी।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठ के ऊपर से फिसलता है, पृष्ठभूमि में हल्की रोशनी।",
         "claim_refs": [
             "C1"
         ]
@@ -90,9 +90,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आइए, इस ज्ञान को गहराई से समझें और वेदों की समृद्ध परंपरा का सम्मान करें।",
-        "image_prompt": "Group of diverse people meditating in a serene setting, symbolizing respect for tradition.",
-        "video_motion_prompt": "Wide shot, gentle dolly out to show the group in harmony.",
+        "dialogue": "इससे हमें वैदिक ग्रंथों की विविधता और गहराई का एहसास होता है, काली के प्रति श्रद्धा को और भी बढ़ाता है।",
+        "image_prompt": "काली की भक्ति के दृश्य, पृष्ठभूमि में पांडुलिपि के पन्ने, धुंधली रोशनी।",
+        "video_motion_prompt": "कैमरा धीरे-धीरे पृष्ठ से बाहर निकलता है, पृष्ठभूमि में धुंधली रोशनी।",
         "claim_refs": [
             "C1"
         ]

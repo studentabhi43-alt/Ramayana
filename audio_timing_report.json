@@ -2,7 +2,7 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 39.552,
+    "actual_total_audio_seconds": 38.232,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
@@ -13,70 +13,70 @@
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.608,
-            "difference_seconds": -2.392,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि प्राचीन वेदों में 'माया' शब्द का पहला उल्लेख कहाँ मिलता है?"
+            "dialogue": "क्या आप जानते हैं कि काली के लिए अथर्ववेद में एक भजन है?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 7.248,
-            "difference_seconds": 0.248,
+            "actual_duration_seconds": 5.016,
+            "difference_seconds": -1.984,
             "within_target": true,
-            "dialogue": "अथर्ववेद के 3.1.1 श्लोक में 'माया' को संसार की भ्रमात्मक प्रकृति के रूप में परिभाषित किया गया है।"
+            "dialogue": "अथर्ववेद के 12वें पुस्तक के 3वें भजन में काली के गुणों का वर्णन मिलता है।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.808,
-            "difference_seconds": -1.192,
+            "actual_duration_seconds": 5.328,
+            "difference_seconds": -1.672,
             "within_target": true,
-            "dialogue": "रिगवेद में 'माया' शब्द का कोई उल्लेख नहीं मिलता, जिससे यह स्पष्ट होता है कि यह अवधारणा बाद में उभरी।"
+            "dialogue": "यह भजन अक्सर अनदेखा रहता है क्योंकि अधिकांश लोग काली को केवल महाभारत में देखते हैं।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.976,
-            "difference_seconds": -1.024,
+            "actual_duration_seconds": 4.944,
+            "difference_seconds": -2.056,
             "within_target": true,
-            "dialogue": "अथर्ववेद में यह शब्द 'माया' का प्रयोग भौतिक भ्रम के लिए किया गया है, न कि दार्शनिक माया के लिए।"
+            "dialogue": "अथर्ववेद के इस भजन में काली को शक्ति और ज्ञान की देवी के रूप में दर्शाया गया है।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.496,
-            "difference_seconds": -1.504,
+            "actual_duration_seconds": 5.904,
+            "difference_seconds": -1.096,
             "within_target": true,
-            "dialogue": "बाद में उपनिषदों में माया को वास्तविकता की गहरी परत के रूप में व्याख्यायित किया गया।"
+            "dialogue": "इस भजन के शब्दों में काली को 'विध्वंसक' और 'संसार की रक्षक' दोनों के रूप में वर्णित किया गया है।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.568,
-            "difference_seconds": -1.432,
+            "actual_duration_seconds": 6.864,
+            "difference_seconds": -0.136,
             "within_target": true,
-            "dialogue": "इस प्रकार, अथर्ववेद हमें प्राचीन वेदों में माया के प्रारंभिक प्रयोग का प्रमाण देता है।"
+            "dialogue": "हालांकि यह भजन प्रमुख वैदिक ग्रंथों में कम चर्चा में आता है, परन्तु यह काली के प्रति श्रद्धा को दर्शाता है।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.848,
-            "difference_seconds": -2.152,
+            "actual_duration_seconds": 6.048,
+            "difference_seconds": -0.952,
             "within_target": true,
-            "dialogue": "आइए, इस ज्ञान को गहराई से समझें और वेदों की समृद्ध परंपरा का सम्मान करें।"
+            "dialogue": "इससे हमें वैदिक ग्रंथों की विविधता और गहराई का एहसास होता है, काली के प्रति श्रद्धा को और भी बढ़ाता है।"
         }
     ]
 }
