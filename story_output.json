@@ -6,12 +6,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 1, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "कर्म का रहस्य क्या है? क्या यह केवल कर्म के फल की बात है या गहरी आध्यात्मिक सच्चाई?",
-        "image_prompt": "सूर्य के नीचे प्राचीन पांडुलिपि का खुला पन्ना, जिस पर ऋग्वेद के श्लोक लिखे हुए हैं।",
-        "video_motion_prompt": "धीरे-धीरे पन्ने पर ज़ूम इन, पृष्ठ के धुंधले किनारों को उजागर करते हुए।",
+        "dialogue": "क्या आप जानते हैं कि प्राचीन वेदों में 'माया' शब्द का पहला उल्लेख कहाँ मिलता है?",
+        "image_prompt": "Ancient Sanskrit manuscript of Atharva Veda with a highlighted verse.",
+        "video_motion_prompt": "Slow zoom into the manuscript, gentle pan to the highlighted verse.",
         "claim_refs": [
-            "C1",
-            "C2"
+            "C1"
         ]
     },
     {
@@ -21,9 +20,9 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 2, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "ऋग्वेद 10.129 में 'कर्म' को कर्मों के रूप में वर्णित किया गया है, जो आत्मा को बाँधते हैं।",
-        "image_prompt": "पुराना कागज़ का पन्ना, जिस पर ऋग्वेद के श्लोक हाथ से लिखे हुए हैं, धुंधले अक्षर।",
-        "video_motion_prompt": "पृष्ठ के ऊपर से हल्की हवा चलती हुई, पन्ने के किनारों पर धूल उड़ती हुई।",
+        "dialogue": "अथर्ववेद के 3.1.1 श्लोक में 'माया' को संसार की भ्रमात्मक प्रकृति के रूप में परिभाषित किया गया है।",
+        "image_prompt": "Close-up of Atharva Veda Samhita 3.1.1 verse, with Sanskrit text visible.",
+        "video_motion_prompt": "Camera pans across the verse, slight tilt to emphasize the word 'माया'.",
         "claim_refs": [
             "C1"
         ]
@@ -35,11 +34,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 3, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "भगवद् गीता 2.47 में कहा गया है कि कर्म बिना लगाव के किया जाना चाहिए, कर्मयोग की शिक्षा।",
-        "image_prompt": "प्राचीन गीता की पांडुलिपि, जिस पर श्लोकों के साथ चित्रित शांति की मुद्रा दिखती है।",
-        "video_motion_prompt": "क्लोज़‑अप श्लोक पर, फिर धीरे-धीरे पृष्ठ के चारों ओर पैन।",
+        "dialogue": "रिगवेद में 'माया' शब्द का कोई उल्लेख नहीं मिलता, जिससे यह स्पष्ट होता है कि यह अवधारणा बाद में उभरी।",
+        "image_prompt": "Illustration of Rig Veda scroll with no mention of 'माया' highlighted.",
+        "video_motion_prompt": "Static image with a subtle fade-in of the scroll.",
         "claim_refs": [
-            "C2"
+            "C1"
         ]
     },
     {
@@ -49,12 +48,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 4, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "दोनों ग्रंथों में कर्म का उल्लेख है, पर दृष्टिकोण में अंतर: बंधन बनाम निर्वाण।",
-        "image_prompt": "दो पांडुलिपियाँ एक साथ रखी हुई, एक पर ऋग्वेद और दूसरी पर गीता के श्लोक।",
-        "video_motion_prompt": "कैमरा दोनों पांडुलिपियों के बीच ज़ूम करता है, फिर दोनों को एक साथ दिखाता है।",
+        "dialogue": "अथर्ववेद में यह शब्द 'माया' का प्रयोग भौतिक भ्रम के लिए किया गया है, न कि दार्शनिक माया के लिए।",
+        "image_prompt": "Conceptual art depicting physical illusion vs philosophical illusion, split screen.",
+        "video_motion_prompt": "Split-screen transition, left side shows physical objects dissolving, right side shows abstract symbols.",
         "claim_refs": [
-            "C1",
-            "C2"
+            "C1"
         ]
     },
     {
@@ -64,12 +62,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 5, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "ऋग्वेद में कर्म को बंधन के रूप में देखा गया, जबकि गीता में कर्मयोग के माध्यम से मुक्ति का मार्ग बताया गया।",
-        "image_prompt": "एक पथ पर चलते हुए व्यक्ति की सिल्हूट, एक तरफ धुंधली पगडंडी और दूसरी तरफ उज्ज्वल प्रकाश।",
-        "video_motion_prompt": "कैमरा पथ के साथ आगे बढ़ता है, दोनों दिशाओं को दिखाते हुए।",
+        "dialogue": "बाद में उपनिषदों में माया को वास्तविकता की गहरी परत के रूप में व्याख्यायित किया गया।",
+        "image_prompt": "Illustration of Upanishads with symbolic representation of Maya as a veil.",
+        "video_motion_prompt": "Camera slowly zooms into the veil, revealing subtle patterns.",
         "claim_refs": [
-            "C1",
-            "C2"
+            "C1"
         ]
     },
     {
@@ -79,12 +76,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 6, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "आज भी यह सिद्धांत हमें कार्य करते समय संतुलन और समर्पण सिखाता है।",
-        "image_prompt": "व्यक्ति कार्यस्थल पर ध्यानपूर्वक काम करते हुए, पृष्ठभूमि में शांत प्रकृति।",
-        "video_motion_prompt": "कैमरा व्यक्ति के चेहरे पर ज़ूम करता है, फिर धीरे-धीरे पीछे हटता है।",
+        "dialogue": "इस प्रकार, अथर्ववेद हमें प्राचीन वेदों में माया के प्रारंभिक प्रयोग का प्रमाण देता है।",
+        "image_prompt": "Ancient Indian scholar studying Vedic manuscripts in a dimly lit library.",
+        "video_motion_prompt": "Camera pans across shelves, focusing on scholar's hands turning pages.",
         "claim_refs": [
-            "C1",
-            "C2"
+            "C1"
         ]
     },
     {
@@ -94,12 +90,11 @@
         "target_duration_seconds": 7,
         "scene_time_description": "Scene 7, approximately 7 seconds",
         "visible_characters": [],
-        "dialogue": "कर्म के इस गहरे अर्थ को समझकर हम जीवन को और भी समृद्ध बना सकते हैं।",
-        "image_prompt": "सूर्यास्त के समय एक शांत झील पर प्रतिबिंबित प्रकाश, शांति का प्रतीक।",
-        "video_motion_prompt": "कैमरा धीरे-धीरे झील के ऊपर पैन करता है, फिर धीरे-धीरे बाहर निकलता है।",
+        "dialogue": "आइए, इस ज्ञान को गहराई से समझें और वेदों की समृद्ध परंपरा का सम्मान करें।",
+        "image_prompt": "Group of diverse people meditating in a serene setting, symbolizing respect for tradition.",
+        "video_motion_prompt": "Wide shot, gentle dolly out to show the group in harmony.",
         "claim_refs": [
-            "C1",
-            "C2"
+            "C1"
         ]
     }
 ]
