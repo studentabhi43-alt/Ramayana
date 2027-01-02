@@ -2,81 +2,81 @@
     "engine": "BADSAH AUDIO ENGINE",
     "scene_count": 7,
     "planned_total_seconds": 49.0,
-    "actual_total_audio_seconds": 38.232,
+    "actual_total_audio_seconds": 28.8,
     "final_target_min_seconds": 30,
     "final_target_max_seconds": 55,
     "all_scenes_within_target": true,
-    "final_duration_within_target": true,
+    "final_duration_within_target": false,
     "scenes": [
         {
             "scene_id": "1",
             "audio_file": "audio_files/scene_1.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.128,
-            "difference_seconds": -2.872,
+            "actual_duration_seconds": 4.608,
+            "difference_seconds": -2.392,
             "within_target": true,
-            "dialogue": "क्या आप जानते हैं कि काली के लिए अथर्ववेद में एक भजन है?"
+            "dialogue": "क्या आप जानते हैं कि महाभारत में युधिष्ठिर ने कश्यप से आत्मा के बारे में पूछा?"
         },
         {
             "scene_id": "2",
             "audio_file": "audio_files/scene_2.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.016,
-            "difference_seconds": -1.984,
+            "actual_duration_seconds": 4.128,
+            "difference_seconds": -2.872,
             "within_target": true,
-            "dialogue": "अथर्ववेद के 12वें पुस्तक के 3वें भजन में काली के गुणों का वर्णन मिलता है।"
+            "dialogue": "यह संवाद अनुषासन अध्याय में मिलता है, जहाँ कश्यप ने गहन ज्ञान दिया।"
         },
         {
             "scene_id": "3",
             "audio_file": "audio_files/scene_3.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.328,
-            "difference_seconds": -1.672,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "यह भजन अक्सर अनदेखा रहता है क्योंकि अधिकांश लोग काली को केवल महाभारत में देखते हैं।"
+            "dialogue": "भगवद गीता में युधिष्ठिर को यह प्रश्न नहीं मिलता, केवल अर्जुन को।"
         },
         {
             "scene_id": "4",
             "audio_file": "audio_files/scene_4.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 4.944,
-            "difference_seconds": -2.056,
+            "actual_duration_seconds": 4.464,
+            "difference_seconds": -2.536,
             "within_target": true,
-            "dialogue": "अथर्ववेद के इस भजन में काली को शक्ति और ज्ञान की देवी के रूप में दर्शाया गया है।"
+            "dialogue": "इससे पता चलता है कि महाभारत में आत्मा की चर्चा पहले ही हुई थी।"
         },
         {
             "scene_id": "5",
             "audio_file": "audio_files/scene_5.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 5.904,
-            "difference_seconds": -1.096,
+            "actual_duration_seconds": 3.576,
+            "difference_seconds": -3.424,
             "within_target": true,
-            "dialogue": "इस भजन के शब्दों में काली को 'विध्वंसक' और 'संसार की रक्षक' दोनों के रूप में वर्णित किया गया है।"
+            "dialogue": "यह तथ्य कम ज्ञात है, क्योंकि अधिकांश लोग गीता पर ही ध्यान देते हैं।"
         },
         {
             "scene_id": "6",
             "audio_file": "audio_files/scene_6.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.864,
-            "difference_seconds": -0.136,
+            "actual_duration_seconds": 3.744,
+            "difference_seconds": -3.256,
             "within_target": true,
-            "dialogue": "हालांकि यह भजन प्रमुख वैदिक ग्रंथों में कम चर्चा में आता है, परन्तु यह काली के प्रति श्रद्धा को दर्शाता है।"
+            "dialogue": "इसलिए हमें महाभारत के अन्य अध्यायों को भी गहराई से पढ़ना चाहिए।"
         },
         {
             "scene_id": "7",
             "audio_file": "audio_files/scene_7.mp3",
             "provider": "Sarvam",
             "target_duration_seconds": 7.0,
-            "actual_duration_seconds": 6.048,
-            "difference_seconds": -0.952,
+            "actual_duration_seconds": 4.704,
+            "difference_seconds": -2.296,
             "within_target": true,
-            "dialogue": "इससे हमें वैदिक ग्रंथों की विविधता और गहराई का एहसास होता है, काली के प्रति श्रद्धा को और भी बढ़ाता है।"
+            "dialogue": "आइए, अगली बार हम महाभारत के और भी रहस्यमय पहलुओं पर चर्चा करेंगे।"
         }
     ]
 }
